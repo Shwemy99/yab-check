@@ -1,0 +1,632 @@
+# Yab check: installs the Yab browser on GitHub's own macOS machines (never on
+# your Mac), tries its features, checks its claims, and runs its code.
+#
+# What it does, in three parallel jobs, then one job that saves the results:
+#   1. official-app  Downloads the current official Yab, checks its signature,
+#                    launches it normally and records every request it makes
+#                    (to test the privacy claims), then runs it in Yab's own
+#                    test mode to try spaces, pins, folders, split view, Peek,
+#                    the small window, and measures memory and CPU on 15 sites.
+#   2. dev-build     Builds Yab from the public source code ("Yab Dev"), checks
+#                    the bundle, launches it and records what it contacts.
+#   3. tests         Runs Yab's own test suites: sync encryption, updater and
+#                    launch-ping suites first, then the full suite.
+#   4. collect       Commits everything to a branch named "results".
+#
+# It runs when this file is added or changed on main, or from
+# Actions > Yab check > Run workflow. In a public repository it costs nothing.
+
+name: Yab check
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/yab-check.yml']
+
+permissions:
+  contents: read
+
+concurrency:
+  group: yab-check
+  cancel-in-progress: false
+
+env:
+  HOMEBREW_NO_AUTO_UPDATE: '1'
+  HOMEBREW_NO_INSTALL_CLEANUP: '1'
+
+jobs:
+  official-app:
+    name: Official Yab app
+    runs-on: macos-26
+    timeout-minutes: 90
+    steps:
+      - name: Machine
+        run: |
+          mkdir -p out/official
+          {
+            sw_vers
+            echo "arch: $(uname -m)"
+            sysctl -n machdep.cpu.brand_string || true
+            echo "cores: $(sysctl -n hw.ncpu)  memory_gb: $(( $(sysctl -n hw.memsize) / 1073741824 ))"
+            sudo -n true && echo "sudo: yes" || echo "sudo: no"
+            spctl --status || true
+            echo "network services:"; networksetup -listallnetworkservices || true
+          } > out/official/machine.txt 2>&1
+          cat out/official/machine.txt
+
+      - name: Download the official build and check its signature
+        run: |
+          set -uo pipefail
+          R=out/official/release; mkdir -p "$R"
+          curl -fsSL https://yetanotherbrowser.com/appcast.json -o "$R/appcast-stable.json"
+          curl -fsSL "https://yetanotherbrowser.com/appcast.json?channel=nightly" -o "$R/appcast-nightly.json"
+          url=$(python3 -c 'import json,sys; print(json.load(open(sys.argv[1]))["url"])' "$R/appcast-stable.json")
+          want=$(python3 -c 'import json,sys; print(json.load(open(sys.argv[1]))["sha256"])' "$R/appcast-stable.json")
+          curl -fsSL "$url" -o "$RUNNER_TEMP/yab.zip"
+          curl -fsSL -w 'dmg final url: %{url_effective}\n' https://yetanotherbrowser.com/yab.dmg -o "$RUNNER_TEMP/yab.dmg" > "$R/dmg-url.txt"
+          got=$(shasum -a 256 "$RUNNER_TEMP/yab.zip" | cut -d' ' -f1)
+          {
+            echo "zip url: $url"
+            echo "appcast sha256: $want"
+            echo "zip sha256:     $got"
+            if [ "$want" = "$got" ]; then echo "RESULT: MATCH"; else echo "RESULT: MISMATCH"; fi
+            echo "zip bytes: $(stat -f %z "$RUNNER_TEMP/yab.zip")  dmg bytes: $(stat -f %z "$RUNNER_TEMP/yab.dmg")"
+            echo "dmg sha256: $(shasum -a 256 "$RUNNER_TEMP/yab.dmg" | cut -d' ' -f1)"
+          } > "$R/hashes.txt"
+          { codesign -dv --verbose=4 "$RUNNER_TEMP/yab.dmg"; codesign --verify --strict -v "$RUNNER_TEMP/yab.dmg";
+            spctl -a -vvv -t open --context context:primary-signature "$RUNNER_TEMP/yab.dmg";
+            xcrun stapler validate "$RUNNER_TEMP/yab.dmg"; } > "$R/dmg-signature.txt" 2>&1
+          rm -rf /Applications/yab.app
+          ditto -x -k "$RUNNER_TEMP/yab.zip" /Applications/ || sudo ditto -x -k "$RUNNER_TEMP/yab.zip" /Applications/
+          A=/Applications/yab.app
+          { codesign -dv --verbose=4 "$A"; codesign --verify --deep --strict --verbose=2 "$A";
+            spctl -a -vvv -t exec "$A"; xcrun stapler validate "$A"; } > "$R/app-signature.txt" 2>&1
+          {
+            echo "version: $(/usr/libexec/PlistBuddy -c 'Print :CFBundleShortVersionString' "$A/Contents/Info.plist")"
+            echo "build: $(/usr/libexec/PlistBuddy -c 'Print :CFBundleVersion' "$A/Contents/Info.plist")"
+            echo "bundle id: $(/usr/libexec/PlistBuddy -c 'Print :CFBundleIdentifier' "$A/Contents/Info.plist")"
+            echo "update feed: $(/usr/libexec/PlistBuddy -c 'Print :YabFeed' "$A/Contents/Info.plist" 2>&1)"
+            echo "bundled Chromium strings:"
+            strings -n 8 "$A/Contents/Frameworks/Chromium Embedded Framework.framework/Chromium Embedded Framework" 2>/dev/null \
+              | grep -E '^[0-9]{3}\.0\.[0-9]{4}\.[0-9]+$|chromium-[0-9]{3}\.' | sort -u | head -5
+            echo "launch agent in bundle:"; ls "$A/Contents/Library/LaunchAgents" 2>&1
+          } > "$R/app-facts.txt" 2>&1
+          cat "$R/hashes.txt" "$R/app-facts.txt"
+
+      - name: Install mitmproxy (to read the app's own requests)
+        run: |
+          brew install mitmproxy > out/official/mitm-install.txt 2>&1 || {
+            python3 -m venv "$RUNNER_TEMP/mitm" && "$RUNNER_TEMP/mitm/bin/pip" install -q mitmproxy >> out/official/mitm-install.txt 2>&1
+            echo "$RUNNER_TEMP/mitm/bin" >> "$GITHUB_PATH"; }
+          tail -3 out/official/mitm-install.txt
+
+      - name: Launch normally and record every request (privacy claims)
+        run: |
+          set -uo pipefail
+          N=out/official/network; mkdir -p "$N"
+          cat > "$RUNNER_TEMP/mitm_log.py" <<'PY'
+          import json, os, time
+          OUT = os.environ["MITM_LOG"]
+          def _write(rec):
+              with open(OUT, "a") as f:
+                  f.write(json.dumps(rec, ensure_ascii=False) + "\n")
+          def response(flow):
+              req = flow.request
+              rec = {"t": time.time(), "method": req.method, "host": req.pretty_host,
+                     "path": req.path.split("?")[0], "query": dict(req.query.items(multi=False)),
+                     "status": flow.response.status_code}
+              if "yetanotherbrowser.com" in req.pretty_host:
+                  rec["request_body"] = (req.get_text(strict=False) or "")[:4000]
+                  rec["response_body"] = (flow.response.get_text(strict=False) or "")[:1500]
+              _write(rec)
+          def error(flow):
+              _write({"t": time.time(), "error": str(flow.error), "host": flow.request.pretty_host if flow.request else ""})
+          def tls_failed_client(data):
+              _write({"t": time.time(), "tls_failed_client": str(getattr(data.conn, "sni", "")), "error": str(getattr(data.conn, "error", ""))})
+          PY
+          export MITM_LOG="$PWD/$N/requests.jsonl"
+          : > "$MITM_LOG"
+          IGNORE='(^|\.)(github\.com|githubusercontent\.com|githubapp\.com|blob\.core\.windows\.net|visualstudio\.com|actions\.githubusercontent\.com|azure\.com|azureedge\.net)(:\d+)?$'
+          nohup mitmdump --listen-host 127.0.0.1 --listen-port 8080 --ignore-hosts "$IGNORE" -s "$RUNNER_TEMP/mitm_log.py" \
+            > "$N/mitmdump.out" 2>&1 &
+          for i in $(seq 1 30); do [ -f ~/.mitmproxy/mitmproxy-ca-cert.pem ] && break; sleep 1; done
+          sudo security authorizationdb write com.apple.trust-settings.admin allow > /dev/null 2>&1 || true
+          sudo security add-trusted-cert -d -r trustRoot -k /Library/Keychains/System.keychain ~/.mitmproxy/mitmproxy-ca-cert.pem \
+            && echo "mitm CA trusted" > "$N/proxy-setup.txt" || echo "mitm CA NOT trusted" > "$N/proxy-setup.txt"
+          BYPASS='*.github.com *.githubusercontent.com *.githubapp.com *.blob.core.windows.net *.visualstudio.com *.azure.com localhost 127.0.0.1'
+          networksetup -listallnetworkservices | tail -n +2 | grep -v '^\*' > "$RUNNER_TEMP/services.txt"
+          while IFS= read -r svc; do
+            sudo networksetup -setwebproxy "$svc" 127.0.0.1 8080 || true
+            sudo networksetup -setsecurewebproxy "$svc" 127.0.0.1 8080 || true
+            sudo networksetup -setproxybypassdomains "$svc" $BYPASS || true
+            echo "proxy on: $svc" >> "$N/proxy-setup.txt"
+          done < "$RUNNER_TEMP/services.txt"
+          # DNS queries for the whole window, and a quiet baseline before launch.
+          sudo nohup tcpdump -i any -n -l -tttt 'udp port 53' > "$N/dns.txt" 2> "$N/tcpdump.err" &
+          sudo sfltool dumpbtm > "$N/background-items-before.txt" 2>&1 || true
+          sleep 45
+          date +%s > "$N/launch-epoch.txt"
+          open -a /Applications/yab.app
+          # Connections held by the app's processes, every 3 seconds, for 3 minutes.
+          for i in $(seq 1 60); do
+            echo "=== $(date +%s)" >> "$N/connections.txt"
+            lsof -nP -iTCP -iUDP 2>/dev/null | grep -E '^(yab|YabCore|com\.apple|Chromium)' >> "$N/connections.txt" || true
+            sleep 3
+          done
+          screencapture -x "$N/launch-screen.png" > "$N/screencapture.txt" 2>&1; echo "rc=$?" >> "$N/screencapture.txt"
+          sudo sfltool dumpbtm > "$N/background-items-after.txt" 2>&1 || true
+          launchctl print "gui/$(id -u)" 2>/dev/null | grep -i serafim > "$N/launchctl.txt" || echo "no serafim jobs" > "$N/launchctl.txt"
+          ps -axo pid,rss,%cpu,command | grep -iE 'yab|YabCore' | grep -v grep > "$N/processes.txt" || true
+          pkill -x yab || true
+          sleep 5
+
+      - name: Turn the proxy off
+        if: always()
+        run: |
+          if [ -f "$RUNNER_TEMP/services.txt" ]; then
+            while IFS= read -r svc; do
+              sudo networksetup -setwebproxystate "$svc" off || true
+              sudo networksetup -setsecurewebproxystate "$svc" off || true
+            done < "$RUNNER_TEMP/services.txt"
+          fi
+          sudo pkill tcpdump || true
+          pkill -f mitmdump || true
+          echo "proxy off"
+
+      - name: Write the drive script
+        run: |
+          cat > "$RUNNER_TEMP/harness.py" <<'PY'
+          """Drives a running Yab through its own bench socket and records what it answers."""
+          import json, os, pathlib, socket, statistics, subprocess, sys, time
+
+          SOCK, OUT, BID, MODE = sys.argv[1], pathlib.Path(sys.argv[2]), sys.argv[3], sys.argv[4]
+          OUT.mkdir(parents=True, exist_ok=True)
+          START = time.time()
+          LOG, RESULTS = [], {}
+
+          URLS = [
+              "https://www.youtube.com/",
+              "https://www.youtube.com/watch?v=aqz-KE-bpKQ",
+              "https://studio.youtube.com/",
+              "https://accounts.google.com/",
+              "https://drive.google.com/",
+              "https://docs.google.com/document/u/0/",
+              "https://workspace.google.com/products/sheets/",
+              "https://clickup.com/",
+              "https://app.clickup.com/login",
+              "https://www.notion.com/",
+              "https://www.notion.so/login",
+              "https://en.wikipedia.org/wiki/Motion_graphics",
+              "https://github.com/yetanotherbrowser/yab",
+              "https://vimeo.com/",
+              "https://www.figma.com/",
+          ]
+
+          def ask(req, timeout=90):
+              t0 = time.time()
+              try:
+                  with socket.socket(socket.AF_UNIX, socket.SOCK_STREAM) as s:
+                      s.settimeout(timeout)
+                      s.connect(SOCK)
+                      s.sendall((json.dumps(req) + "\n").encode())
+                      chunks = []
+                      while True:
+                          c = s.recv(1 << 16)
+                          if not c:
+                              break
+                          chunks.append(c)
+                  line = b"".join(chunks).split(b"\n", 1)[0]
+                  ans = json.loads(line or b"{}")
+              except Exception as e:
+                  ans = {"error": f"harness: {type(e).__name__}: {e}"}
+              LOG.append({"t": round(time.time() - START, 1), "request": req, "answer": ans, "ms": int((time.time() - t0) * 1000)})
+              return ans
+
+          def note(name, status, **evidence):
+              RESULTS[name] = {"status": status, **evidence}
+
+          def winshot(name):
+              return ask({"do": "winshot", "path": str(OUT / f"{name}-window.png")})
+
+          def screen(name):
+              p = OUT / f"{name}-screen.png"
+              try:
+                  r = subprocess.run(["screencapture", "-x", str(p)], capture_output=True, text=True, timeout=30)
+                  return {"rc": r.returncode, "bytes": p.stat().st_size if p.exists() else 0, "err": r.stderr[-300:]}
+              except Exception as e:
+                  return {"error": str(e)}
+
+          def osa(src):
+              return ask({"do": "applescript", "inprocess": True, "source": src})
+
+          def tabs():
+              return ask({"do": "tabs"}).get("tabs", [])
+
+          def new_tab(url):
+              """A real tab through Yab's AppleScript; a bench tab if that fails."""
+              before = {t.get("id") for t in tabs()}
+              r = osa(f'tell application id "{BID}" to make new tab with properties {{URL:"{url}"}}')
+              time.sleep(3)
+              fresh = [t for t in tabs() if t.get("id") not in before]
+              match = [t for t in fresh if url.rstrip("/").split("://")[1] in (t.get("url") or "")] or fresh
+              if match:
+                  return match[0]["id"], "applescript"
+              a = ask({"do": "open", "url": url})
+              return a.get("id"), f"bench (applescript said {r})"
+
+          def wait(tid, s=40):
+              return ask({"do": "wait", "id": tid, "seconds": s}, timeout=s + 30)
+
+          def section(fn):
+              try:
+                  fn()
+              except Exception as e:
+                  note(fn.__name__, "harness error", error=f"{type(e).__name__}: {e}")
+
+          def spaces():
+              steps = [ask({"do": "spacetray", "act": "open"}),
+                       ask({"do": "spacetray", "act": "name", "value": "Client A"})]
+              for _ in range(4):
+                  steps.append(ask({"do": "spacetray", "act": "forward"}))
+                  time.sleep(1)
+                  steps.append(ask({"do": "spacetray", "act": "state"}))
+              names = osa(f'tell application id "{BID}" to get title of every space of window 1')
+              focus = osa(f'tell application id "{BID}" to focus (space 1 of window 1)')
+              active = osa(f'tell application id "{BID}" to get title of active space of window 1')
+              made = "Client A" in json.dumps(names)
+              note("spaces", "created" if made else "not created", steps=steps, space_names=names,
+                   focus=focus, active_space=active, winshot=winshot("10-spaces"), screen=screen("10-spaces"))
+
+          def pins_and_folders():
+              ids, how = [], []
+              for u in ["https://example.com/", "https://example.org/", "https://example.net/",
+                        "https://www.iana.org/help/example-domains"]:
+                  tid, via = new_tab(u)
+                  ids.append(tid); how.append(via)
+                  if tid:
+                      wait(tid, 30)
+              acts = [ask({"do": "kept", "action": "pin", "ids": [ids[0]]}),
+                      ask({"do": "kept", "action": "keep", "ids": [ids[1], ids[2], ids[3]]}),
+                      ask({"do": "kept", "action": "folder", "ids": [ids[1], ids[2]], "name": "Client A docs"}),
+                      ask({"do": "kept", "action": "folder", "ids": [ids[3]], "name": "Inner"}),
+                      ask({"do": "kept", "action": "nest", "folder": "Inner", "into": "Client A docs"})]
+              state = ask({"do": "kept"})
+              locs = osa(f'tell application id "{BID}" to get {{URL, location}} of every tab of window 1')
+              note("pins_and_folders", "see evidence", tab_ids=ids, opened_via=how, actions=acts, kept_state=state,
+                   tab_locations=locs, winshot=winshot("20-pins-folders"), screen=screen("20-pins-folders"))
+
+          def split_view():
+              x, _ = new_tab("https://en.wikipedia.org/wiki/Split_screen_(computer_graphics)")
+              y, _ = new_tab("https://en.wikipedia.org/wiki/Video_editing")
+              z, _ = new_tab("https://en.wikipedia.org/wiki/Motion_graphics")
+              for t in (x, y, z):
+                  if t:
+                      wait(t, 30)
+              steps = [ask({"do": "select", "id": y}), ask({"do": "split", "act": "with", "id": x})]
+              time.sleep(2)
+              steps.append(ask({"do": "split"}))
+              two_win, two_scr = winshot("30-split-two"), screen("30-split-two")
+              steps.append(ask({"do": "split", "act": "with", "id": z}))
+              time.sleep(2)
+              steps.append(ask({"do": "split"}))
+              third_win = winshot("31-split-third-tab")
+              steps.append(ask({"do": "split", "act": "separate"}))
+              note("split_view", "see evidence", tabs=[x, y, z], steps=steps, winshot_two=two_win,
+                   screen_two=two_scr, winshot_third=third_win)
+
+          def peek():
+              base, _ = new_tab("https://en.wikipedia.org/wiki/Hyperlink")
+              if base:
+                  wait(base, 30)
+                  ask({"do": "select", "id": base})
+              steps = [ask({"do": "peek", "url": "https://en.wikipedia.org/wiki/Preview_(computing)"})]
+              time.sleep(5)
+              steps.append(ask({"do": "peek", "act": "status"}))
+              win, scr = winshot("40-peek"), screen("40-peek")
+              before = len(tabs())
+              steps.append(ask({"do": "peek", "act": "keep"}))
+              time.sleep(2)
+              steps.append(ask({"do": "peek", "act": "status"}))
+              after = tabs()
+              promoted = any("Preview_(computing)" in (t.get("url") or "") for t in after)
+              note("peek", "opened and kept as a tab" if promoted else "see evidence", steps=steps,
+                   tabs_before=before, tabs_after=len(after), promoted_to_tab=promoted, winshot=win, screen=scr)
+
+          def small_window():
+              steps = [ask({"do": "link", "url": "https://example.com/?from=another-app"})]
+              time.sleep(5)
+              steps.append(ask({"do": "links"}))
+              scr = screen("50-small-window")
+              steps.append(ask({"do": "link-keep"}))
+              time.sleep(2)
+              steps.append(ask({"do": "links"}))
+              kept = any("from=another-app" in (t.get("url") or "") for t in tabs())
+              steps.append(ask({"do": "link", "url": "https://example.org/?from=another-app-2"}))
+              time.sleep(3)
+              steps.append(ask({"do": "link-close"}))
+              steps.append(ask({"do": "links"}))
+              try:
+                  r = subprocess.run(["osascript", "-e",
+                                      f'tell application id "{BID}" to open location "https://example.net/?from=osascript"'],
+                                     capture_output=True, text=True, timeout=25)
+                  real = {"rc": r.returncode, "out": r.stdout[-300:], "err": r.stderr[-300:]}
+              except subprocess.TimeoutExpired:
+                  real = {"rc": None, "err": "timed out: a macOS Automation prompt probably waited"}
+              time.sleep(4)
+              steps.append(ask({"do": "links"}))
+              note("small_window", "opened and moved into tabs" if kept else "see evidence", steps=steps,
+                   moved_into_tabs=kept, real_handover_from_another_process=real, screen=scr)
+
+          # WebKit's page processes carry no owner in ps, so the ones that were
+          # running before Yab started (listed by the shell) are left out.
+          BASELINE = set()
+          try:
+              BASELINE = {int(x) for x in open(os.environ.get("YAB_BASELINE_PIDS", "/dev/null")).read().split()}
+          except Exception:
+              pass
+
+          def sample(seconds=60, every=5):
+              rows = []
+              for i in range(seconds // every + 1):
+                  out = subprocess.run(["ps", "-axo", "pid=,rss=,%cpu=,comm="], capture_output=True, text=True).stdout
+                  groups = {"app": [0, 0.0, 0], "chromium_helpers": [0, 0.0, 0], "webkit": [0, 0.0, 0]}
+                  for line in out.splitlines():
+                      parts = line.strip().split(None, 3)
+                      if len(parts) < 4:
+                          continue
+                      pid, r, c, comm = parts
+                      if int(pid) in BASELINE:
+                          continue
+                      if "/yab.app/Contents/MacOS/" in comm:
+                          g = "app"
+                      elif "YabCore" in comm:
+                          g = "chromium_helpers"
+                      elif "com.apple.WebKit" in comm:
+                          g = "webkit"
+                      else:
+                          continue
+                      groups[g][0] += int(r); groups[g][1] += float(c); groups[g][2] += 1
+                  row = {"t": i * every}
+                  for g, (r, c, n) in groups.items():
+                      row[g] = {"rss_mb": round(r / 1024, 1), "cpu_pct": round(c, 1), "processes": n}
+                  row["rss_mb"] = round(sum(v[0] for v in groups.values()) / 1024, 1)
+                  row["cpu_pct"] = round(sum(v[1] for v in groups.values()), 1)
+                  row["processes"] = sum(v[2] for v in groups.values())
+                  rows.append(row)
+                  time.sleep(every)
+              return rows
+
+          def perf():
+              pages = []
+              for u in URLS:
+                  a = ask({"do": "open", "url": u})
+                  tid = a.get("id")
+                  w = wait(tid, 45) if tid else {"error": "no tab", "open": a}
+                  pages.append({"url": u, "id": tid, "wait": w})
+              time.sleep(20)
+              info = {t.get("id"): t for t in tabs()}
+              ua = None
+              for i, p in enumerate(pages):
+                  tid = p["id"]
+                  if not tid:
+                      continue
+                  t = info.get(tid, {})
+                  p.update({k: t.get(k) for k in ("title", "url", "loading", "progress", "asleep")})
+                  tx = ask({"do": "text", "id": tid})
+                  p["text_chars"] = len(tx.get("text") or "")
+                  p["text_error"] = tx.get("error")
+                  p["shot"] = ask({"do": "shot", "id": tid, "path": str(OUT / f"page-{i:02d}.png"), "width": 1280})
+                  if ua is None:
+                      ua = ask({"do": "eval", "id": tid, "js": "navigator.userAgent"})
+              idle = ask({"do": "idle", "seconds": 10}, timeout=60)
+              rows = sample(60, 5)
+              rss = [r["rss_mb"] for r in rows]
+              cpu = [r["cpu_pct"] for r in rows]
+              summary = {"median_rss_mb": statistics.median(rss), "max_rss_mb": max(rss),
+                         "mean_cpu_pct": round(statistics.mean(cpu), 1), "max_cpu_pct": max(cpu),
+                         "processes_median": statistics.median([r["processes"] for r in rows]),
+                         "baseline_webkit_pids_excluded": len(BASELINE),
+                         "method": "sum of ps RSS and %CPU over the app, its YabCore helpers and the WebKit processes that started after it, every 5 s for 60 s, 20 s after the 15 pages loaded; RSS counts shared memory more than once"}
+              note("perf", "measured", engine_user_agent=ua, pages=pages, idle=idle, samples=rows, summary=summary,
+                   winshot=winshot("60-perf"), screen=screen("60-perf"))
+
+          try:
+              note("startup", "info", answer=ask({"do": "startup"}))
+              note("at_start", "info", probe=ask({"do": "probe"}), tabs=tabs(), winshot=winshot("00-start"), screen=screen("00-start"))
+              if MODE == "features":
+                  for fn in (spaces, pins_and_folders, split_view, peek, small_window):
+                      section(fn)
+              else:
+                  section(perf)
+              note("at_end", "info", probe=ask({"do": "probe"}), tabs=tabs())
+          finally:
+              (OUT / "results.json").write_text(json.dumps(RESULTS, indent=2, ensure_ascii=False))
+              (OUT / "socket-log.json").write_text(json.dumps(LOG, indent=2, ensure_ascii=False))
+          PY
+          python3 -m py_compile "$RUNNER_TEMP/harness.py" && echo "harness ok"
+
+      - name: Test mode - features (spaces, pins, folders, split, Peek, small window)
+        run: |
+          set -uo pipefail
+          run_world() {  # world, engine ("" = default), mode
+            W="$1"; ENG="$2"; MODE="$3"; D="out/official/$W"; mkdir -p "$D"
+            defaults write "dev.serafim.fast.test.$W" bench -bool true
+            defaults write "dev.serafim.fast.test.$W" spaces -bool true
+            defaults write "dev.serafim.fast.test.$W" welcomed -bool true
+            ENVS=(--env "YAB_PROBE=$W" --env "YAB_FEED=https://127.0.0.1:9/appcast.json")
+            [ -n "$ENG" ] && ENVS+=(--env "YAB_ENGINE=$ENG")
+            pgrep -f 'com\.apple\.WebKit' > "$D/webkit-pids-before.txt" || true
+            export YAB_BASELINE_PIDS="$PWD/$D/webkit-pids-before.txt"
+            open -n "${ENVS[@]}" /Applications/yab.app
+            S="$HOME/Library/Application Support/Yab ($W)/bench.sock"
+            for i in $(seq 1 90); do [ -S "$S" ] && break; sleep 1; done
+            [ -S "$S" ] && echo "socket up after ${i}s" > "$D/socket.txt" || { echo "socket never came up" > "$D/socket.txt"; ls -la "$HOME/Library/Application Support/" >> "$D/socket.txt"; }
+            sleep 5
+            python3 -I "$RUNNER_TEMP/harness.py" "$S" "$D" dev.serafim.fast "$MODE" || echo "harness exit $?" >> "$D/socket.txt"
+            pkill -f "/Applications/yab.app/Contents/MacOS/yab" || true
+            sleep 5
+          }
+          run_world review "" features
+          run_world perfdefault "" perf
+          run_world perfwebkit webkit perf
+
+      - name: Keep the results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: official-app
+          path: out/official
+          retention-days: 30
+          if-no-files-found: warn
+
+  dev-build:
+    name: Yab Dev from source
+    runs-on: macos-26
+    timeout-minutes: 100
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          repository: yetanotherbrowser/yab
+          path: yab
+          persist-credentials: false
+      - name: Build Yab Dev (ad hoc signed)
+        env:
+          YAB_SIGN_IDENTITY: '-'
+        run: |
+          set -uo pipefail
+          mkdir -p out/dev
+          {
+            echo "commit: $(git -C yab rev-parse HEAD)"
+            echo "version file: $(cat yab/VERSION)"
+            xcodebuild -version; swift --version; sw_vers
+          } > out/dev/source.txt 2>&1
+          cd yab
+          start=$(date +%s)
+          ./build.sh > ../out/dev/build.log 2>&1; rc=$?
+          echo "build exit: $rc  seconds: $(( $(date +%s) - start ))" >> ../out/dev/source.txt
+          tail -40 ../out/dev/build.log
+          exit $rc
+      - name: Check the bundle
+        run: |
+          A="yab/build/yab Dev.app"
+          { codesign --verify --deep --strict --verbose=2 "$A"; codesign -dv --verbose=4 "$A";
+            echo "update feed: $(/usr/libexec/PlistBuddy -c 'Print :YabFeed' "$A/Contents/Info.plist" 2>&1)";
+            echo "bundle id: $(/usr/libexec/PlistBuddy -c 'Print :CFBundleIdentifier' "$A/Contents/Info.plist")";
+          } > out/dev/bundle.txt 2>&1
+          cat out/dev/bundle.txt
+      - name: Launch normally and record what it contacts
+        run: |
+          set -uo pipefail
+          N=out/dev/network; mkdir -p "$N"
+          sudo nohup tcpdump -i any -n -l -tttt 'udp port 53' > "$N/dns.txt" 2> "$N/tcpdump.err" &
+          sudo sfltool dumpbtm > "$N/background-items-before.txt" 2>&1 || true
+          sleep 45
+          date +%s > "$N/launch-epoch.txt"
+          open "yab/build/yab Dev.app"
+          for i in $(seq 1 40); do
+            echo "=== $(date +%s)" >> "$N/connections.txt"
+            lsof -nP -iTCP -iUDP 2>/dev/null | grep -E '^(yab|com\.apple)' >> "$N/connections.txt" || true
+            sleep 3
+          done
+          screencapture -x "$N/launch-screen.png" > "$N/screencapture.txt" 2>&1; echo "rc=$?" >> "$N/screencapture.txt"
+          sudo sfltool dumpbtm > "$N/background-items-after.txt" 2>&1 || true
+          launchctl print "gui/$(id -u)" 2>/dev/null | grep -i serafim > "$N/launchctl.txt" || echo "no serafim jobs" > "$N/launchctl.txt"
+          ps -axo pid,rss,%cpu,command | grep -i 'yab Dev' | grep -v grep > "$N/processes.txt" || true
+          pkill -f "yab Dev.app/Contents/MacOS/yab" || true
+          sudo pkill tcpdump || true
+      - name: Keep the results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: dev-build
+          path: out/dev
+          retention-days: 30
+          if-no-files-found: warn
+
+  tests:
+    name: Yab's own tests
+    runs-on: macos-26
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          repository: yetanotherbrowser/yab
+          path: yab
+          persist-credentials: false
+      - name: Focused suites (sync encryption, updater, launch pings)
+        timeout-minutes: 60
+        run: |
+          set -uo pipefail
+          mkdir -p out/tests
+          echo "commit: $(git -C yab rev-parse HEAD)" > out/tests/source.txt
+          cd yab
+          FILTER='SyncKitTests|SyncClientTests|UpdaterTests|PreparedUpdateTests|ManualUpdateTests|ActivityRequestTests|InvitesTests|InviteInstallationTests|StampSinceTests|StampServerDateTests'
+          echo "filter: $FILTER" >> ../out/tests/source.txt
+          start=$(date +%s)
+          swift test --filter "$FILTER" > ../out/tests/focused.log 2>&1; rc=$?
+          echo "focused exit: $rc  seconds: $(( $(date +%s) - start ))" >> ../out/tests/source.txt
+          grep -E 'Executed [0-9]+ tests|Test run with|✘|error:' ../out/tests/focused.log | tail -60 > ../out/tests/focused-summary.txt || true
+          cat ../out/tests/focused-summary.txt
+      - name: Full suite
+        timeout-minutes: 80
+        continue-on-error: true
+        run: |
+          set -uo pipefail
+          cd yab
+          start=$(date +%s)
+          swift test > ../out/tests/full.log 2>&1; rc=$?
+          echo "full exit: $rc  seconds: $(( $(date +%s) - start ))" >> ../out/tests/source.txt
+          grep -E 'Executed [0-9]+ tests|Test run with|✘' ../out/tests/full.log | tail -80 > ../out/tests/full-summary.txt || true
+          cat ../out/tests/full-summary.txt
+      - name: Compress logs
+        if: always()
+        run: gzip -f out/tests/*.log || true
+      - name: Keep the results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: tests
+          path: out/tests
+          retention-days: 30
+          if-no-files-found: warn
+
+  collect:
+    name: Save results to the results branch
+    needs: [official-app, dev-build, tests]
+    if: always()
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          path: incoming
+      - name: Commit to the results branch
+        env:
+          TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          RUN: ${{ github.run_number }}
+          JOBS: "official-app=${{ needs.official-app.result }} dev-build=${{ needs.dev-build.result }} tests=${{ needs.tests.result }}"
+        run: |
+          set -euo pipefail
+          dest="runs/run-${RUN}"
+          git init -q out && cd out
+          git config user.name "yab-check"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git remote add origin "https://x-access-token:${TOKEN}@github.com/${REPO}.git"
+          if git fetch -q --depth 1 origin results 2>/dev/null; then git checkout -q -b results FETCH_HEAD; else git checkout -q --orphan results; fi
+          mkdir -p "$dest"
+          cp -R ../incoming/. "$dest/" 2>/dev/null || true
+          {
+            echo "# Yab check, run ${RUN}"
+            echo
+            echo "Finished $(date -u +'%Y-%m-%d %H:%M UTC'). Job results: ${JOBS}"
+            echo
+            echo "Files:"
+            (cd "$dest" && find . -type f | sort | sed 's/^/- /')
+          } > "$dest/README.md"
+          git add -A
+          git commit -qm "Yab check run ${RUN}" || echo "nothing to commit"
+          git push -q origin HEAD:results
+          echo "Results: https://github.com/${REPO}/tree/results/${dest}" >> "$GITHUB_STEP_SUMMARY"
