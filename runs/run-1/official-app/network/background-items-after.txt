@@ -1,0 +1,289 @@
+========================
+ Records for UID -2 : FFFFEEEE-DDDD-CCCC-BBBB-AAAAFFFFFFFE
+========================
+
+ ServiceManagement migrated: true
+ LaunchServices registered: false
+
+ Items:
+
+ #1:
+                 UUID: BED659C6-5C9D-48B3-9D5F-ABD4B1F9F675
+                 Name: (null)
+       Developer Name: (null)
+                 Type: developer (0x20)
+                Flags: [  ] (0)
+          Disposition: [disabled, allowed, not notified] (0x2)
+           Identifier: Unknown Developer
+                  URL: (null)
+           Generation: 0
+  Embedded Item Identifiers:
+    #1: 16.com.veertu.anka.addons.systemsetup
+
+ #2:
+                 UUID: 8EB10587-E930-41C7-85B7-F4A18A47A195
+                 Name: ankaupd.sh
+       Developer Name: (null)
+                 Type: legacy daemon (0x10010)
+                Flags: [ legacy ] (0x1)
+          Disposition: [enabled, allowed, not notified] (0x3)
+           Identifier: 16.com.veertu.anka.addons.ankaupd
+                  URL: file:///Library/LaunchDaemons/com.veertu.anka.addons.ankaupd.plist
+      Executable Path: /Library/Application Support/Veertu/Anka/addons/ankaupd.sh
+           Generation: 0
+    Parent Identifier: Unknown Developer
+
+ #3:
+                 UUID: 1353500D-0E03-469A-A62A-889E705BD5FD
+                 Name: change_hostname.sh
+       Developer Name: (null)
+                 Type: legacy daemon (0x10010)
+                Flags: [ legacy ] (0x1)
+          Disposition: [enabled, allowed, notified] (0xb)
+           Identifier: 16.change-hostname
+                  URL: file:///Library/LaunchDaemons/change_hostname.plist
+      Executable Path: /usr/local/bin/change_hostname.sh
+           Generation: 1
+    Parent Identifier: Unknown Developer
+
+ #4:
+                 UUID: B1D35A8D-BBB5-4B37-B780-2DE14924F158
+                 Name: launchctl
+       Developer Name: (null)
+                 Type: legacy daemon (0x10010)
+                Flags: [ legacy ] (0x1)
+          Disposition: [enabled, allowed, not notified] (0x3)
+           Identifier: 16.com.veertu.anka.addons.ssh
+                  URL: file:///Library/LaunchDaemons/com.veertu.anka.addons.ssh.plist
+      Executable Path: /bin/launchctl
+           Generation: 1
+    Parent Identifier: Unknown Developer
+
+ #5:
+                 UUID: C28AA0EE-24B4-4A23-82CC-28D53C418D46
+                 Name: systemsetup
+       Developer Name: (null)
+                 Type: legacy daemon (0x10010)
+                Flags: [ legacy ] (0x1)
+          Disposition: [enabled, allowed, not notified] (0x3)
+           Identifier: 16.com.veertu.anka.addons.systemsetup
+                  URL: file:///Library/LaunchDaemons/com.veertu.anka.addons.systemsetup.plist
+      Executable Path: /usr/sbin/systemsetup
+           Generation: 1
+    Parent Identifier: Unknown Developer
+
+ #6:
+                 UUID: 7F9D2965-7859-4D6C-8760-24C6A20B6A78
+                 Name: Veertu Inc
+       Developer Name: Veertu Inc
+                 Type: developer (0x20)
+                Flags: [  ] (0)
+          Disposition: [disabled, allowed, not notified] (0x2)
+           Identifier: Veertu Inc
+                  URL: (null)
+           Generation: 0
+  Embedded Item Identifiers:
+    #1: 16.com.veertu.anka.addons.proxy
+
+ #7:
+                 UUID: BDC6AE91-93E4-48B5-896C-4AE039EF0C9B
+                 Name: addonsd
+       Developer Name: Veertu Inc
+      Team Identifier: TT9FAWP6V4
+                 Type: legacy daemon (0x10010)
+                Flags: [ legacy ] (0x1)
+          Disposition: [enabled, allowed, not notified] (0x3)
+           Identifier: 16.com.veertu.anka.addons
+                  URL: file:///Library/LaunchDaemons/com.veertu.anka.addons.plist
+      Executable Path: /Library/Application Support/Veertu/Anka/addons/addonsd
+           Generation: 0
+    Parent Identifier: Veertu Inc
+
+ #8:
+                 UUID: 3D4737F0-1240-4647-BA65-C61A997CB5B1
+                 Name: proxyd
+       Developer Name: Veertu Inc
+      Team Identifier: TT9FAWP6V4
+                 Type: legacy daemon (0x10010)
+                Flags: [ legacy ] (0x1)
+          Disposition: [enabled, allowed, not notified] (0x3)
+           Identifier: 16.com.veertu.anka.addons.proxy
+                  URL: file:///Library/LaunchDaemons/com.veertu.anka.addons.proxy.plist
+      Executable Path: /Library/Application Support/Veertu/Anka/addons/proxyd
+           Generation: 0
+    Parent Identifier: Veertu Inc
+
+
+========================
+ Records for UID 0 : FFFFEEEE-DDDD-CCCC-BBBB-AAAA00000000
+========================
+
+ ServiceManagement migrated: false
+ LaunchServices registered: false
+
+ Items:
+
+ #1:
+                 UUID: BED659C6-5C9D-48B3-9D5F-ABD4B1F9F675
+                 Name: (null)
+       Developer Name: (null)
+                 Type: developer (0x20)
+                Flags: [  ] (0)
+          Disposition: [disabled, allowed, not notified] (0x2)
+           Identifier: Unknown Developer
+                  URL: (null)
+           Generation: 1
+
+ #2:
+                 UUID: 7F9D2965-7859-4D6C-8760-24C6A20B6A78
+                 Name: Veertu Inc
+       Developer Name: Veertu Inc
+                 Type: developer (0x20)
+                Flags: [  ] (0)
+          Disposition: [disabled, allowed, not notified] (0x2)
+           Identifier: Veertu Inc
+                  URL: (null)
+           Generation: 2
+
+
+========================
+ Records for UID 501 : B8AC1D1B-0FEC-4AE8-8C4F-0B5876D1A44E
+========================
+
+ ServiceManagement migrated: true
+ LaunchServices registered: true
+
+ Items:
+
+ #1:
+                 UUID: 23E01F89-00E1-476F-BEC3-6367923FE15E
+                 Name: (null)
+       Developer Name: (null)
+                 Type: developer (0x20)
+                Flags: [  ] (0)
+          Disposition: [disabled, allowed, not notified] (0x2)
+           Identifier: Unknown Developer
+                  URL: (null)
+           Generation: 1
+
+ #2:
+                 UUID: 47192BB0-BB16-4E80-ABE7-7DC88713CAA7
+                 Name: defaults
+       Developer Name: (null)
+                 Type: legacy agent (0x10008)
+                Flags: [ legacy ] (0x1)
+          Disposition: [enabled, allowed, not notified] (0x3)
+           Identifier: 8.com.veertu.anka.addons.locale
+                  URL: file:///Library/LaunchAgents/com.veertu.anka.addons.locale.plist
+      Executable Path: /usr/bin/defaults
+           Generation: 1
+    Parent Identifier: Unknown Developer
+
+ #3:
+                 UUID: 0DFC0C0B-2C7D-4156-9B05-3B102EAAF4A5
+                 Name: defaults
+       Developer Name: (null)
+                 Type: legacy agent (0x10008)
+                Flags: [ legacy ] (0x1)
+          Disposition: [enabled, allowed, not notified] (0x3)
+           Identifier: 8.com.veertu.anka.addons.screenunsaver
+                  URL: file:///Library/LaunchAgents/com.veertu.anka.addons.screenunsaver.plist
+      Executable Path: /usr/bin/defaults
+           Generation: 1
+    Parent Identifier: Unknown Developer
+
+ #4:
+                 UUID: 97DC1227-AF26-4B82-A31A-57E2424E1557
+                 Name: start_hca.sh
+       Developer Name: (null)
+                 Type: legacy agent (0x10008)
+                Flags: [ legacy ] (0x1)
+          Disposition: [enabled, allowed, notified] (0xb)
+           Identifier: 8.runner-provisioner
+                  URL: file:///Users/runner/Library/LaunchAgents/hca.plist
+      Executable Path: /opt/hca/start_hca.sh
+           Generation: 1
+    Parent Identifier: Unknown Developer
+
+ #5:
+                 UUID: F2C72119-EF4B-4D1E-95B2-2370F9F9A3CD
+                 Name: Veertu Inc
+       Developer Name: Veertu Inc
+                 Type: developer (0x20)
+                Flags: [  ] (0)
+          Disposition: [disabled, allowed, not notified] (0x2)
+           Identifier: Veertu Inc
+                  URL: (null)
+           Generation: 3
+
+ #6:
+                 UUID: 07B9657C-4872-457C-9958-DA8761D9419E
+                 Name: ankacpd
+       Developer Name: Veertu Inc
+      Team Identifier: TT9FAWP6V4
+                 Type: legacy agent (0x10008)
+                Flags: [ legacy ] (0x1)
+          Disposition: [enabled, allowed, not notified] (0x3)
+           Identifier: 8.com.veertu.anka.addons.ankacp
+                  URL: file:///Library/LaunchAgents/com.veertu.anka.addons.ankacp.plist
+      Executable Path: /Library/Application Support/Veertu/Anka/addons/ankacpd
+           Generation: 0
+    Parent Identifier: Veertu Inc
+
+ #7:
+                 UUID: 2EA91076-5E56-4664-ABE6-1D327BD9A389
+                 Name: ankarund
+       Developer Name: Veertu Inc
+      Team Identifier: TT9FAWP6V4
+                 Type: legacy agent (0x10008)
+                Flags: [ legacy ] (0x1)
+          Disposition: [enabled, allowed, not notified] (0x3)
+           Identifier: 8.com.veertu.anka.addons.ankarun
+                  URL: file:///Library/LaunchAgents/com.veertu.anka.addons.ankarun.plist
+      Executable Path: /Library/Application Support/Veertu/Anka/addons/ankarund
+           Generation: 0
+    Parent Identifier: Veertu Inc
+
+ #8:
+                 UUID: 6AD7398D-4E86-4F77-9A0F-C89FAADD8810
+                 Name: copypaste
+       Developer Name: Veertu Inc
+      Team Identifier: TT9FAWP6V4
+                 Type: legacy agent (0x10008)
+                Flags: [ legacy ] (0x1)
+          Disposition: [enabled, allowed, not notified] (0x3)
+           Identifier: 8.com.veertu.anka.addons.copypaste
+                  URL: file:///Library/LaunchAgents/com.veertu.anka.addons.copypaste.plist
+      Executable Path: /Library/Application Support/Veertu/Anka/addons/copypaste
+           Generation: 0
+    Parent Identifier: Veertu Inc
+
+ #9:
+                 UUID: 58AD5056-64C1-4AC7-B45F-18F006A620C0
+                 Name: Yab
+       Developer Name: 21st Labs Inc.
+      Team Identifier: 25UG4QYN9F
+                 Type: app (0x2)
+                Flags: [  ] (0)
+          Disposition: [disabled, allowed, notified] (0xa)
+           Identifier: 2.dev.serafim.fast
+                  URL: file:///Applications/yab.app/
+           Generation: 1
+    Bundle Identifier: dev.serafim.fast
+
+ #10:
+                 UUID: 113AB3DF-9BAD-4C70-BC59-53390F47BEB4
+                 Name: YabDockTile.docktileplugin
+       Developer Name: (null)
+      Team Identifier: 25UG4QYN9F
+                 Type: dock tile (0x80)
+                Flags: [  ] (0)
+          Disposition: [enabled, allowed, notified] (0xb)
+           Identifier: 128.dev.serafim.fast.docktile
+                  URL: Contents/Plugins/YabDockTile.docktileplugin
+           Generation: 1
+    Bundle Identifier: dev.serafim.fast.docktile
+    Parent Identifier: 2.dev.serafim.fast
+
+
+

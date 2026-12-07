@@ -1,0 +1,54 @@
+Executable=/Applications/yab.app/Contents/MacOS/yab
+Identifier=dev.serafim.fast
+Format=app bundle with Mach-O universal (x86_64 arm64)
+CodeDirectory v=20500 size=165276 flags=0x10000(runtime) hashes=5154+7 location=embedded
+VersionPlatform=1
+VersionMin=984064
+VersionSDK=1703936
+Hash type=sha256 size=32
+CandidateCDHash sha256=a84122384c4441a340b9ad5917a56e7e977bbaf6
+CandidateCDHashFull sha256=a84122384c4441a340b9ad5917a56e7e977bbaf6142786619d513b5a51ecd6cc
+Hash choices=sha256
+CMSDigest=a84122384c4441a340b9ad5917a56e7e977bbaf6142786619d513b5a51ecd6cc
+CMSDigestType=2
+Executable Segment base=0
+Executable Segment limit=79200256
+Executable Segment flags=0x1
+Page size=16384
+CDHash=a84122384c4441a340b9ad5917a56e7e977bbaf6
+Signature size=9048
+Authority=Developer ID Application: 21st Labs Inc. (25UG4QYN9F)
+Authority=Developer ID Certification Authority
+Authority=Apple Root CA
+Timestamp=Nov 20, 2026 at 5:17:21 PM
+Notarization Ticket=stapled
+Info.plist entries=40
+TeamIdentifier=25UG4QYN9F
+Runtime Version=26.0.0
+Sealed Resources version=2 rules=13 files=245
+Internal requirements count=1 size=176
+--prepared:/Applications/yab.app/Contents/PlugIns/YabDockTile.docktileplugin
+--validated:/Applications/yab.app/Contents/PlugIns/YabDockTile.docktileplugin
+--prepared:/Applications/yab.app/Contents/MacOS/YabUpdater
+--validated:/Applications/yab.app/Contents/MacOS/YabUpdater
+--prepared:/Applications/yab.app/Contents/Frameworks/YabCore.app
+--prepared:/Applications/yab.app/Contents/Frameworks/YabCore.app/Contents/Frameworks/YabCore Helper (GPU).app
+--prepared:/Applications/yab.app/Contents/Frameworks/YabCore.app/Contents/Frameworks/YabCore Helper (Plugin).app
+--validated:/Applications/yab.app/Contents/Frameworks/YabCore.app/Contents/Frameworks/YabCore Helper (GPU).app
+--validated:/Applications/yab.app/Contents/Frameworks/YabCore.app/Contents/Frameworks/YabCore Helper (Plugin).app
+--prepared:/Applications/yab.app/Contents/Frameworks/YabCore.app/Contents/Frameworks/YabCore Helper (Renderer).app
+--validated:/Applications/yab.app/Contents/Frameworks/YabCore.app/Contents/Frameworks/YabCore Helper (Renderer).app
+--prepared:/Applications/yab.app/Contents/Frameworks/YabCore.app/Contents/Frameworks/YabCore Helper (Alerts).app
+--validated:/Applications/yab.app/Contents/Frameworks/YabCore.app/Contents/Frameworks/YabCore Helper (Alerts).app
+--prepared:/Applications/yab.app/Contents/Frameworks/YabCore.app/Contents/Frameworks/YabCore Helper.app
+--validated:/Applications/yab.app/Contents/Frameworks/YabCore.app/Contents/Frameworks/YabCore Helper.app
+--prepared:/Applications/yab.app/Contents/Frameworks/YabCore.app/Contents/Frameworks/Chromium Embedded Framework.framework
+--validated:/Applications/yab.app/Contents/Frameworks/YabCore.app/Contents/Frameworks/Chromium Embedded Framework.framework
+--validated:/Applications/yab.app/Contents/Frameworks/YabCore.app
+/Applications/yab.app: valid on disk
+/Applications/yab.app: satisfies its Designated Requirement
+/Applications/yab.app: accepted
+source=Notarized Developer ID
+origin=Developer ID Application: 21st Labs Inc. (25UG4QYN9F)
+Processing: /Applications/yab.app
+The validate action worked!

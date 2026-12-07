@@ -1,0 +1,11 @@
+ProductName:		macOS
+ProductVersion:		26.7.2
+BuildVersion:		25G332
+arch: arm64
+Apple M1 (Virtual)
+cores: 3  memory_gb: 7
+sudo: yes
+assessments enabled
+network services:
+An asterisk (*) denotes that a network service is disabled.
+Ethernet

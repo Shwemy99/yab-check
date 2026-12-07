@@ -1,0 +1,6 @@
+zip url: https://8hauzhgbhxiipn9a.public.blob.vercel-storage.com/releases/yab-0.51.0-202611200740.zip
+appcast sha256: 74664de647f8ba975014a9bb50471bdd20faaa504c3fc095a804511a50e95f47
+zip sha256:     74664de647f8ba975014a9bb50471bdd20faaa504c3fc095a804511a50e95f47
+RESULT: MATCH
+zip bytes: 251778919  dmg bytes: 280303327
+dmg sha256: fe331fb3d268075f0abce1afe757bfd0be7d1a7735bbcb63bafa8e89d4963fa3

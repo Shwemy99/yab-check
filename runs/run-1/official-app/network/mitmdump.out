@@ -1,0 +1,1764 @@
+[17:54:40.404] Loading script /Users/runner/work/_temp/mitm_log.py
+[17:54:40.405] HTTP(S) proxy listening at 127.0.0.1:8080.
+[17:54:42.962][127.0.0.1:49172] client connect
+[17:54:42.967][127.0.0.1:49173] client connect
+[17:54:43.076][127.0.0.1:49172] server connect configuration.apple.com:443 (17.253.5.148:443)
+[17:54:43.084][127.0.0.1:49173] server connect updates.cdn-apple.com:443 (17.253.5.145:443)
+[17:54:43.594][127.0.0.1:49173] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for updates.cdn-apple.com, this may indicate that the client does not trust the proxy's certificate.
+[17:54:43.602][127.0.0.1:49173] client disconnect
+[17:54:43.603][127.0.0.1:49173] server disconnect updates.cdn-apple.com:443 (17.253.5.145:443)
+[17:54:43.626][127.0.0.1:49176] client connect
+[17:54:43.649][127.0.0.1:49178] client connect
+[17:54:43.671][127.0.0.1:49172] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for configuration.apple.com, this may indicate that the client does not trust the proxy's certificate.
+[17:54:43.677][127.0.0.1:49172] client disconnect
+[17:54:43.677][127.0.0.1:49172] server disconnect configuration.apple.com:443 (17.253.5.148:443)
+[17:54:43.716][127.0.0.1:49176] server connect xp.apple.com:443 (17.253.5.159:443)
+[17:54:43.718][127.0.0.1:49178] server connect gdmf.apple.com:443 (17.23.18.34:443)
+[17:54:43.786][127.0.0.1:49178] Server TLS handshake failed. Certificate verify failed: self-signed certificate in certificate chain
+[17:54:43.786][127.0.0.1:49178] Unable to establish TLS connection with server (Certificate verify failed: self-signed certificate in certificate chain). Trying to establish TLS with client anyway. If you plan to redirect requests away from this server, consider setting `connection_strategy` to `lazy` to suppress early connections.
+[17:54:43.792][127.0.0.1:49178] server disconnect gdmf.apple.com:443 (17.23.18.34:443)
+[17:54:43.831][127.0.0.1:49178] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for gdmf.apple.com, this may indicate that the client does not trust the proxy's certificate.
+[17:54:43.866][127.0.0.1:49176] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for xp.apple.com, this may indicate that the client does not trust the proxy's certificate.
+[17:54:43.873][127.0.0.1:49180] client connect
+[17:54:43.875][127.0.0.1:49181] client connect
+[17:54:43.876][127.0.0.1:49182] client connect
+[17:54:43.879][127.0.0.1:49178] client disconnect
+[17:54:43.879][127.0.0.1:49176] client disconnect
+[17:54:43.880][127.0.0.1:49176] server disconnect xp.apple.com:443 (17.253.5.159:443)
+[17:54:43.949][127.0.0.1:49180] server connect xp.apple.com:443 (17.253.5.159:443)
+[17:54:43.952][127.0.0.1:49181] server connect xp.apple.com:443 (17.253.5.159:443)
+[17:54:43.969][127.0.0.1:49182] server connect swscan.apple.com:443 (184.28.148.217:443)
+[17:54:44.049][127.0.0.1:49180] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for xp.apple.com, this may indicate that the client does not trust the proxy's certificate.
+[17:54:44.062][127.0.0.1:49181] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for xp.apple.com, this may indicate that the client does not trust the proxy's certificate.
+[17:54:44.074][127.0.0.1:49186] client connect
+[17:54:44.075][127.0.0.1:49180] client disconnect
+[17:54:44.076][127.0.0.1:49180] server disconnect xp.apple.com:443 (17.253.5.159:443)
+[17:54:44.078][127.0.0.1:49181] client disconnect
+[17:54:44.086][127.0.0.1:49181] server disconnect xp.apple.com:443 (17.253.5.159:443)
+[17:54:44.091][127.0.0.1:49182] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for swscan.apple.com, this may indicate that the client does not trust the proxy's certificate.
+[17:54:44.102][127.0.0.1:49182] client disconnect
+[17:54:44.116][127.0.0.1:49182] server disconnect swscan.apple.com:443 (184.28.148.217:443)
+[17:54:44.160][127.0.0.1:49186] server connect xp.apple.com:443 (17.253.5.159:443)
+[17:54:44.248][127.0.0.1:49186] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for xp.apple.com, this may indicate that the client does not trust the proxy's certificate.
+[17:54:44.255][127.0.0.1:49188] client connect
+[17:54:44.256][127.0.0.1:49186] client disconnect
+[17:54:44.258][127.0.0.1:49186] server disconnect xp.apple.com:443 (17.253.5.159:443)
+[17:54:44.333][127.0.0.1:49188] server connect xp.apple.com:443 (17.253.5.159:443)
+[17:54:44.422][127.0.0.1:49188] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for xp.apple.com, this may indicate that the client does not trust the proxy's certificate.
+[17:54:44.430][127.0.0.1:49188] client disconnect
+[17:54:44.430][127.0.0.1:49188] server disconnect xp.apple.com:443 (17.253.5.159:443)
+[17:54:54.408][127.0.0.1:49191] client connect
+[17:54:54.512][127.0.0.1:49191] server connect mesu.apple.com:443 (17.253.5.146:443)
+[17:54:54.648][127.0.0.1:49191] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for mesu.apple.com, this may indicate that the client does not trust the proxy's certificate.
+[17:54:54.650][127.0.0.1:49191] client disconnect
+[17:54:54.650][127.0.0.1:49191] server disconnect mesu.apple.com:443 (17.253.5.146:443)
+[17:54:55.870][127.0.0.1:49193] client connect
+[17:54:55.940][127.0.0.1:49193] server connect bag.itunes.apple.com:443 (17.253.5.142:443)
+127.0.0.1:49193: GET https://bag.itunes.apple.com/bag.xml?deviceClass=Macint… HTTP/2.0
+     << HTTP/2.0 200 OK 4.9k
+[17:55:14.585][127.0.0.1:49195] client connect
+[17:55:14.687][127.0.0.1:49195] server connect device-config.pcms.apple.com:443 (17.253.5.150:443)
+127.0.0.1:49195: GET https://device-config.pcms.apple.com/transform-service/… HTTP/2.0
+     << HTTP/2.0 204 No Content 0b
+[17:55:16.016][127.0.0.1:49197] client connect
+[17:55:16.087][127.0.0.1:49197] server connect gdmf.apple.com:443 (17.23.18.34:443)
+[17:55:16.154][127.0.0.1:49197] Server TLS handshake failed. Certificate verify failed: self-signed certificate in certificate chain
+[17:55:16.155][127.0.0.1:49197] Unable to establish TLS connection with server (Certificate verify failed: self-signed certificate in certificate chain). Trying to establish TLS with client anyway. If you plan to redirect requests away from this server, consider setting `connection_strategy` to `lazy` to suppress early connections.
+[17:55:16.159][127.0.0.1:49197] server disconnect gdmf.apple.com:443 (17.23.18.34:443)
+[17:55:16.328][127.0.0.1:49197] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for gdmf.apple.com, this may indicate that the client does not trust the proxy's certificate.
+[17:55:16.333][127.0.0.1:49197] client disconnect
+[17:55:16.685][127.0.0.1:49199] client connect
+[17:55:16.717][127.0.0.1:49201] client connect
+[17:55:16.719][127.0.0.1:49199] server connect configuration.apple.com:443 (23.221.1.114:443)
+[17:55:16.776][127.0.0.1:49199] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for configuration.apple.com, this may indicate that the client does not trust the proxy's certificate.
+[17:55:16.777][127.0.0.1:49199] client disconnect
+[17:55:16.777][127.0.0.1:49199] server disconnect configuration.apple.com:443 (23.221.1.114:443)
+[17:55:16.803][127.0.0.1:49201] server connect calendars.icloud.com:443 (17.248.192.8:443)
+[17:55:16.952][127.0.0.1:49203] client connect
+[17:55:17.057][127.0.0.1:49203] server connect bag.itunes.apple.com:443 (17.253.5.136:443)
+[17:55:17.113][127.0.0.1:49205] client connect
+[17:55:17.161][127.0.0.1:49205] server connect itunes.apple.com:443 (23.221.1.114:443)
+127.0.0.1:49201: GET https://calendars.icloud.com/holidays/us_en-us.ics/ HTTP/2.0
+     << HTTP/2.0 200 OK 6.2k
+[17:55:17.190][127.0.0.1:49201] client disconnect
+[17:55:17.191][127.0.0.1:49201] server disconnect calendars.icloud.com:443 (17.248.192.8:443)
+127.0.0.1:49203: GET https://bag.itunes.apple.com/bag.xml?deviceClass=Macint… HTTP/2.0
+     << HTTP/2.0 200 OK 1.0k
+[17:55:17.227][127.0.0.1:49205] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for itunes.apple.com, this may indicate that the client does not trust the proxy's certificate.
+[17:55:17.228][127.0.0.1:49207] client connect
+[17:55:17.228][127.0.0.1:49205] client disconnect
+[17:55:17.229][127.0.0.1:49205] server disconnect itunes.apple.com:443 (23.221.1.114:443)
+[17:55:17.249][127.0.0.1:49207] server connect itunes.apple.com:443 (23.221.1.114:443)
+[17:55:17.297][127.0.0.1:49207] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for itunes.apple.com, this may indicate that the client does not trust the proxy's certificate.
+[17:55:17.299][127.0.0.1:49207] client disconnect
+[17:55:17.299][127.0.0.1:49207] server disconnect itunes.apple.com:443 (23.221.1.114:443)
+[17:55:17.301][127.0.0.1:49209] client connect
+[17:55:17.324][127.0.0.1:49209] server connect itunes.apple.com:443 (23.221.1.114:443)
+[17:55:17.376][127.0.0.1:49209] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for itunes.apple.com, this may indicate that the client does not trust the proxy's certificate.
+[17:55:17.379][127.0.0.1:49209] client disconnect
+[17:55:17.379][127.0.0.1:49209] server disconnect itunes.apple.com:443 (23.221.1.114:443)
+[17:55:27.444][127.0.0.1:49212] client connect
+[17:55:27.549][127.0.0.1:49212] server connect ocsp2.apple.com:443 (17.253.5.144:443)
+127.0.0.1:49212: GET https://ocsp2.apple.com/ocsp03-wwdrg506/ME8wTTBLMEkwRzA… HTTP/2.0
+     << HTTP/2.0 200 OK 2.6k
+127.0.0.1:49212: GET https://ocsp2.apple.com/ocsp03-applerootca/MFMwUTBPME0w… HTTP/2.0
+     << HTTP/2.0 200 OK 1.4k
+[17:55:30.248][127.0.0.1:49214] client connect
+[17:55:31.398][127.0.0.1:49214] server connect wps.apple.com:443 (17.33.193.50:443)
+[17:55:31.399][127.0.0.1:49216] client connect
+[17:55:31.399][127.0.0.1:49217] client connect
+[17:55:31.399][127.0.0.1:49218] client connect
+[17:55:31.399][127.0.0.1:49219] client connect
+[17:55:33.687][127.0.0.1:49219] server connect ssl.gstatic.com:443 (142.251.156.120:443)
+[17:55:33.694][127.0.0.1:49217] server connect meet.new:443 (216.239.32.29:443)
+[17:55:33.695][127.0.0.1:49216] server connect docs.new:443 (216.239.32.29:443)
+[17:55:33.695][127.0.0.1:49218] server connect meet.google.com:443 (142.251.156.5:443)
+[17:55:33.777][127.0.0.1:49214] Server TLS handshake failed. Certificate verify failed: self-signed certificate in certificate chain
+[17:55:33.812][127.0.0.1:49214] Unable to establish TLS connection with server (Certificate verify failed: self-signed certificate in certificate chain). Trying to establish TLS with client anyway. If you plan to redirect requests away from this server, consider setting `connection_strategy` to `lazy` to suppress early connections.
+[17:55:33.823][127.0.0.1:49224] client connect
+[17:55:33.889][127.0.0.1:49214] server disconnect wps.apple.com:443 (17.33.193.50:443)
+[17:55:33.918][127.0.0.1:49214] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for wps.apple.com, this may indicate that the client does not trust the proxy's certificate.
+[17:55:34.111][127.0.0.1:49225] client connect
+[17:55:34.128][127.0.0.1:49226] client connect
+[17:55:34.134][127.0.0.1:49214] client disconnect
+127.0.0.1:49219: GET https://ssl.gstatic.com/docs/documents/images/kix-favic… HTTP/2.0
+     << HTTP/2.0 200 OK 1.8k
+127.0.0.1:49218: GET https://meet.google.com/ HTTP/2.0
+     << HTTP/2.0 302 Found 0b
+[17:55:34.609][127.0.0.1:49227] client connect
+127.0.0.1:49217: GET https://meet.new/ HTTP/2.0
+     << HTTP/2.0 302 Found 246b
+127.0.0.1:49216: GET https://docs.new/ HTTP/2.0
+     << HTTP/2.0 302 Found 252b
+[17:55:34.794][127.0.0.1:49230] client connect
+[17:55:34.794][127.0.0.1:49231] client connect
+[17:55:34.805][127.0.0.1:49224] server connect mail.google.com:443 (142.251.121.18:443)
+[17:55:34.806][127.0.0.1:49225] server connect wps.apple.com:443 (17.33.194.146:443)
+[17:55:34.810][127.0.0.1:49233] client connect
+[17:55:34.914][127.0.0.1:49226] server connect yetanotherbrowser.com:443 (216.150.1.65:443)
+127.0.0.1:49218: GET https://meet.google.com/about HTTP/2.0
+     << HTTP/2.0 302 Found 226b
+[17:55:35.005][127.0.0.1:49227] server connect yetanotherbrowser.com:443 (216.150.1.65:443)
+[17:55:35.018][127.0.0.1:49230] server connect yetanotherbrowser.com:443 (216.150.1.65:443)
+127.0.0.1:49218: GET https://meet.google.com/new?authuser=0&hs=178 HTTP/2.0
+     << HTTP/2.0 302 Found 0b
+[17:55:35.101][127.0.0.1:49231] server connect yetanotherbrowser.com:443 (216.150.1.65:443)
+[17:55:35.223][127.0.0.1:49237] client connect
+[17:55:35.379][127.0.0.1:49225] Server TLS handshake failed. Certificate verify failed: self-signed certificate in certificate chain
+[17:55:35.386][127.0.0.1:49225] Unable to establish TLS connection with server (Certificate verify failed: self-signed certificate in certificate chain). Trying to establish TLS with client anyway. If you plan to redirect requests away from this server, consider setting `connection_strategy` to `lazy` to suppress early connections.
+[17:55:35.389][127.0.0.1:49239] client connect
+[17:55:35.428][127.0.0.1:49233] server connect docs.google.com:443 (142.251.214.46:443)
+[17:55:35.432][127.0.0.1:49225] server disconnect wps.apple.com:443 (17.33.194.146:443)
+[17:55:35.446][127.0.0.1:49225] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for wps.apple.com, this may indicate that the client does not trust the proxy's certificate.
+[17:55:35.494][127.0.0.1:49225] client disconnect
+[17:55:35.518][127.0.0.1:49239] server connect accounts.google.com:443 (142.250.31.84:443)
+[17:55:35.546][127.0.0.1:49237] server connect apps.google.com:443 (142.251.218.110:443)
+127.0.0.1:49224: GET https://mail.google.com/ HTTP/2.0
+     << HTTP/2.0 301 Moved Permanently 177b
+127.0.0.1:49226: POST https://yetanotherbrowser.com/api/invites/status HTTP/2.0
+     << HTTP/2.0 200 OK 69b
+127.0.0.1:49230: POST https://yetanotherbrowser.com/api/activity HTTP/2.0
+     << HTTP/2.0 200 OK 17b
+127.0.0.1:49239: GET https://accounts.google.com/ServiceLogin?ltmpl=meet&con… HTTP/2.0
+     << HTTP/2.0 302 Found 0b
+[17:55:35.729][127.0.0.1:49242] client connect
+[17:55:35.732][127.0.0.1:49243] client connect
+127.0.0.1:49227: GET https://yetanotherbrowser.com/appcast.json?b=2026112007… HTTP/2.0
+     << HTTP/2.0 200 OK 1.3k
+127.0.0.1:49231: POST https://yetanotherbrowser.com/api/invites/stamp HTTP/2.0
+     << HTTP/2.0 200 OK 190b
+127.0.0.1:49224: GET https://mail.google.com/mail/ HTTP/2.0
+     << HTTP/2.0 301 Moved Permanently 0b
+[17:55:35.924][127.0.0.1:49243] server connect yetanotherbrowser.com:443 (216.150.1.65:443)
+127.0.0.1:49233: GET https://docs.google.com/document/u/0/create?usp=dot_new HTTP/2.0
+     << HTTP/2.0 302 Found 0b
+127.0.0.1:49239: GET https://accounts.google.com/v3/signin/identifier?contin… HTTP/2.0
+     << HTTP/2.0 200 OK 180k
+[17:55:35.974][127.0.0.1:49242] server connect pancake.apple.com:443 (17.253.5.160:443)
+127.0.0.1:49217: GET https://meet.new/favicon.ico HTTP/2.0
+     << HTTP/2.0 200 OK 1.5k
+127.0.0.1:49239: GET https://accounts.google.com/ServiceLogin?service=wise&p… HTTP/2.0
+     << HTTP/2.0 302 Found 0b
+127.0.0.1:49237: GET https://apps.google.com/meet/ HTTP/2.0
+     << HTTP/2.0 302 Found 240b
+127.0.0.1:49224: GET https://mail.google.com/mail/u/0/ HTTP/2.0
+     << HTTP/2.0 302 Found 0b
+[17:55:36.112][127.0.0.1:49246] client connect
+[17:55:36.112][127.0.0.1:49247] client connect
+127.0.0.1:49239: GET https://accounts.google.com/ServiceLogin?service=mail&p… HTTP/2.0
+     << HTTP/2.0 302 Found 0b
+127.0.0.1:49243: GET https://yetanotherbrowser.com/store/catalog.json HTTP/2.0
+     << HTTP/2.0 200 OK 9.4k
+127.0.0.1:49242: GET https://pancake.apple.com/bags/maple/aed6b7aa2a0511a9bb…
+              << 200 OK 5.7k
+[17:55:36.227][127.0.0.1:49247] server connect workspace.google.com:443 (142.251.214.46:443)
+[17:55:36.228][127.0.0.1:49246] server connect drive.google.com:443 (142.251.219.14:443)
+127.0.0.1:49239: GET https://accounts.google.com/v3/signin/identifier?contin… HTTP/2.0
+     << HTTP/2.0 200 OK 176k
+127.0.0.1:49239: GET https://accounts.google.com/v3/signin/identifier?contin… HTTP/2.0
+     << HTTP/2.0 200 OK 181k
+127.0.0.1:49216: GET https://docs.new/favicon.ico HTTP/2.0
+     << HTTP/2.0 200 OK 1.5k
+[17:55:36.310][127.0.0.1:49250] client connect
+127.0.0.1:49224: GET https://mail.google.com/favicon.ico HTTP/2.0
+     << HTTP/2.0 302 Found 0b
+[17:55:36.429][127.0.0.1:49250] server connect calendar.google.com:443 (142.251.218.142:443)
+127.0.0.1:49219: GET https://ssl.gstatic.com/ui/v1/icons/mail/images/favicon… HTTP/2.0
+     << HTTP/2.0 200 OK 26.8k
+127.0.0.1:49246: GET https://drive.google.com/ HTTP/2.0
+     << HTTP/2.0 302 Found 0b
+[17:55:36.516][127.0.0.1:49252] client connect
+127.0.0.1:49239: GET https://accounts.google.com/ServiceLogin?service=wise&p… HTTP/2.0
+     << HTTP/2.0 302 Found 0b
+[17:55:36.600][127.0.0.1:49252] server connect maps.google.com:443 (142.251.218.142:443)
+127.0.0.1:49247: GET https://workspace.google.com/products/meet/ HTTP/2.0
+     << HTTP/2.0 200 OK 82.5k
+127.0.0.1:49218: GET https://meet.google.com/favicon.ico HTTP/2.0
+     << HTTP/2.0 302 Found 0b
+[17:55:36.671][127.0.0.1:49254] client connect
+127.0.0.1:49239: GET https://accounts.google.com/v3/signin/identifier?contin… HTTP/2.0
+     << HTTP/2.0 200 OK 180k
+[17:55:36.716][127.0.0.1:49254] server connect www.gstatic.com:443 (142.251.156.120:443)
+127.0.0.1:49250: GET https://calendar.google.com/ HTTP/2.0
+     << HTTP/2.0 302 Found 0b
+127.0.0.1:49254: GET https://www.gstatic.com/meet/icons/favicon-2026-v2.png HTTP/2.0
+     << HTTP/2.0 200 OK 536b
+[17:55:36.762][127.0.0.1:49256] client connect
+127.0.0.1:49252: GET https://maps.google.com/ HTTP/2.0
+     << HTTP/2.0 302 Found 225b
+127.0.0.1:49246: GET https://drive.google.com/favicon.ico HTTP/2.0
+     << HTTP/2.0 302 Found 287b
+127.0.0.1:49219: GET https://ssl.gstatic.com/images/branding/productlogos/dr… HTTP/2.0
+     << HTTP/2.0 200 OK 1.1k
+127.0.0.1:49250: GET https://calendar.google.com/calendar/u/0/r HTTP/2.0
+     << HTTP/2.0 302 Found 0b
+[17:55:36.895][127.0.0.1:49256] server connect google.com:443 (142.251.218.174:443)
+[17:55:36.897][127.0.0.1:49258] client connect
+127.0.0.1:49252: GET https://maps.google.com/maps HTTP/2.0
+     << HTTP/2.0 302 Found 224b
+127.0.0.1:49239: GET https://accounts.google.com/ServiceLogin?service=cl&pas… HTTP/2.0
+     << HTTP/2.0 302 Found 0b
+[17:55:36.959][127.0.0.1:49260] client connect
+[17:55:36.966][127.0.0.1:49258] server connect figma.com:443 (3.167.246.26:443)
+[17:55:36.984][127.0.0.1:49260] server connect www.google.com:443 (142.251.157.119:443)
+127.0.0.1:49239: GET https://accounts.google.com/v3/signin/identifier?contin… HTTP/2.0
+     << HTTP/2.0 200 OK 177k
+127.0.0.1:49256: GET https://google.com/ HTTP/2.0
+     << HTTP/2.0 301 Moved Permanently 220b
+127.0.0.1:49260: GET https://www.google.com/maps HTTP/2.0
+     << HTTP/2.0 200 OK 60.8k
+127.0.0.1:49260: GET https://www.google.com/images/branding/product/ico/web_… HTTP/2.0
+     << HTTP/2.0 200 OK 1.4k
+[17:55:37.161][127.0.0.1:49262] client connect
+[17:55:37.184][127.0.0.1:49262] server connect vercel.com:443 (64.239.109.129:443)
+127.0.0.1:49250: GET https://calendar.google.com/favicon.ico HTTP/2.0
+     << HTTP/2.0 302 Found 0b
+127.0.0.1:49258: GET https://figma.com/ HTTP/2.0
+     << HTTP/2.0 301 Moved Permanently 0b
+[17:55:37.233][127.0.0.1:49264] client connect
+127.0.0.1:49260: GET https://www.google.com/ HTTP/2.0
+     << HTTP/2.0 200 OK 66.8k
+127.0.0.1:49254: GET https://www.gstatic.com/images/branding/searchlogo/ico/… HTTP/2.0
+     << HTTP/2.0 200 OK 1.3k
+[17:55:37.264][127.0.0.1:49265] client connect
+127.0.0.1:49262: GET https://vercel.com/ HTTP/2.0
+     << HTTP/2.0 200 OK 53.0k
+[17:55:37.306][127.0.0.1:49268] client connect
+[17:55:37.309][127.0.0.1:49265] server connect notion.so:443 (208.103.161.17:443)
+[17:55:37.310][127.0.0.1:49264] server connect www.figma.com:443 (3.167.246.26:443)
+127.0.0.1:49265: GET https://notion.so/ HTTP/2.0
+     << HTTP/2.0 301 Moved Permanently 167b
+[17:55:37.365][127.0.0.1:49270] client connect
+127.0.0.1:49250: GET https://calendar.google.com/calendar/favicon.ico HTTP/2.0
+     << HTTP/2.0 404 Not Found 919b
+[17:55:37.414][127.0.0.1:49268] server connect assets.vercel.com:443 (23.51.200.207:443)
+[17:55:37.423][127.0.0.1:49270] server connect www.notion.so:443 (208.103.161.17:443)
+127.0.0.1:49250: GET https://calendar.google.com/googlecalendar/images/favic… HTTP/2.0
+     << HTTP/2.0 200 OK 299b
+127.0.0.1:49270: GET https://www.notion.so/ HTTP/2.0
+     << HTTP/2.0 307 Temporary Redirect 0b
+[17:55:37.495][127.0.0.1:49272] client connect
+[17:55:37.497][127.0.0.1:49273] client connect
+[17:55:37.533][127.0.0.1:49272] server connect linear.app:443 (172.64.147.211:443)
+[17:55:37.533][127.0.0.1:49273] server connect www.notion.com:443 (208.103.161.16:443)
+127.0.0.1:49264: GET https://www.figma.com/ HTTP/2.0
+     << HTTP/2.0 200 OK 240k
+[17:55:37.603][127.0.0.1:49276] client connect
+127.0.0.1:49273: GET https://www.notion.com/ HTTP/2.0
+     << HTTP/2.0 200 OK 27.8k
+127.0.0.1:49268: GET https://assets.vercel.com/image/upload/q_auto/front/fav… HTTP/2.0
+     << HTTP/2.0 200 OK 265b
+[17:55:37.672][127.0.0.1:49276] server connect static.figma.com:443 (18.238.152.57:443)
+[17:55:37.679][127.0.0.1:49278] client connect
+127.0.0.1:49272: GET https://linear.app/ HTTP/2.0
+     << HTTP/2.0 200 OK 182k
+127.0.0.1:49273: GET https://www.notion.com/front-static/logo-ios.png HTTP/2.0
+     << HTTP/2.0 200 OK 7.9k
+[17:55:37.704][127.0.0.1:49279] client connect
+[17:55:37.730][127.0.0.1:49279] server connect discord.com:443 (162.159.137.232:443)
+127.0.0.1:49272: GET https://linear.app/static/apple-touch-icon.png?v=2 HTTP/2.0
+     << HTTP/2.0 200 OK 24.7k
+[17:55:37.769][127.0.0.1:49282] client connect
+127.0.0.1:49276: GET https://static.figma.com/app/icon/2/touch-76.png HTTP/2.0
+     << HTTP/2.0 200 OK 1.2k
+[17:55:37.802][127.0.0.1:49278] server connect slack.com:443 (44.234.235.93:443)
+[17:55:37.805][127.0.0.1:49283] client connect
+[17:55:37.811][127.0.0.1:49282] server connect linkedin.com:443 (130.211.32.14:443)
+127.0.0.1:49279: GET https://discord.com/ HTTP/2.0
+     << HTTP/2.0 200 OK 21.8k
+[17:55:37.856][127.0.0.1:49283] server connect instagram.com:443 (57.144.74.34:443)
+[17:55:37.883][127.0.0.1:49286] client connect
+127.0.0.1:49282: GET https://linkedin.com/ HTTP/2.0
+     << HTTP/2.0 200 OK 7.8k
+[17:55:37.948][127.0.0.1:49286] server connect cdn.prod.website-files.com:443 (104.18.161.117:443)
+127.0.0.1:49283: GET https://instagram.com/ HTTP/2.0
+     << HTTP/2.0 301 Moved Permanently 0b
+[17:55:38.002][127.0.0.1:49288] client connect
+127.0.0.1:49282: GET https://linkedin.com/favicon.ico HTTP/2.0
+     << HTTP/2.0 301 Moved Permanently 0b
+127.0.0.1:49286: GET https://cdn.prod.website-files.com/6257adef93867e50d84d… HTTP/2.0
+     << HTTP/2.0 200 OK 10.2k
+[17:55:38.137][127.0.0.1:49289] client connect
+[17:55:38.138][127.0.0.1:49288] server connect www.instagram.com:443 (57.144.74.34:443)
+[17:55:38.144][127.0.0.1:49291] client connect
+[17:55:38.182][127.0.0.1:49291] server connect claude.ai:443 (160.79.104.10:443)
+127.0.0.1:49278: GET https://slack.com/ HTTP/2.0
+     << HTTP/2.0 200 OK 27.8k
+[17:55:38.220][127.0.0.1:49289] server connect www.linkedin.com:443 (172.64.146.215:443)
+[17:55:38.233][127.0.0.1:49294] client connect
+[17:55:38.360][127.0.0.1:49291] Swallowing HTTP/2 informational response: 103 Early Hints
+127.0.0.1:49291: GET https://claude.ai/ HTTP/2.0
+     << HTTP/2.0 403 Forbidden 2.8k
+[17:55:38.394][127.0.0.1:49294] server connect a.slack-edge.com:443 (3.170.115.39:443)
+127.0.0.1:49288: GET https://www.instagram.com/ HTTP/2.0
+     << HTTP/2.0 200 OK 111k
+127.0.0.1:49291: GET https://claude.ai/favicon.ico HTTP/2.0
+     << HTTP/2.0 200 OK 2.4k
+[17:55:38.446][127.0.0.1:49296] client connect
+[17:55:38.452][127.0.0.1:49297] client connect
+127.0.0.1:49289: GET https://www.linkedin.com/favicon.ico HTTP/2.0
+     << HTTP/2.0 200 OK 1.4k
+[17:55:38.510][127.0.0.1:49298] client connect
+[17:55:38.558][127.0.0.1:49297] server connect chatgpt.com:443 (172.64.155.209:443)
+[17:55:38.562][127.0.0.1:49296] server connect static.cdninstagram.com:443 (57.144.74.192:443)
+127.0.0.1:49294: GET https://a.slack-edge.com/9cc0056/img/icons/favicon-32.p… HTTP/2.0
+     << HTTP/2.0 200 OK 702b
+[17:55:38.610][127.0.0.1:49298] server connect dribbble.com:443 (54.192.100.8:443)
+127.0.0.1:49296: GET https://static.cdninstagram.com/rsrc.php/yj/r/f01UdNyJj… HTTP/2.0
+     << HTTP/2.0 200 OK 1.8k
+[17:55:38.668][127.0.0.1:49302] client connect
+[17:55:38.701][127.0.0.1:49304] client connect
+[17:55:38.703][127.0.0.1:49302] server connect behance.net:443 (151.101.1.197:443)
+127.0.0.1:49302: GET https://behance.net/ HTTP/2.0
+     << HTTP/2.0 301 Moved Permanently 0b
+127.0.0.1:49298: GET https://dribbble.com/ HTTP/2.0
+     << HTTP/2.0 202 Accepted 0b
+[17:55:38.838][127.0.0.1:49306] client connect
+[17:55:38.840][127.0.0.1:49304] server connect awwwards.com:443 (5.57.227.251:443)
+[17:55:38.869][127.0.0.1:49306] server connect www.behance.net:443 (151.101.65.197:443)
+127.0.0.1:49297: GET https://chatgpt.com/ HTTP/2.0
+     << HTTP/2.0 200 OK 150k
+127.0.0.1:49306: GET https://www.behance.net/ HTTP/2.0
+     << HTTP/2.0 403 Forbidden 453b
+127.0.0.1:49298: GET https://dribbble.com/favicon.ico HTTP/2.0
+     << HTTP/2.0 404 Not Found 146b
+[17:55:38.978][127.0.0.1:49308] client connect
+127.0.0.1:49302: GET https://behance.net/favicon.ico HTTP/2.0
+     << HTTP/2.0 301 Moved Permanently 0b
+127.0.0.1:49297: GET https://chatgpt.com/cdn/assets/startup-v2/optimized/ass… HTTP/2.0
+     << HTTP/2.0 200 OK 3.5k
+[17:55:39.023][127.0.0.1:49308] server connect mobbin.com:443 (66.33.60.35:443)
+127.0.0.1:49306: GET https://www.behance.net/favicon.ico HTTP/2.0
+     << HTTP/2.0 404 Not Found 9b
+OpenSSL/crypto.py:813: CryptographyDeprecationWarning: Parsed a serial number which wasn't positive (i.e., it was negative or zero), which is disallowed by RFC 5280. Loading this certificate will cause an exception in a future release of cryptography.
+[17:55:39.050][127.0.0.1:49310] client connect
+[17:55:39.058][127.0.0.1:49311] client connect
+[17:55:39.107][127.0.0.1:49310] server connect siteinspire.com:443 (216.150.1.1:443)
+[17:55:39.114][127.0.0.1:49311] server connect are.na:443 (172.66.164.199:443)
+127.0.0.1:49304: GET https://awwwards.com/
+              << 301 Moved Permanently 178b
+127.0.0.1:49310: GET https://siteinspire.com/ HTTP/2.0
+     << HTTP/2.0 429 Too Many Requests 10.4k
+127.0.0.1:49308: GET https://mobbin.com/ HTTP/2.0
+     << HTTP/2.0 200 OK 63.4k
+[17:55:39.208][127.0.0.1:49314] client connect
+127.0.0.1:49311: GET https://are.na/ HTTP/2.0
+     << HTTP/2.0 308 Permanent Redirect 15b
+[17:55:39.227][127.0.0.1:49315] client connect
+127.0.0.1:49310: GET https://siteinspire.com/favicon.ico HTTP/2.0
+     << HTTP/2.0 429 Too Many Requests 10.4k
+[17:55:39.264][127.0.0.1:49317] client connect
+[17:55:39.267][127.0.0.1:49315] server connect www.are.na:443 (104.20.21.237:443)
+127.0.0.1:49308: GET https://mobbin.com/mobbin-marketing-pages/images/apple-… HTTP/2.0
+     << HTTP/2.0 200 OK 1.8k
+[17:55:39.294][127.0.0.1:49320] client connect
+[17:55:39.295][127.0.0.1:49317] server connect pinterest.com:443 (151.101.64.84:443)
+[17:55:39.321][127.0.0.1:49314] server connect www.awwwards.com:443 (5.57.227.251:443)
+127.0.0.1:49317: GET https://pinterest.com/ HTTP/2.0
+     << HTTP/2.0 308 Permanent Redirect 247b
+[17:55:39.338][127.0.0.1:49322] client connect
+[17:55:39.349][127.0.0.1:49320] server connect framer.com:443 (13.32.115.84:443)
+[17:55:39.365][127.0.0.1:49322] server connect www.pinterest.com:443 (151.101.64.84:443)
+127.0.0.1:49315: GET https://www.are.na/ HTTP/2.0
+     << HTTP/2.0 200 OK 26.6k
+[17:55:39.471][127.0.0.1:49242] client disconnect
+[17:55:39.473][127.0.0.1:49242] server disconnect pancake.apple.com:443 (17.253.5.160:443)
+127.0.0.1:49320: GET https://framer.com/ HTTP/2.0
+     << HTTP/2.0 307 Temporary Redirect 59b
+[17:55:39.501][127.0.0.1:49324] client connect
+127.0.0.1:49322: GET https://www.pinterest.com/ HTTP/2.0
+     << HTTP/2.0 200 OK 113k
+127.0.0.1:49315: GET https://www.are.na/favicon.ico HTTP/2.0
+     << HTTP/2.0 200 OK 1.9k
+[17:55:39.551][127.0.0.1:49324] server connect www.framer.com:443 (31.43.160.19:443)
+[17:55:39.557][127.0.0.1:49326] client connect
+[17:55:39.561][127.0.0.1:49327] client connect
+[17:55:39.593][127.0.0.1:49327] server connect webflow.com:443 (54.236.133.106:443)
+127.0.0.1:49324: GET https://www.framer.com/ HTTP/2.0
+     << HTTP/2.0 200 OK 185k
+127.0.0.1:49327: GET https://webflow.com/ HTTP/2.0
+     << HTTP/2.0 200 OK 103k
+[17:55:39.739][127.0.0.1:49326] server connect s.pinimg.com:443 (23.46.216.82:443)
+[17:55:39.741][127.0.0.1:49330] client connect
+127.0.0.1:49286: GET https://cdn.prod.website-files.com/686294e263eb7e215bd2… HTTP/2.0
+     << HTTP/2.0 200 OK 2.6k
+[17:55:39.784][127.0.0.1:49332] client connect
+[17:55:39.809][127.0.0.1:49330] server connect framerusercontent.com:443 (52.84.199.36:443)
+[17:55:39.879][127.0.0.1:49332] server connect developer.apple.com:443 (17.253.5.146:443)
+127.0.0.1:49330: GET https://framerusercontent.com/images/Io89FonxEaWg4nxvQQ… HTTP/2.0
+     << HTTP/2.0 200 OK 3.1k
+[17:55:39.920][127.0.0.1:49334] client connect
+[17:55:39.939][127.0.0.1:49334] server connect swift.org:443 (17.253.144.12:443)
+127.0.0.1:49326: GET https://s.pinimg.com/webapp/logo_transparent_144x144-3d… HTTP/2.0
+     << HTTP/2.0 200 OK 3.3k
+127.0.0.1:49334: GET https://swift.org/
+              << 302 Redirect 257b
+[17:55:39.973][127.0.0.1:49336] client connect
+[17:55:39.973][127.0.0.1:49337] client connect
+[17:55:40.002][127.0.0.1:49337] server connect supabase.com:443 (216.150.1.193:443)
+127.0.0.1:49314: GET https://www.awwwards.com/
+              << 200 OK 48.5k
+[17:55:40.070][127.0.0.1:49336] server connect www.swift.org:443 (17.253.5.154:443)
+[17:55:40.093][127.0.0.1:49340] client connect
+127.0.0.1:49337: GET https://supabase.com/ HTTP/2.0
+     << HTTP/2.0 200 OK 95.8k
+127.0.0.1:49332: GET https://developer.apple.com/
+              << 200 OK 20.5k
+127.0.0.1:49314: GET https://www.awwwards.com/apple-touch-icon.png
+              << 200 OK 4.8k
+[17:55:40.187][127.0.0.1:49342] client connect
+[17:55:40.189][127.0.0.1:49340] server connect gateway.icloud.com:443 (17.248.192.28:443)
+[17:55:40.210][127.0.0.1:49342] server connect stripe.com:443 (198.137.150.161:443)
+127.0.0.1:49337: GET https://supabase.com/favicon/favicon.ico HTTP/2.0
+     << HTTP/2.0 200 OK 2.5k
+[17:55:40.242][127.0.0.1:49344] client connect
+127.0.0.1:49332: GET https://developer.apple.com/apple-logo.svg
+              << 200 OK 1.9k
+[17:55:40.263][127.0.0.1:49344] server connect shopify.com:443 (23.227.38.33:443)
+127.0.0.1:49342: GET https://stripe.com/ HTTP/2.0
+     << HTTP/2.0 200 OK 189k
+[17:55:40.269][127.0.0.1:49346] client connect
+[17:55:40.291][127.0.0.1:49347] client connect
+[17:55:40.295][127.0.0.1:49340] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for gateway.icloud.com, this may indicate that the client does not trust the proxy's certificate.
+[17:55:40.304][127.0.0.1:49348] client connect
+[17:55:40.312][127.0.0.1:49340] client disconnect
+[17:55:40.317][127.0.0.1:49340] server disconnect gateway.icloud.com:443 (17.248.192.28:443)
+[17:55:40.320][127.0.0.1:49346] server connect cloudflare.com:443 (104.16.133.229:443)
+[17:55:40.342][127.0.0.1:49352] client connect
+127.0.0.1:49344: GET https://shopify.com/ HTTP/2.0
+     << HTTP/2.0 301 Moved Permanently 167b
+127.0.0.1:49336: GET https://www.swift.org/
+              << 200 OK 33.6k
+[17:55:40.350][127.0.0.1:49353] client connect
+[17:55:40.355][127.0.0.1:49347] server connect images.stripeassets.com:443 (52.84.199.27:443)
+127.0.0.1:49346: GET https://cloudflare.com/ HTTP/2.0
+     << HTTP/2.0 301 Moved Permanently 167b
+[17:55:40.367][127.0.0.1:49355] client connect
+[17:55:40.376][127.0.0.1:49353] server connect www.shopify.com:443 (172.64.145.93:443)
+[17:55:40.393][127.0.0.1:49355] server connect www.cloudflare.com:443 (104.16.124.96:443)
+[17:55:40.407][127.0.0.1:49348] server connect gateway.icloud.com:443 (17.248.192.28:443)
+[17:55:40.421][127.0.0.1:49352] server connect pancake.apple.com:443 (17.253.5.138:443)
+[17:55:40.443][127.0.0.1:49355] Swallowing HTTP/2 informational response: 103 Early Hints
+127.0.0.1:49347: GET https://images.stripeassets.com/fzn2n1nzq965/4vVgZi0ZMo… HTTP/2.0
+     << HTTP/2.0 200 OK 1.5k
+127.0.0.1:49353: GET https://www.shopify.com/ HTTP/2.0
+     << HTTP/2.0 200 OK 102k
+[17:55:40.461][127.0.0.1:49358] client connect
+[17:55:40.475][127.0.0.1:49359] client connect
+[17:55:40.483][127.0.0.1:49358] server connect netlify.com:443 (15.197.167.90:443)
+127.0.0.1:49355: GET https://www.cloudflare.com/ HTTP/2.0
+     << HTTP/2.0 200 OK 154k
+[17:55:40.534][127.0.0.1:49359] server connect shopify-assets.shopifycdn.com:443 (23.227.39.200:443)
+127.0.0.1:49336: GET https://www.swift.org/favicon.ico
+              << 200 OK 16.6k
+[17:55:40.550][127.0.0.1:49348] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for gateway.icloud.com, this may indicate that the client does not trust the proxy's certificate.
+[17:55:40.560][127.0.0.1:49362] client connect
+[17:55:40.561][127.0.0.1:49348] client disconnect
+[17:55:40.563][127.0.0.1:49348] server disconnect gateway.icloud.com:443 (17.248.192.28:443)
+[17:55:40.599][127.0.0.1:49362] server connect apple.com:443 (17.253.144.10:443)
+127.0.0.1:49355: GET https://www.cloudflare.com/favicon.ico HTTP/2.0
+     << HTTP/2.0 200 OK 912b
+[17:55:40.617][127.0.0.1:49364] client connect
+127.0.0.1:49362: GET https://apple.com/
+              << 301 Redirect 304b
+127.0.0.1:49359: GET https://shopify-assets.shopifycdn.com/b/shopify-brochur… HTTP/2.0
+     << HTTP/2.0 200 OK 3.7k
+[17:55:40.643][127.0.0.1:49362] server disconnect apple.com:443 (17.253.144.10:443)
+[17:55:40.645][127.0.0.1:49362] client disconnect
+[17:55:40.646][127.0.0.1:49366] client connect
+[17:55:40.649][127.0.0.1:49364] server connect spotify.com:443 (35.186.224.24:443)
+127.0.0.1:49358: GET https://netlify.com/ HTTP/2.0
+     << HTTP/2.0 301 Moved Permanently 40b
+[17:55:40.683][127.0.0.1:49367] client connect
+[17:55:40.686][127.0.0.1:49369] client connect
+[17:55:40.687][127.0.0.1:49366] server connect www.apple.com:443 (23.204.214.221:443)
+[17:55:40.734][127.0.0.1:49366] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for www.apple.com, this may indicate that the client does not trust the proxy's certificate.
+[17:55:40.735][127.0.0.1:49372] client connect
+[17:55:40.736][127.0.0.1:49366] client disconnect
+[17:55:40.737][127.0.0.1:49369] server connect www.netlify.com:443 (3.33.186.135:443)
+[17:55:40.737][127.0.0.1:49366] server disconnect www.apple.com:443 (23.204.214.221:443)
+127.0.0.1:49352: GET https://pancake.apple.com/bags/maple/aed6b7aa2a0511a9bb…
+              << 200 OK 48.5k
+[17:55:40.749][127.0.0.1:49372] server connect apple.com:443 (17.253.144.10:443)
+127.0.0.1:49364: GET https://spotify.com/ HTTP/2.0
+     << HTTP/2.0 301 Moved Permanently 0b
+[17:55:40.769][127.0.0.1:49367] server connect netflix.com:443 (207.45.72.1:443)
+[17:55:40.780][127.0.0.1:49374] client connect
+127.0.0.1:49372: GET https://apple.com/favicon.ico
+              << 301 Redirect 315b
+[17:55:40.802][127.0.0.1:49372] server disconnect apple.com:443 (17.253.144.10:443)
+[17:55:40.804][127.0.0.1:49372] client disconnect
+[17:55:40.805][127.0.0.1:49376] client connect
+[17:55:40.807][127.0.0.1:49374] server connect www.spotify.com:443 (151.101.67.42:443)
+[17:55:40.812][127.0.0.1:49376] server connect www.apple.com:443 (23.204.214.221:443)
+[17:55:40.832][127.0.0.1:49376] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for www.apple.com, this may indicate that the client does not trust the proxy's certificate.
+[17:55:40.834][127.0.0.1:49378] client connect
+[17:55:40.834][127.0.0.1:49376] client disconnect
+[17:55:40.835][127.0.0.1:49376] server disconnect www.apple.com:443 (23.204.214.221:443)
+127.0.0.1:49374: GET https://www.spotify.com/ HTTP/2.0
+     << HTTP/2.0 301 Moved Permanently 0b
+[17:55:40.875][127.0.0.1:49380] client connect
+[17:55:40.891][127.0.0.1:49380] server connect open.spotify.com:443 (151.101.131.42:443)
+127.0.0.1:49369: GET https://www.netlify.com/ HTTP/2.0
+     << HTTP/2.0 200 OK 38.1k
+[17:55:40.922][127.0.0.1:49378] server connect wikipedia.org:443 (198.35.26.224:443)
+127.0.0.1:49369: GET https://www.netlify.com/favicon/v2/favicon.ico HTTP/2.0
+     << HTTP/2.0 200 OK 1.6k
+[17:55:40.948][127.0.0.1:49382] client connect
+127.0.0.1:49367: GET https://netflix.com/ HTTP/2.0
+     << HTTP/2.0 301 Moved Permanently 0b
+[17:55:40.976][127.0.0.1:49384] client connect
+[17:55:40.978][127.0.0.1:49382] server connect deepl.com:443 (104.18.36.122:443)
+[17:55:41.017][127.0.0.1:49384] server connect www.netflix.com:443 (207.45.73.1:443)
+127.0.0.1:49380: GET https://open.spotify.com/ HTTP/2.0
+     << HTTP/2.0 200 OK 29.0k
+127.0.0.1:49382: GET https://deepl.com/ HTTP/2.0
+     << HTTP/2.0 301 Moved Permanently 167b
+[17:55:41.051][127.0.0.1:49386] client connect
+[17:55:41.075][127.0.0.1:49386] server connect www.deepl.com:443 (172.64.148.47:443)
+127.0.0.1:49364: GET https://spotify.com/favicon.ico HTTP/2.0
+     << HTTP/2.0 301 Moved Permanently 0b
+127.0.0.1:49378: GET https://wikipedia.org/ HTTP/2.0
+     << HTTP/2.0 301 Moved Permanently 274b
+[17:55:41.113][127.0.0.1:49388] client connect
+127.0.0.1:49374: GET https://www.spotify.com/favicon.ico HTTP/2.0
+     << HTTP/2.0 301 Moved Permanently 0b
+[17:55:41.145][127.0.0.1:49390] client connect
+[17:55:41.164][127.0.0.1:49390] server connect www.scdn.co:443 (199.232.210.248:443)
+127.0.0.1:49390: GET https://www.scdn.co/i/_global/favicon.ico
+              << 200 OK 706b
+[17:55:41.200][127.0.0.1:49388] server connect www.wikipedia.org:443 (198.35.26.224:443)
+[17:55:41.207][127.0.0.1:49392] client connect
+127.0.0.1:49386: GET https://www.deepl.com/ HTTP/2.0
+     << HTTP/2.0 301 Moved Permanently 3b
+[17:55:41.266][127.0.0.1:49392] server connect loom.com:443 (18.245.113.20:443)
+127.0.0.1:49386: GET https://www.deepl.com/en HTTP/2.0
+     << HTTP/2.0 200 OK 43.7k
+127.0.0.1:49392: GET https://loom.com/ HTTP/2.0
+     << HTTP/2.0 301 Moved Permanently 0b
+127.0.0.1:49384: GET https://www.netflix.com/ HTTP/2.0
+     << HTTP/2.0 200 OK 109k
+[17:55:41.378][127.0.0.1:49394] client connect
+[17:55:41.393][127.0.0.1:49395] client connect
+[17:55:41.438][127.0.0.1:49395] server connect assets.nflxext.com:443 (45.57.90.1:443)
+127.0.0.1:49388: GET https://www.wikipedia.org/ HTTP/2.0
+     << HTTP/2.0 200 OK 28.4k
+[17:55:41.448][127.0.0.1:49394] server connect www.loom.com:443 (18.245.113.42:443)
+127.0.0.1:49395: GET https://assets.nflxext.com/us/ffe/siteui/common/icons/n…
+              << 200 OK 1.7k
+127.0.0.1:49388: GET https://www.wikipedia.org/static/apple-touch/wikipedia.… HTTP/2.0
+     << HTTP/2.0 200 OK 1.3k
+[17:55:41.528][127.0.0.1:49398] client connect
+[17:55:41.529][127.0.0.1:49399] client connect
+127.0.0.1:49386: GET https://www.deepl.com/favicon.ico?favicon.2q65ixsfts1dv… HTTP/2.0
+     << HTTP/2.0 200 OK 11.8k
+[17:55:41.550][127.0.0.1:49400] client connect
+[17:55:41.624][127.0.0.1:49398] server connect amazon.fr:443 (3.254.237.67:443)
+[17:55:41.650][127.0.0.1:49399] server connect leboncoin.fr:443 (108.156.224.116:443)
+127.0.0.1:49394: GET https://www.loom.com/ HTTP/2.0
+     << HTTP/2.0 200 OK 34.9k
+[17:55:41.664][127.0.0.1:49403] client connect
+[17:55:41.735][127.0.0.1:49403] server connect cdn.loom.com:443 (108.156.211.45:443)
+[17:55:41.766][127.0.0.1:49400] server connect lemonde.fr:443 (151.101.122.137:443)
+127.0.0.1:49398: GET https://amazon.fr/
+              << 301 Moved Permanently 163b
+[17:55:41.809][127.0.0.1:49406] client connect
+127.0.0.1:49403: GET https://cdn.loom.com/assets/favicons-loom/favicon-32x32… HTTP/2.0
+     << HTTP/2.0 200 OK 525b
+[17:55:41.871][127.0.0.1:49406] server connect www.amazon.fr:443 (13.33.12.198:443)
+127.0.0.1:49400: GET https://lemonde.fr/ HTTP/2.0
+     << HTTP/2.0 301 Moved Permanently 0b
+[17:55:41.995][127.0.0.1:49408] client connect
+[17:55:42.016][127.0.0.1:49408] server connect www.lemonde.fr:443 (151.101.194.114:443)
+127.0.0.1:49408: GET https://www.lemonde.fr/ HTTP/2.0
+     << HTTP/2.0 307 Temporary Redirect 0b
+127.0.0.1:49399: GET https://leboncoin.fr/ HTTP/2.0
+     << HTTP/2.0 301 Moved Permanently 0b
+[17:55:42.106][127.0.0.1:49410] client connect
+127.0.0.1:49408: GET https://www.lemonde.fr/en/ HTTP/2.0
+     << HTTP/2.0 200 OK 62.4k
+127.0.0.1:49408: GET https://www.lemonde.fr/bucket/resources/front/static/im… HTTP/2.0
+     << HTTP/2.0 200 OK 3.2k
+[17:55:42.180][127.0.0.1:49410] server connect www.leboncoin.fr:443 (108.156.224.26:443)
+127.0.0.1:49406: GET https://www.amazon.fr/ HTTP/2.0
+     << HTTP/2.0 200 OK 3.7k
+127.0.0.1:49398: GET https://amazon.fr/favicon.ico
+              << 301 Moved Permanently 163b
+127.0.0.1:49406: GET https://www.amazon.fr/favicon.ico HTTP/2.0
+     << HTTP/2.0 200 OK 14.7k
+127.0.0.1:49410: GET https://www.leboncoin.fr/ HTTP/2.0
+     << HTTP/2.0 403 Forbidden 771b
+[17:55:42.556][127.0.0.1:49352] client disconnect
+[17:55:42.556][127.0.0.1:49352] server disconnect pancake.apple.com:443 (17.253.5.138:443)
+[17:55:42.597][127.0.0.1:49412] client connect
+[17:55:42.652][127.0.0.1:49412] server connect metrics.icloud.com:443 (17.248.195.78:443)
+[17:55:42.707][127.0.0.1:49412] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for metrics.icloud.com, this may indicate that the client does not trust the proxy's certificate.
+[17:55:42.708][127.0.0.1:49414] client connect
+[17:55:42.708][127.0.0.1:49412] client disconnect
+[17:55:42.708][127.0.0.1:49412] server disconnect metrics.icloud.com:443 (17.248.195.78:443)
+[17:55:42.758][127.0.0.1:49414] server connect metrics.icloud.com:443 (17.248.195.78:443)
+127.0.0.1:49399: GET https://leboncoin.fr/favicon.ico HTTP/2.0
+     << HTTP/2.0 301 Moved Permanently 0b
+[17:55:42.818][127.0.0.1:49414] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for metrics.icloud.com, this may indicate that the client does not trust the proxy's certificate.
+[17:55:42.832][127.0.0.1:49416] client connect
+[17:55:42.833][127.0.0.1:49414] client disconnect
+[17:55:42.833][127.0.0.1:49414] server disconnect metrics.icloud.com:443 (17.248.195.78:443)
+[17:55:42.900][127.0.0.1:49416] server connect pancake.apple.com:443 (17.253.17.209:443)
+127.0.0.1:49410: GET https://www.leboncoin.fr/favicon.ico HTTP/2.0
+     << HTTP/2.0 200 OK 14.7k
+127.0.0.1:49416: GET https://pancake.apple.com/bags/maple/aed6b7aa2a0511a9bb…
+              << 200 OK 5.5k
+[17:55:43.319][127.0.0.1:49416] client disconnect
+[17:55:43.321][127.0.0.1:49416] server disconnect pancake.apple.com:443 (17.253.17.209:443)
+[17:55:43.469][127.0.0.1:49418] client connect
+[17:55:43.541][127.0.0.1:49418] server connect pancake.apple.com:443 (17.253.17.209:443)
+127.0.0.1:49418: GET https://pancake.apple.com/bags/maple/aed6b7aa2a0511a9bb…
+              << 200 OK 2.5k
+[17:55:44.051][127.0.0.1:49418] client disconnect
+[17:55:44.052][127.0.0.1:49418] server disconnect pancake.apple.com:443 (17.253.17.209:443)
+[17:55:54.880][127.0.0.1:49420] client connect
+[17:55:54.907][127.0.0.1:49420] server connect ipcdn.apple.com:443 (17.253.251.7:443)
+[17:55:54.945][127.0.0.1:49420] Server TLS handshake failed. Certificate verify failed: unable to get local issuer certificate
+[17:55:54.945][127.0.0.1:49420] Unable to establish TLS connection with server (Certificate verify failed: unable to get local issuer certificate). Trying to establish TLS with client anyway. If you plan to redirect requests away from this server, consider setting `connection_strategy` to `lazy` to suppress early connections.
+[17:55:54.951][127.0.0.1:49420] server disconnect ipcdn.apple.com:443 (17.253.251.7:443)
+[17:55:54.986][127.0.0.1:49420] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for ipcdn.apple.com, this may indicate that the client does not trust the proxy's certificate.
+[17:55:54.991][127.0.0.1:49420] client disconnect
+[17:55:55.165][127.0.0.1:49422] client connect
+[17:55:55.252][127.0.0.1:49422] server connect cds.apple.com:443 (17.253.5.136:443)
+127.0.0.1:49422: GET https://cds.apple.com/content/services/book?platform=ma…
+              << 200 OK 144k
+[17:55:55.735][127.0.0.1:49424] client connect
+[17:55:55.819][127.0.0.1:49424] server connect help.apple.com:443 (17.253.5.135:443)
+[17:55:55.899][127.0.0.1:49426] client connect
+127.0.0.1:49424: GET https://help.apple.com/assets/69DD569682238CF8EC0621E2/…
+              << 304 Not Modified 0b
+[17:55:55.966][127.0.0.1:49426] server connect help.apple.com:443 (17.253.5.135:443)
+127.0.0.1:49426: GET https://help.apple.com/assets/69DD569682238CF8EC0621E2/…
+              << 304 Not Modified 0b
+127.0.0.1:49422: GET https://cds.apple.com/content/services/book?platform=ma…
+              << 200 OK 13.5k
+127.0.0.1:49424: GET https://help.apple.com/assets/publications/activity-mon…
+              << 304 Not Modified 0b
+127.0.0.1:49422: GET https://cds.apple.com/content/services/book?platform=ma…
+              << 200 OK 27.7k
+127.0.0.1:49424: GET https://help.apple.com/assets/67D8872A5F05DBFFFC0F3AEB/…
+              << 304 Not Modified 0b
+127.0.0.1:49422: GET https://cds.apple.com/content/services/book?platform=ma…
+              << 200 OK 14.9k
+127.0.0.1:49424: GET https://help.apple.com/assets/67D888795F05DBFFFC0F3B04/…
+              << 304 Not Modified 0b
+127.0.0.1:49422: GET https://cds.apple.com/content/services/book?platform=ma…
+              << 200 OK 18.6k
+127.0.0.1:49424: GET https://help.apple.com/assets/6940555A9B321375190058C5/…
+              << 304 Not Modified 0b
+127.0.0.1:49422: GET https://cds.apple.com/content/services/book?platform=ma…
+              << 200 OK 9.8k
+127.0.0.1:49424: GET https://help.apple.com/assets/publications/automator/en…
+              << 304 Not Modified 0b
+127.0.0.1:49422: GET https://cds.apple.com/content/services/book?platform=ma…
+              << 200 OK 25.6k
+127.0.0.1:49424: GET https://help.apple.com/assets/67DB47E269E8D943E20D7C8C/…
+              << 304 Not Modified 0b
+127.0.0.1:49422: GET https://cds.apple.com/content/services/book?platform=ma…
+              << 200 OK 10.8k
+127.0.0.1:49424: GET https://help.apple.com/assets/67DB4A443E933AA73E0B736E/…
+              << 304 Not Modified 0b
+[17:55:58.789][127.0.0.1:49428] client connect
+[17:55:58.792][127.0.0.1:49429] client connect
+[17:55:58.793][127.0.0.1:49430] client connect
+[17:55:58.857][127.0.0.1:49428] server connect easylist.to:443 (172.67.191.28:443)
+[17:55:58.858][127.0.0.1:49430] server connect easylist.to:443 (172.67.191.28:443)
+[17:55:58.925][127.0.0.1:49429] server connect pgl.yoyo.org:443 (82.165.93.184:443)
+127.0.0.1:49422: GET https://cds.apple.com/content/services/book?platform=ma…
+              << 200 OK 30.2k
+127.0.0.1:49430: GET https://easylist.to/easylist/easyprivacy.txt HTTP/2.0
+     << HTTP/2.0 200 OK 445k
+[17:55:59.089][127.0.0.1:49430] client disconnect
+[17:55:59.089][127.0.0.1:49430] server disconnect easylist.to:443 (172.67.191.28:443)
+127.0.0.1:49428: GET https://easylist.to/easylist/easylist.txt HTTP/2.0
+     << HTTP/2.0 200 OK 738k
+[17:55:59.113][127.0.0.1:49428] client disconnect
+[17:55:59.113][127.0.0.1:49428] server disconnect easylist.to:443 (172.67.191.28:443)
+127.0.0.1:49424: GET https://help.apple.com/assets/67DB4AD617009A1F970697F4/…
+              << 304 Not Modified 0b
+127.0.0.1:49429: GET https://pgl.yoyo.org/adservers/serverlist.php?hostforma… HTTP/2.0
+     << HTTP/2.0 200 OK 93.6k
+[17:55:59.438][127.0.0.1:49429] client disconnect
+[17:55:59.438][127.0.0.1:49429] server disconnect pgl.yoyo.org:443 (82.165.93.184:443)
+127.0.0.1:49422: GET https://cds.apple.com/content/services/book?platform=ma…
+              << 200 OK 4.4k
+[17:55:59.515][127.0.0.1:49434] client connect
+[17:55:59.526][127.0.0.1:49434] server connect ipcdn.apple.com:443 (17.253.251.7:443)
+[17:55:59.534][127.0.0.1:49434] Server TLS handshake failed. Certificate verify failed: unable to get local issuer certificate
+[17:55:59.534][127.0.0.1:49434] Unable to establish TLS connection with server (Certificate verify failed: unable to get local issuer certificate). Trying to establish TLS with client anyway. If you plan to redirect requests away from this server, consider setting `connection_strategy` to `lazy` to suppress early connections.
+[17:55:59.539][127.0.0.1:49434] server disconnect ipcdn.apple.com:443 (17.253.251.7:443)
+[17:55:59.552][127.0.0.1:49434] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for ipcdn.apple.com, this may indicate that the client does not trust the proxy's certificate.
+[17:55:59.555][127.0.0.1:49434] client disconnect
+[17:55:59.556][127.0.0.1:49436] client connect
+[17:55:59.561][127.0.0.1:49436] server connect ipcdn.apple.com:443 (17.253.251.7:443)
+[17:55:59.569][127.0.0.1:49436] Server TLS handshake failed. Certificate verify failed: unable to get local issuer certificate
+[17:55:59.570][127.0.0.1:49436] Unable to establish TLS connection with server (Certificate verify failed: unable to get local issuer certificate). Trying to establish TLS with client anyway. If you plan to redirect requests away from this server, consider setting `connection_strategy` to `lazy` to suppress early connections.
+[17:55:59.575][127.0.0.1:49436] server disconnect ipcdn.apple.com:443 (17.253.251.7:443)
+[17:55:59.582][127.0.0.1:49436] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for ipcdn.apple.com, this may indicate that the client does not trust the proxy's certificate.
+[17:55:59.583][127.0.0.1:49436] client disconnect
+127.0.0.1:49422: GET https://cds.apple.com/content/services/book?platform=ma…
+              << 200 OK 8.1k
+127.0.0.1:49424: GET https://help.apple.com/assets/67DB4CB49F893C0CF60F51DA/…
+              << 304 Not Modified 0b
+127.0.0.1:49422: GET https://cds.apple.com/content/services/book?platform=ma…
+              << 200 OK 12.8k
+127.0.0.1:49424: GET https://help.apple.com/assets/67DB4D3F9F893C0CF60F51EB/…
+              << 304 Not Modified 0b
+127.0.0.1:49422: GET https://cds.apple.com/content/services/book?platform=ma…
+              << 200 OK 9.7k
+127.0.0.1:49424: GET https://help.apple.com/assets/67DB4DD7E31A54F0A505BC6D/…
+              << 304 Not Modified 0b
+127.0.0.1:49422: GET https://cds.apple.com/content/services/book?platform=ma…
+              << 200 OK 23.6k
+127.0.0.1:49424: GET https://help.apple.com/assets/6940565209A94A9B200A40A9/…
+              << 304 Not Modified 0b
+127.0.0.1:49422: GET https://cds.apple.com/content/services/book?platform=ma…
+              << 200 OK 4.4k
+[17:56:01.249][127.0.0.1:49438] client connect
+[17:56:01.256][127.0.0.1:49438] server connect ipcdn.apple.com:443 (17.253.251.7:443)
+[17:56:01.264][127.0.0.1:49438] Server TLS handshake failed. Certificate verify failed: unable to get local issuer certificate
+[17:56:01.265][127.0.0.1:49438] Unable to establish TLS connection with server (Certificate verify failed: unable to get local issuer certificate). Trying to establish TLS with client anyway. If you plan to redirect requests away from this server, consider setting `connection_strategy` to `lazy` to suppress early connections.
+[17:56:01.270][127.0.0.1:49438] server disconnect ipcdn.apple.com:443 (17.253.251.7:443)
+[17:56:01.279][127.0.0.1:49438] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for ipcdn.apple.com, this may indicate that the client does not trust the proxy's certificate.
+[17:56:01.280][127.0.0.1:49438] client disconnect
+[17:56:01.282][127.0.0.1:49440] client connect
+[17:56:01.288][127.0.0.1:49440] server connect ipcdn.apple.com:443 (17.253.251.7:443)
+[17:56:01.294][127.0.0.1:49440] Server TLS handshake failed. Certificate verify failed: unable to get local issuer certificate
+[17:56:01.295][127.0.0.1:49440] Unable to establish TLS connection with server (Certificate verify failed: unable to get local issuer certificate). Trying to establish TLS with client anyway. If you plan to redirect requests away from this server, consider setting `connection_strategy` to `lazy` to suppress early connections.
+[17:56:01.298][127.0.0.1:49440] server disconnect ipcdn.apple.com:443 (17.253.251.7:443)
+[17:56:01.310][127.0.0.1:49440] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for ipcdn.apple.com, this may indicate that the client does not trust the proxy's certificate.
+[17:56:01.311][127.0.0.1:49440] client disconnect
+127.0.0.1:49422: GET https://cds.apple.com/content/services/book?platform=ma…
+              << 200 OK 5.4k
+127.0.0.1:49424: GET https://help.apple.com/assets/67DB4FA3205B9021160C85A7/…
+              << 304 Not Modified 0b
+127.0.0.1:49422: GET https://cds.apple.com/content/services/book?platform=ma…
+              << 200 OK 17.9k
+127.0.0.1:49424: GET https://help.apple.com/assets/67DB50240B53C0D6A503CB8A/…
+              << 304 Not Modified 0b
+127.0.0.1:49422: GET https://cds.apple.com/content/services/book?platform=ma…
+              << 200 OK 24.1k
+127.0.0.1:49424: GET https://help.apple.com/assets/67DB50ACE7954E47050F365E/…
+              << 304 Not Modified 0b
+127.0.0.1:49422: GET https://cds.apple.com/content/services/book?platform=ma…
+              << 200 OK 11.5k
+127.0.0.1:49424: GET https://help.apple.com/assets/67DB51777D6F7CE43E03AFE1/…
+              << 304 Not Modified 0b
+127.0.0.1:49422: GET https://cds.apple.com/content/services/book?platform=ma…
+              << 200 OK 30.5k
+127.0.0.1:49424: GET https://help.apple.com/assets/6940569A1F6143F21904FAD1/…
+              << 304 Not Modified 0b
+127.0.0.1:49422: GET https://cds.apple.com/content/services/book?platform=ma…
+              << 200 OK 13.4k
+127.0.0.1:49424: GET https://help.apple.com/assets/67DB53C8AAE456B2090E13E5/…
+              << 304 Not Modified 0b
+127.0.0.1:49422: GET https://cds.apple.com/content/services/book?platform=ma…
+              << 200 OK 23.1k
+127.0.0.1:49424: GET https://help.apple.com/assets/68CC803D1F4F9D59790DB80C/…
+              << 304 Not Modified 0b
+127.0.0.1:49422: GET https://cds.apple.com/content/services/book?platform=ma…
+              << 200 OK 10.7k
+127.0.0.1:49424: GET https://help.apple.com/assets/67DB54E7D231D4907B034EBD/…
+              << 304 Not Modified 0b
+127.0.0.1:49422: GET https://cds.apple.com/content/services/book?platform=ma…
+              << 200 OK 25.3k
+127.0.0.1:49424: GET https://help.apple.com/assets/694056C62FCCC9EB6D0AD45F/…
+              << 304 Not Modified 0b
+127.0.0.1:49422: GET https://cds.apple.com/content/services/book?platform=ma…
+              << 200 OK 13.4k
+127.0.0.1:49424: GET https://help.apple.com/assets/69022CE893521BF58103FF02/…
+              << 304 Not Modified 0b
+127.0.0.1:49422: GET https://cds.apple.com/content/services/book?platform=ma…
+              << 200 OK 12.1k
+127.0.0.1:49424: GET https://help.apple.com/assets/67DB57A90E7019735B03F618/…
+              << 304 Not Modified 0b
+127.0.0.1:49422: GET https://cds.apple.com/content/services/book?platform=ma…
+              << 200 OK 18.0k
+127.0.0.1:49424: GET https://help.apple.com/assets/67DB5837F4B6B3F9EE0BA946/…
+              << 304 Not Modified 0b
+127.0.0.1:49422: GET https://cds.apple.com/content/services/book?platform=ma…
+              << 200 OK 5.3k
+127.0.0.1:49424: GET https://help.apple.com/assets/67DB5B1AEF5AE7EDB703057E/…
+              << 304 Not Modified 0b
+127.0.0.1:49422: GET https://cds.apple.com/content/services/book?platform=ma…
+              << 200 OK 11.0k
+127.0.0.1:49424: GET https://help.apple.com/assets/6818FFA719B8C6C7A506B2D4/…
+              << 304 Not Modified 0b
+127.0.0.1:49422: GET https://cds.apple.com/content/services/book?platform=ma…
+              << 200 OK 24.1k
+127.0.0.1:49424: GET https://help.apple.com/assets/67DB5BA84240D472400F216F/…
+              << 304 Not Modified 0b
+127.0.0.1:49422: GET https://cds.apple.com/content/services/book?platform=ma…
+              << 200 OK 41.3k
+127.0.0.1:49424: GET https://help.apple.com/assets/6940590395B73B67500DF914/…
+              << 304 Not Modified 0b
+127.0.0.1:49422: GET https://cds.apple.com/content/services/book?platform=ma…
+              << 200 OK 19.0k
+127.0.0.1:49424: GET https://help.apple.com/assets/6940590D627DAC39E4013417/…
+              << 304 Not Modified 0b
+127.0.0.1:49422: GET https://cds.apple.com/content/services/book?platform=ma…
+              << 200 OK 38.9k
+127.0.0.1:49424: GET https://help.apple.com/assets/694059163A98DA7C77096BB3/…
+              << 304 Not Modified 0b
+127.0.0.1:49422: GET https://cds.apple.com/content/services/book?platform=ma…
+              << 200 OK 59.9k
+127.0.0.1:49424: GET https://help.apple.com/assets/6940592177CC4A95400B60EF/…
+              << 304 Not Modified 0b
+127.0.0.1:49422: GET https://cds.apple.com/content/services/book?platform=ma…
+              << 200 OK 25.5k
+127.0.0.1:49424: GET https://help.apple.com/assets/6901603A44CB3563660B2AD0/…
+              << 304 Not Modified 0b
+127.0.0.1:49422: GET https://cds.apple.com/content/services/book?platform=ma…
+              << 200 OK 29.0k
+127.0.0.1:49424: GET https://help.apple.com/assets/68CC860E47105BA9B400F778/…
+              << 304 Not Modified 0b
+127.0.0.1:49422: GET https://cds.apple.com/content/services/book?platform=ma…
+              << 200 OK 23.3k
+[17:56:09.579][127.0.0.1:49304] client disconnect
+[17:56:09.581][127.0.0.1:49304] server disconnect awwwards.com:443 (5.57.227.251:443)
+127.0.0.1:49424: GET https://help.apple.com/assets/6901602838BFD0533000F123/…
+              << 304 Not Modified 0b
+127.0.0.1:49422: GET https://cds.apple.com/content/services/book?platform=ma…
+              << 200 OK 9.2k
+127.0.0.1:49424: GET https://help.apple.com/assets/69022D37F8883CCD0800AD11/…
+              << 304 Not Modified 0b
+127.0.0.1:49422: GET https://cds.apple.com/content/services/book?platform=ma…
+              << 200 OK 10.2k
+127.0.0.1:49424: GET https://help.apple.com/assets/67DB75F2DEA79105ED0E2B61/…
+              << 304 Not Modified 0b
+127.0.0.1:49422: GET https://cds.apple.com/content/services/book?platform=ma…
+              << 200 OK 62.0k
+[17:56:10.671][127.0.0.1:49358] server disconnect netlify.com:443 (15.197.167.90:443)
+127.0.0.1:49424: GET https://help.apple.com/assets/68CC87B9CAAD76736901E52B/…
+              << 304 Not Modified 0b
+[17:56:10.941][127.0.0.1:49369] server disconnect www.netlify.com:443 (3.33.186.135:443)
+127.0.0.1:49422: GET https://cds.apple.com/content/services/book?platform=ma…
+              << 200 OK 19.5k
+127.0.0.1:49424: GET https://help.apple.com/assets/690160816B51089ED80746C4/…
+              << 304 Not Modified 0b
+127.0.0.1:49422: GET https://cds.apple.com/content/services/book?platform=ma…
+              << 200 OK 31.6k
+127.0.0.1:49424: GET https://help.apple.com/assets/67DB77BFAE89A3DDC700A869/…
+              << 304 Not Modified 0b
+127.0.0.1:49422: GET https://cds.apple.com/content/services/book?platform=ma…
+              << 200 OK 19.7k
+127.0.0.1:49424: GET https://help.apple.com/assets/67DB7841A18BC88CD6069574/…
+              << 304 Not Modified 0b
+127.0.0.1:49422: GET https://cds.apple.com/content/services/book?platform=ma…
+              << 200 OK 25.8k
+127.0.0.1:49424: GET https://help.apple.com/assets/6901605F8932D743590C1052/…
+              << 304 Not Modified 0b
+127.0.0.1:49422: GET https://cds.apple.com/content/services/book?platform=ma…
+              << 200 OK 29.6k
+127.0.0.1:49424: GET https://help.apple.com/assets/694059D0C518698CA301A7F5/…
+              << 304 Not Modified 0b
+127.0.0.1:49422: GET https://cds.apple.com/content/services/book?platform=ma…
+              << 200 OK 20.4k
+127.0.0.1:49424: GET https://help.apple.com/assets/67DB7E842551EA97CB00BED5/…
+              << 304 Not Modified 0b
+127.0.0.1:49422: GET https://cds.apple.com/content/services/book?platform=ma…
+              << 200 OK 59.3k
+127.0.0.1:49424: GET https://help.apple.com/assets/6781C3C67B7D74FBA40A8869/…
+              << 304 Not Modified 0b
+127.0.0.1:49422: GET https://cds.apple.com/content/services/book?platform=ma…
+              << 200 OK 4.4k
+127.0.0.1:49424: GET https://help.apple.com/assets/publications/stickies/en/…
+              << 304 Not Modified 0b
+127.0.0.1:49422: GET https://cds.apple.com/content/services/book?platform=ma…
+              << 200 OK 12.5k
+127.0.0.1:49424: GET https://help.apple.com/assets/67DB7FA3A7454FC5B3039F4F/…
+              << 304 Not Modified 0b
+127.0.0.1:49422: GET https://cds.apple.com/content/services/book?platform=ma…
+              << 200 OK 5.4k
+127.0.0.1:49424: GET https://help.apple.com/assets/67DB802531285580C20F8963/…
+              << 304 Not Modified 0b
+127.0.0.1:49422: GET https://cds.apple.com/content/services/book?platform=ma…
+              << 200 OK 20.6k
+127.0.0.1:49424: GET https://help.apple.com/assets/67DB80CC8ED20D93270BDBE5/…
+              << 304 Not Modified 0b
+127.0.0.1:49422: GET https://cds.apple.com/content/services/book?platform=ma…
+              << 200 OK 18.9k
+127.0.0.1:49424: GET https://help.apple.com/assets/68CC893A6B742C9961081EFC/…
+              << 304 Not Modified 0b
+127.0.0.1:49422: GET https://cds.apple.com/content/services/book?platform=ma…
+              << 200 OK 21.3k
+127.0.0.1:49424: GET https://help.apple.com/assets/69405B61EFC9A46E92017BC8/…
+              << 304 Not Modified 0b
+127.0.0.1:49422: GET https://cds.apple.com/content/services/book?platform=ma…
+              << 200 OK 12.0k
+127.0.0.1:49424: GET https://help.apple.com/assets/68CC89F2828DA4CDA506897A/…
+              << 304 Not Modified 0b
+127.0.0.1:49422: GET https://cds.apple.com/content/services/book?platform=ma…
+              << 200 OK 85.1k
+127.0.0.1:49424: GET https://help.apple.com/assets/69405B44E4A61B0543090456/…
+              << 304 Not Modified 0b
+127.0.0.1:49422: GET https://cds.apple.com/content/services/book?platform=ma…
+              << 200 OK 11.6k
+127.0.0.1:49424: GET https://help.apple.com/assets/67DB8469D00A0192BA03C98E/…
+              << 304 Not Modified 0b
+127.0.0.1:49422: GET https://cds.apple.com/content/services/book?product=imo…
+              << 200 OK 65.7k
+[17:56:17.653][127.0.0.1:49442] client connect
+[17:56:17.765][127.0.0.1:49442] server connect ipcdn.apple.com:443 (17.253.5.144:443)
+[17:56:17.856][127.0.0.1:49442] Server TLS handshake failed. Certificate verify failed: unable to get local issuer certificate
+[17:56:17.856][127.0.0.1:49442] Unable to establish TLS connection with server (Certificate verify failed: unable to get local issuer certificate). Trying to establish TLS with client anyway. If you plan to redirect requests away from this server, consider setting `connection_strategy` to `lazy` to suppress early connections.
+[17:56:17.860][127.0.0.1:49442] server disconnect ipcdn.apple.com:443 (17.253.5.144:443)
+[17:56:18.026][127.0.0.1:49442] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for ipcdn.apple.com, this may indicate that the client does not trust the proxy's certificate.
+[17:56:18.045][127.0.0.1:49442] client disconnect
+[17:56:18.080][127.0.0.1:49444] client connect
+[17:56:18.165][127.0.0.1:49444] server connect ipcdn.apple.com:443 (17.253.5.144:443)
+[17:56:18.242][127.0.0.1:49444] Server TLS handshake failed. Certificate verify failed: unable to get local issuer certificate
+[17:56:18.243][127.0.0.1:49444] Unable to establish TLS connection with server (Certificate verify failed: unable to get local issuer certificate). Trying to establish TLS with client anyway. If you plan to redirect requests away from this server, consider setting `connection_strategy` to `lazy` to suppress early connections.
+[17:56:18.248][127.0.0.1:49444] server disconnect ipcdn.apple.com:443 (17.253.5.144:443)
+[17:56:18.253][127.0.0.1:49444] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for ipcdn.apple.com, this may indicate that the client does not trust the proxy's certificate.
+[17:56:18.254][127.0.0.1:49444] client disconnect
+127.0.0.1:49422: GET https://cds.apple.com/content/services/book?product=mot…
+              << 200 OK 685k
+127.0.0.1:49424: GET https://help.apple.com/assets/6A68F24741DA51A841067A76/…
+              << 200 OK 1.2m
+127.0.0.1:49422: GET https://cds.apple.com/content/services/book?product=kor…
+              << 200 OK 4.7k
+[17:56:19.757][127.0.0.1:49446] client connect
+[17:56:19.832][127.0.0.1:49446] server connect ipcdn.apple.com:443 (17.253.5.144:443)
+[17:56:19.915][127.0.0.1:49446] Server TLS handshake failed. Certificate verify failed: unable to get local issuer certificate
+[17:56:19.915][127.0.0.1:49446] Unable to establish TLS connection with server (Certificate verify failed: unable to get local issuer certificate). Trying to establish TLS with client anyway. If you plan to redirect requests away from this server, consider setting `connection_strategy` to `lazy` to suppress early connections.
+[17:56:19.918][127.0.0.1:49446] server disconnect ipcdn.apple.com:443 (17.253.5.144:443)
+[17:56:19.975][127.0.0.1:49446] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for ipcdn.apple.com, this may indicate that the client does not trust the proxy's certificate.
+[17:56:19.976][127.0.0.1:49446] client disconnect
+[17:56:19.977][127.0.0.1:49448] client connect
+[17:56:20.047][127.0.0.1:49448] server connect ipcdn.apple.com:443 (17.253.5.144:443)
+[17:56:20.135][127.0.0.1:49448] Server TLS handshake failed. Certificate verify failed: unable to get local issuer certificate
+[17:56:20.137][127.0.0.1:49448] Unable to establish TLS connection with server (Certificate verify failed: unable to get local issuer certificate). Trying to establish TLS with client anyway. If you plan to redirect requests away from this server, consider setting `connection_strategy` to `lazy` to suppress early connections.
+[17:56:20.143][127.0.0.1:49448] server disconnect ipcdn.apple.com:443 (17.253.5.144:443)
+[17:56:20.203][127.0.0.1:49448] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for ipcdn.apple.com, this may indicate that the client does not trust the proxy's certificate.
+[17:56:20.205][127.0.0.1:49448] client disconnect
+127.0.0.1:49422: GET https://cds.apple.com/content/services/book?product=stu…
+              << 200 OK 16.0k
+[17:56:20.442][127.0.0.1:49450] client connect
+[17:56:20.511][127.0.0.1:49450] server connect ipcdn.apple.com:443 (17.253.5.144:443)
+[17:56:20.579][127.0.0.1:49450] Server TLS handshake failed. Certificate verify failed: unable to get local issuer certificate
+[17:56:20.580][127.0.0.1:49450] Unable to establish TLS connection with server (Certificate verify failed: unable to get local issuer certificate). Trying to establish TLS with client anyway. If you plan to redirect requests away from this server, consider setting `connection_strategy` to `lazy` to suppress early connections.
+[17:56:20.585][127.0.0.1:49450] server disconnect ipcdn.apple.com:443 (17.253.5.144:443)
+[17:56:20.592][127.0.0.1:49450] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for ipcdn.apple.com, this may indicate that the client does not trust the proxy's certificate.
+[17:56:20.594][127.0.0.1:49452] client connect
+[17:56:20.594][127.0.0.1:49450] client disconnect
+[17:56:20.664][127.0.0.1:49452] server connect ipcdn.apple.com:443 (17.253.5.144:443)
+[17:56:20.734][127.0.0.1:49452] Server TLS handshake failed. Certificate verify failed: unable to get local issuer certificate
+[17:56:20.735][127.0.0.1:49452] Unable to establish TLS connection with server (Certificate verify failed: unable to get local issuer certificate). Trying to establish TLS with client anyway. If you plan to redirect requests away from this server, consider setting `connection_strategy` to `lazy` to suppress early connections.
+[17:56:20.740][127.0.0.1:49452] server disconnect ipcdn.apple.com:443 (17.253.5.144:443)
+[17:56:20.749][127.0.0.1:49452] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for ipcdn.apple.com, this may indicate that the client does not trust the proxy's certificate.
+[17:56:20.750][127.0.0.1:49452] client disconnect
+127.0.0.1:49422: GET https://cds.apple.com/content/services/book?product=mai…
+              << 200 OK 819k
+127.0.0.1:49424: GET https://help.apple.com/assets/6A23B4CC7E8012D802066991/…
+              << 200 OK 1.4m
+[17:56:21.544][127.0.0.1:49454] client connect
+[17:56:21.629][127.0.0.1:49454] server connect configuration.apple.com:443 (17.253.5.141:443)
+[17:56:21.802][127.0.0.1:49454] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for configuration.apple.com, this may indicate that the client does not trust the proxy's certificate.
+[17:56:21.803][127.0.0.1:49454] client disconnect
+[17:56:21.804][127.0.0.1:49454] server disconnect configuration.apple.com:443 (17.253.5.141:443)
+127.0.0.1:49422: GET https://cds.apple.com/content/services/book?product=ipa…
+              << 200 OK 679k
+[17:56:21.987][127.0.0.1:49456] client connect
+[17:56:22.064][127.0.0.1:49456] server connect ipcdn.apple.com:443 (17.253.5.144:443)
+[17:56:22.145][127.0.0.1:49456] Server TLS handshake failed. Certificate verify failed: unable to get local issuer certificate
+[17:56:22.145][127.0.0.1:49456] Unable to establish TLS connection with server (Certificate verify failed: unable to get local issuer certificate). Trying to establish TLS with client anyway. If you plan to redirect requests away from this server, consider setting `connection_strategy` to `lazy` to suppress early connections.
+[17:56:22.150][127.0.0.1:49456] server disconnect ipcdn.apple.com:443 (17.253.5.144:443)
+[17:56:22.167][127.0.0.1:49456] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for ipcdn.apple.com, this may indicate that the client does not trust the proxy's certificate.
+[17:56:22.173][127.0.0.1:49458] client connect
+[17:56:22.174][127.0.0.1:49456] client disconnect
+[17:56:22.256][127.0.0.1:49458] server connect ipcdn.apple.com:443 (17.253.5.144:443)
+[17:56:22.333][127.0.0.1:49458] Server TLS handshake failed. Certificate verify failed: unable to get local issuer certificate
+[17:56:22.333][127.0.0.1:49458] Unable to establish TLS connection with server (Certificate verify failed: unable to get local issuer certificate). Trying to establish TLS with client anyway. If you plan to redirect requests away from this server, consider setting `connection_strategy` to `lazy` to suppress early connections.
+[17:56:22.339][127.0.0.1:49458] server disconnect ipcdn.apple.com:443 (17.253.5.144:443)
+[17:56:22.352][127.0.0.1:49458] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for ipcdn.apple.com, this may indicate that the client does not trust the proxy's certificate.
+[17:56:22.353][127.0.0.1:49458] client disconnect
+127.0.0.1:49422: GET https://cds.apple.com/content/services/book?product=chi…
+              << 200 OK 31.9k
+[17:56:22.569][127.0.0.1:49460] client connect
+[17:56:22.641][127.0.0.1:49460] server connect ipcdn.apple.com:443 (17.253.5.144:443)
+[17:56:22.712][127.0.0.1:49460] Server TLS handshake failed. Certificate verify failed: unable to get local issuer certificate
+[17:56:22.712][127.0.0.1:49460] Unable to establish TLS connection with server (Certificate verify failed: unable to get local issuer certificate). Trying to establish TLS with client anyway. If you plan to redirect requests away from this server, consider setting `connection_strategy` to `lazy` to suppress early connections.
+[17:56:22.717][127.0.0.1:49460] server disconnect ipcdn.apple.com:443 (17.253.5.144:443)
+[17:56:22.723][127.0.0.1:49460] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for ipcdn.apple.com, this may indicate that the client does not trust the proxy's certificate.
+[17:56:22.724][127.0.0.1:49460] client disconnect
+[17:56:22.725][127.0.0.1:49462] client connect
+[17:56:22.840][127.0.0.1:49462] server connect ipcdn.apple.com:443 (17.253.5.144:443)
+[17:56:23.000][127.0.0.1:49462] Server TLS handshake failed. Certificate verify failed: unable to get local issuer certificate
+[17:56:23.000][127.0.0.1:49462] Unable to establish TLS connection with server (Certificate verify failed: unable to get local issuer certificate). Trying to establish TLS with client anyway. If you plan to redirect requests away from this server, consider setting `connection_strategy` to `lazy` to suppress early connections.
+[17:56:23.002][127.0.0.1:49462] server disconnect ipcdn.apple.com:443 (17.253.5.144:443)
+[17:56:23.018][127.0.0.1:49462] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for ipcdn.apple.com, this may indicate that the client does not trust the proxy's certificate.
+[17:56:23.020][127.0.0.1:49462] client disconnect
+127.0.0.1:49422: GET https://cds.apple.com/content/services/book?product=fin…
+              << 200 OK 364k
+127.0.0.1:49424: GET https://help.apple.com/assets/6A88E3CF35A31B96240E54B5/…
+              << 304 Not Modified 0b
+127.0.0.1:49422: GET https://cds.apple.com/content/services/book?product=gar…
+              << 200 OK 148k
+127.0.0.1:49424: GET https://help.apple.com/assets/6837A0663D97F08D11030E14/…
+              << 304 Not Modified 0b
+127.0.0.1:49422: GET https://cds.apple.com/content/services/book?product=sho…
+              << 200 OK 77.3k
+[17:56:24.120][127.0.0.1:49464] client connect
+[17:56:24.191][127.0.0.1:49464] server connect ipcdn.apple.com:443 (17.253.5.144:443)
+[17:56:24.260][127.0.0.1:49464] Server TLS handshake failed. Certificate verify failed: unable to get local issuer certificate
+[17:56:24.261][127.0.0.1:49464] Unable to establish TLS connection with server (Certificate verify failed: unable to get local issuer certificate). Trying to establish TLS with client anyway. If you plan to redirect requests away from this server, consider setting `connection_strategy` to `lazy` to suppress early connections.
+[17:56:24.266][127.0.0.1:49464] server disconnect ipcdn.apple.com:443 (17.253.5.144:443)
+[17:56:24.277][127.0.0.1:49464] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for ipcdn.apple.com, this may indicate that the client does not trust the proxy's certificate.
+[17:56:24.279][127.0.0.1:49464] client disconnect
+[17:56:24.279][127.0.0.1:49466] client connect
+[17:56:24.347][127.0.0.1:49466] server connect ipcdn.apple.com:443 (17.253.5.144:443)
+[17:56:24.416][127.0.0.1:49466] Server TLS handshake failed. Certificate verify failed: unable to get local issuer certificate
+[17:56:24.417][127.0.0.1:49466] Unable to establish TLS connection with server (Certificate verify failed: unable to get local issuer certificate). Trying to establish TLS with client anyway. If you plan to redirect requests away from this server, consider setting `connection_strategy` to `lazy` to suppress early connections.
+[17:56:24.421][127.0.0.1:49466] server disconnect ipcdn.apple.com:443 (17.253.5.144:443)
+[17:56:24.429][127.0.0.1:49466] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for ipcdn.apple.com, this may indicate that the client does not trust the proxy's certificate.
+[17:56:24.431][127.0.0.1:49466] client disconnect
+127.0.0.1:49422: GET https://cds.apple.com/content/services/book?product=key…
+              << 200 OK 127k
+127.0.0.1:49424: GET https://help.apple.com/assets/6A89012DB8A442E3B007EABB/…
+              << 304 Not Modified 0b
+[17:56:24.911][127.0.0.1:49468] client connect
+[17:56:24.990][127.0.0.1:49468] server connect swscan.apple.com:443 (184.28.148.217:443)
+[17:56:25.198][127.0.0.1:49468] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for swscan.apple.com, this may indicate that the client does not trust the proxy's certificate.
+[17:56:25.200][127.0.0.1:49468] client disconnect
+[17:56:25.200][127.0.0.1:49468] server disconnect swscan.apple.com:443 (184.28.148.217:443)
+[17:56:25.223][127.0.0.1:49470] client connect
+[17:56:25.299][127.0.0.1:49472] client connect
+[17:56:25.301][127.0.0.1:49470] server connect ipcdn.apple.com:443 (17.253.5.144:443)
+127.0.0.1:49422: GET https://cds.apple.com/content/services/book?product=mac…
+              << 200 OK 28.4k
+[17:56:25.376][127.0.0.1:49470] Server TLS handshake failed. Certificate verify failed: unable to get local issuer certificate
+[17:56:25.377][127.0.0.1:49470] Unable to establish TLS connection with server (Certificate verify failed: unable to get local issuer certificate). Trying to establish TLS with client anyway. If you plan to redirect requests away from this server, consider setting `connection_strategy` to `lazy` to suppress early connections.
+[17:56:25.380][127.0.0.1:49470] server disconnect ipcdn.apple.com:443 (17.253.5.144:443)
+[17:56:25.385][127.0.0.1:49474] client connect
+[17:56:25.393][127.0.0.1:49470] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for ipcdn.apple.com, this may indicate that the client does not trust the proxy's certificate.
+[17:56:25.399][127.0.0.1:49472] server connect metrics.icloud.com:443 (17.248.232.10:443)
+[17:56:25.400][127.0.0.1:49470] client disconnect
+[17:56:25.453][127.0.0.1:49474] server connect gdmf.apple.com:443 (17.23.18.34:443)
+[17:56:25.506][127.0.0.1:49472] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for metrics.icloud.com, this may indicate that the client does not trust the proxy's certificate.
+[17:56:25.508][127.0.0.1:49472] client disconnect
+[17:56:25.510][127.0.0.1:49472] server disconnect metrics.icloud.com:443 (17.248.232.10:443)
+[17:56:25.512][127.0.0.1:49476] client connect
+[17:56:25.523][127.0.0.1:49474] Server TLS handshake failed. Certificate verify failed: self-signed certificate in certificate chain
+[17:56:25.524][127.0.0.1:49474] Unable to establish TLS connection with server (Certificate verify failed: self-signed certificate in certificate chain). Trying to establish TLS with client anyway. If you plan to redirect requests away from this server, consider setting `connection_strategy` to `lazy` to suppress early connections.
+[17:56:25.528][127.0.0.1:49474] server disconnect gdmf.apple.com:443 (17.23.18.34:443)
+[17:56:25.533][127.0.0.1:49474] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for gdmf.apple.com, this may indicate that the client does not trust the proxy's certificate.
+[17:56:25.535][127.0.0.1:49474] client disconnect
+[17:56:25.588][127.0.0.1:49476] server connect metrics.icloud.com:443 (17.248.232.10:443)
+[17:56:25.629][127.0.0.1:49478] client connect
+[17:56:25.643][127.0.0.1:49480] client connect
+[17:56:25.677][127.0.0.1:49476] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for metrics.icloud.com, this may indicate that the client does not trust the proxy's certificate.
+[17:56:25.678][127.0.0.1:49476] client disconnect
+[17:56:25.678][127.0.0.1:49476] server disconnect metrics.icloud.com:443 (17.248.232.10:443)
+[17:56:25.697][127.0.0.1:49478] server connect gdmf.apple.com:443 (17.23.18.34:443)
+[17:56:25.725][127.0.0.1:49480] server connect ipcdn.apple.com:443 (17.253.5.144:443)
+[17:56:25.764][127.0.0.1:49478] Server TLS handshake failed. Certificate verify failed: self-signed certificate in certificate chain
+[17:56:25.764][127.0.0.1:49478] Unable to establish TLS connection with server (Certificate verify failed: self-signed certificate in certificate chain). Trying to establish TLS with client anyway. If you plan to redirect requests away from this server, consider setting `connection_strategy` to `lazy` to suppress early connections.
+[17:56:25.766][127.0.0.1:49478] server disconnect gdmf.apple.com:443 (17.23.18.34:443)
+[17:56:25.770][127.0.0.1:49478] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for gdmf.apple.com, this may indicate that the client does not trust the proxy's certificate.
+[17:56:25.771][127.0.0.1:49478] client disconnect
+[17:56:25.799][127.0.0.1:49480] Server TLS handshake failed. Certificate verify failed: unable to get local issuer certificate
+[17:56:25.800][127.0.0.1:49480] Unable to establish TLS connection with server (Certificate verify failed: unable to get local issuer certificate). Trying to establish TLS with client anyway. If you plan to redirect requests away from this server, consider setting `connection_strategy` to `lazy` to suppress early connections.
+[17:56:25.803][127.0.0.1:49480] server disconnect ipcdn.apple.com:443 (17.253.5.144:443)
+[17:56:25.809][127.0.0.1:49480] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for ipcdn.apple.com, this may indicate that the client does not trust the proxy's certificate.
+[17:56:25.811][127.0.0.1:49482] client connect
+[17:56:25.812][127.0.0.1:49480] client disconnect
+[17:56:25.851][127.0.0.1:49484] client connect
+[17:56:25.886][127.0.0.1:49482] server connect ipcdn.apple.com:443 (17.253.5.144:443)
+[17:56:25.926][127.0.0.1:49486] client connect
+[17:56:25.937][127.0.0.1:49484] server connect xp.apple.com:443 (17.253.5.137:443)
+[17:56:25.969][127.0.0.1:49482] Server TLS handshake failed. Certificate verify failed: unable to get local issuer certificate
+[17:56:25.969][127.0.0.1:49482] Unable to establish TLS connection with server (Certificate verify failed: unable to get local issuer certificate). Trying to establish TLS with client anyway. If you plan to redirect requests away from this server, consider setting `connection_strategy` to `lazy` to suppress early connections.
+[17:56:25.972][127.0.0.1:49482] server disconnect ipcdn.apple.com:443 (17.253.5.144:443)
+[17:56:25.981][127.0.0.1:49482] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for ipcdn.apple.com, this may indicate that the client does not trust the proxy's certificate.
+[17:56:25.993][127.0.0.1:49482] client disconnect
+[17:56:25.994][127.0.0.1:49486] server connect xp.apple.com:443 (17.253.5.137:443)
+[17:56:26.031][127.0.0.1:49484] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for xp.apple.com, this may indicate that the client does not trust the proxy's certificate.
+[17:56:26.038][127.0.0.1:49484] client disconnect
+[17:56:26.039][127.0.0.1:49484] server disconnect xp.apple.com:443 (17.253.5.137:443)
+[17:56:26.074][127.0.0.1:49486] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for xp.apple.com, this may indicate that the client does not trust the proxy's certificate.
+[17:56:26.074][127.0.0.1:49486] client disconnect
+[17:56:26.075][127.0.0.1:49486] server disconnect xp.apple.com:443 (17.253.5.137:443)
+[17:56:26.076][127.0.0.1:49488] client connect
+127.0.0.1:49422: GET https://cds.apple.com/content/services/book?product=mac…
+              << 200 OK 28.5k
+[17:56:26.146][127.0.0.1:49488] server connect xp.apple.com:443 (17.253.5.137:443)
+[17:56:26.204][127.0.0.1:49490] client connect
+[17:56:26.223][127.0.0.1:49488] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for xp.apple.com, this may indicate that the client does not trust the proxy's certificate.
+[17:56:26.224][127.0.0.1:49488] client disconnect
+[17:56:26.224][127.0.0.1:49488] server disconnect xp.apple.com:443 (17.253.5.137:443)
+[17:56:26.226][127.0.0.1:49492] client connect
+[17:56:26.278][127.0.0.1:49490] server connect ipcdn.apple.com:443 (17.253.5.144:443)
+[17:56:26.294][127.0.0.1:49492] server connect xp.apple.com:443 (17.253.5.137:443)
+[17:56:26.355][127.0.0.1:49490] Server TLS handshake failed. Certificate verify failed: unable to get local issuer certificate
+[17:56:26.356][127.0.0.1:49490] Unable to establish TLS connection with server (Certificate verify failed: unable to get local issuer certificate). Trying to establish TLS with client anyway. If you plan to redirect requests away from this server, consider setting `connection_strategy` to `lazy` to suppress early connections.
+[17:56:26.360][127.0.0.1:49490] server disconnect ipcdn.apple.com:443 (17.253.5.144:443)
+[17:56:26.371][127.0.0.1:49490] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for ipcdn.apple.com, this may indicate that the client does not trust the proxy's certificate.
+[17:56:26.372][127.0.0.1:49494] client connect
+[17:56:26.374][127.0.0.1:49490] client disconnect
+[17:56:26.377][127.0.0.1:49492] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for xp.apple.com, this may indicate that the client does not trust the proxy's certificate.
+[17:56:26.378][127.0.0.1:49492] client disconnect
+[17:56:26.378][127.0.0.1:49492] server disconnect xp.apple.com:443 (17.253.5.137:443)
+[17:56:26.444][127.0.0.1:49494] server connect ipcdn.apple.com:443 (17.253.5.144:443)
+[17:56:26.514][127.0.0.1:49494] Server TLS handshake failed. Certificate verify failed: unable to get local issuer certificate
+[17:56:26.514][127.0.0.1:49494] Unable to establish TLS connection with server (Certificate verify failed: unable to get local issuer certificate). Trying to establish TLS with client anyway. If you plan to redirect requests away from this server, consider setting `connection_strategy` to `lazy` to suppress early connections.
+[17:56:26.517][127.0.0.1:49494] server disconnect ipcdn.apple.com:443 (17.253.5.144:443)
+[17:56:26.526][127.0.0.1:49494] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for ipcdn.apple.com, this may indicate that the client does not trust the proxy's certificate.
+[17:56:26.527][127.0.0.1:49494] client disconnect
+127.0.0.1:49422: GET https://cds.apple.com/content/services/book?product=mac…
+              << 200 OK 58.1k
+[17:56:26.819][127.0.0.1:49426] client disconnect
+[17:56:26.820][127.0.0.1:49426] server disconnect help.apple.com:443 (17.253.5.135:443)
+127.0.0.1:49424: GET https://help.apple.com/assets/68AF4A4B86D71687240E66F4/…
+              << 304 Not Modified 0b
+127.0.0.1:49422: GET https://cds.apple.com/content/services/book?product=mac…
+              << 200 OK 27.7k
+[17:56:27.215][127.0.0.1:49496] client connect
+[17:56:27.303][127.0.0.1:49496] server connect ipcdn.apple.com:443 (17.253.5.144:443)
+[17:56:27.379][127.0.0.1:49496] Server TLS handshake failed. Certificate verify failed: unable to get local issuer certificate
+[17:56:27.379][127.0.0.1:49496] Unable to establish TLS connection with server (Certificate verify failed: unable to get local issuer certificate). Trying to establish TLS with client anyway. If you plan to redirect requests away from this server, consider setting `connection_strategy` to `lazy` to suppress early connections.
+[17:56:27.384][127.0.0.1:49496] server disconnect ipcdn.apple.com:443 (17.253.5.144:443)
+[17:56:27.390][127.0.0.1:49496] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for ipcdn.apple.com, this may indicate that the client does not trust the proxy's certificate.
+[17:56:27.391][127.0.0.1:49496] client disconnect
+[17:56:27.391][127.0.0.1:49498] client connect
+[17:56:27.466][127.0.0.1:49498] server connect ipcdn.apple.com:443 (17.253.5.144:443)
+[17:56:27.540][127.0.0.1:49498] Server TLS handshake failed. Certificate verify failed: unable to get local issuer certificate
+[17:56:27.541][127.0.0.1:49498] Unable to establish TLS connection with server (Certificate verify failed: unable to get local issuer certificate). Trying to establish TLS with client anyway. If you plan to redirect requests away from this server, consider setting `connection_strategy` to `lazy` to suppress early connections.
+[17:56:27.545][127.0.0.1:49498] server disconnect ipcdn.apple.com:443 (17.253.5.144:443)
+[17:56:27.553][127.0.0.1:49498] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for ipcdn.apple.com, this may indicate that the client does not trust the proxy's certificate.
+[17:56:27.556][127.0.0.1:49498] client disconnect
+127.0.0.1:49422: GET https://cds.apple.com/content/services/book?product=hom…
+              << 200 OK 38.8k
+[17:56:27.819][127.0.0.1:49500] client connect
+[17:56:27.888][127.0.0.1:49500] server connect ipcdn.apple.com:443 (17.253.5.144:443)
+[17:56:27.958][127.0.0.1:49500] Server TLS handshake failed. Certificate verify failed: unable to get local issuer certificate
+[17:56:27.959][127.0.0.1:49500] Unable to establish TLS connection with server (Certificate verify failed: unable to get local issuer certificate). Trying to establish TLS with client anyway. If you plan to redirect requests away from this server, consider setting `connection_strategy` to `lazy` to suppress early connections.
+[17:56:27.961][127.0.0.1:49500] server disconnect ipcdn.apple.com:443 (17.253.5.144:443)
+[17:56:27.965][127.0.0.1:49500] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for ipcdn.apple.com, this may indicate that the client does not trust the proxy's certificate.
+[17:56:27.967][127.0.0.1:49502] client connect
+[17:56:27.967][127.0.0.1:49500] client disconnect
+[17:56:28.037][127.0.0.1:49502] server connect ipcdn.apple.com:443 (17.253.5.144:443)
+[17:56:28.105][127.0.0.1:49502] Server TLS handshake failed. Certificate verify failed: unable to get local issuer certificate
+[17:56:28.105][127.0.0.1:49502] Unable to establish TLS connection with server (Certificate verify failed: unable to get local issuer certificate). Trying to establish TLS with client anyway. If you plan to redirect requests away from this server, consider setting `connection_strategy` to `lazy` to suppress early connections.
+[17:56:28.108][127.0.0.1:49502] server disconnect ipcdn.apple.com:443 (17.253.5.144:443)
+[17:56:28.112][127.0.0.1:49502] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for ipcdn.apple.com, this may indicate that the client does not trust the proxy's certificate.
+[17:56:28.113][127.0.0.1:49502] client disconnect
+127.0.0.1:49422: GET https://cds.apple.com/content/services/book?product=iph…
+              << 200 OK 734k
+[17:56:28.430][127.0.0.1:49504] client connect
+[17:56:28.504][127.0.0.1:49504] server connect ipcdn.apple.com:443 (17.253.5.144:443)
+[17:56:28.579][127.0.0.1:49504] Server TLS handshake failed. Certificate verify failed: unable to get local issuer certificate
+[17:56:28.579][127.0.0.1:49504] Unable to establish TLS connection with server (Certificate verify failed: unable to get local issuer certificate). Trying to establish TLS with client anyway. If you plan to redirect requests away from this server, consider setting `connection_strategy` to `lazy` to suppress early connections.
+[17:56:28.582][127.0.0.1:49504] server disconnect ipcdn.apple.com:443 (17.253.5.144:443)
+[17:56:28.592][127.0.0.1:49504] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for ipcdn.apple.com, this may indicate that the client does not trust the proxy's certificate.
+[17:56:28.594][127.0.0.1:49506] client connect
+[17:56:28.595][127.0.0.1:49504] client disconnect
+[17:56:28.673][127.0.0.1:49506] server connect ipcdn.apple.com:443 (17.253.5.144:443)
+[17:56:28.751][127.0.0.1:49506] Server TLS handshake failed. Certificate verify failed: unable to get local issuer certificate
+[17:56:28.752][127.0.0.1:49506] Unable to establish TLS connection with server (Certificate verify failed: unable to get local issuer certificate). Trying to establish TLS with client anyway. If you plan to redirect requests away from this server, consider setting `connection_strategy` to `lazy` to suppress early connections.
+[17:56:28.758][127.0.0.1:49506] server disconnect ipcdn.apple.com:443 (17.253.5.144:443)
+[17:56:28.763][127.0.0.1:49506] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for ipcdn.apple.com, this may indicate that the client does not trust the proxy's certificate.
+[17:56:28.765][127.0.0.1:49506] client disconnect
+127.0.0.1:49422: GET https://cds.apple.com/content/services/book?product=pla…
+              << 200 OK 18.8k
+127.0.0.1:49424: GET https://help.apple.com/assets/66677889E4619874780693D4/…
+              << 304 Not Modified 0b
+127.0.0.1:49422: GET https://cds.apple.com/content/services/book?product=stu…
+              << 200 OK 16.1k
+[17:56:29.454][127.0.0.1:49508] client connect
+[17:56:29.528][127.0.0.1:49508] server connect ipcdn.apple.com:443 (17.253.5.144:443)
+[17:56:29.604][127.0.0.1:49508] Server TLS handshake failed. Certificate verify failed: unable to get local issuer certificate
+[17:56:29.604][127.0.0.1:49508] Unable to establish TLS connection with server (Certificate verify failed: unable to get local issuer certificate). Trying to establish TLS with client anyway. If you plan to redirect requests away from this server, consider setting `connection_strategy` to `lazy` to suppress early connections.
+[17:56:29.608][127.0.0.1:49508] server disconnect ipcdn.apple.com:443 (17.253.5.144:443)
+[17:56:29.615][127.0.0.1:49508] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for ipcdn.apple.com, this may indicate that the client does not trust the proxy's certificate.
+[17:56:29.617][127.0.0.1:49510] client connect
+[17:56:29.618][127.0.0.1:49508] client disconnect
+[17:56:29.697][127.0.0.1:49510] server connect ipcdn.apple.com:443 (17.253.5.144:443)
+[17:56:29.772][127.0.0.1:49510] Server TLS handshake failed. Certificate verify failed: unable to get local issuer certificate
+[17:56:29.772][127.0.0.1:49510] Unable to establish TLS connection with server (Certificate verify failed: unable to get local issuer certificate). Trying to establish TLS with client anyway. If you plan to redirect requests away from this server, consider setting `connection_strategy` to `lazy` to suppress early connections.
+[17:56:29.776][127.0.0.1:49510] server disconnect ipcdn.apple.com:443 (17.253.5.144:443)
+[17:56:29.784][127.0.0.1:49510] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for ipcdn.apple.com, this may indicate that the client does not trust the proxy's certificate.
+[17:56:29.785][127.0.0.1:49510] client disconnect
+127.0.0.1:49422: GET https://cds.apple.com/content/services/book?product=app…
+              << 200 OK 262k
+[17:56:30.066][127.0.0.1:49512] client connect
+[17:56:30.142][127.0.0.1:49512] server connect ipcdn.apple.com:443 (17.253.5.144:443)
+[17:56:30.217][127.0.0.1:49512] Server TLS handshake failed. Certificate verify failed: unable to get local issuer certificate
+[17:56:30.218][127.0.0.1:49512] Unable to establish TLS connection with server (Certificate verify failed: unable to get local issuer certificate). Trying to establish TLS with client anyway. If you plan to redirect requests away from this server, consider setting `connection_strategy` to `lazy` to suppress early connections.
+[17:56:30.221][127.0.0.1:49512] server disconnect ipcdn.apple.com:443 (17.253.5.144:443)
+[17:56:30.229][127.0.0.1:49512] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for ipcdn.apple.com, this may indicate that the client does not trust the proxy's certificate.
+[17:56:30.230][127.0.0.1:49512] client disconnect
+[17:56:30.232][127.0.0.1:49514] client connect
+[17:56:30.301][127.0.0.1:49514] server connect ipcdn.apple.com:443 (17.253.5.144:443)
+[17:56:30.372][127.0.0.1:49514] Server TLS handshake failed. Certificate verify failed: unable to get local issuer certificate
+[17:56:30.374][127.0.0.1:49514] Unable to establish TLS connection with server (Certificate verify failed: unable to get local issuer certificate). Trying to establish TLS with client anyway. If you plan to redirect requests away from this server, consider setting `connection_strategy` to `lazy` to suppress early connections.
+[17:56:30.376][127.0.0.1:49514] server disconnect ipcdn.apple.com:443 (17.253.5.144:443)
+[17:56:30.381][127.0.0.1:49514] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for ipcdn.apple.com, this may indicate that the client does not trust the proxy's certificate.
+[17:56:30.382][127.0.0.1:49514] client disconnect
+127.0.0.1:49422: GET https://cds.apple.com/content/services/book?product=fin…
+              << 200 OK 109k
+127.0.0.1:49424: GET https://help.apple.com/assets/677C4E6E32D21764F50A6645/…
+              << 304 Not Modified 0b
+127.0.0.1:49422: GET https://cds.apple.com/content/services/book?product=log…
+              << 200 OK 191k
+127.0.0.1:49424: GET https://help.apple.com/assets/674F47148C9C8454EB0844B0/…
+              << 304 Not Modified 0b
+127.0.0.1:49422: GET https://cds.apple.com/content/services/book?product=tv&…
+              << 200 OK 132k
+[17:56:31.435][127.0.0.1:49516] client connect
+[17:56:31.513][127.0.0.1:49516] server connect ipcdn.apple.com:443 (17.253.5.144:443)
+[17:56:31.591][127.0.0.1:49516] Server TLS handshake failed. Certificate verify failed: unable to get local issuer certificate
+[17:56:31.592][127.0.0.1:49516] Unable to establish TLS connection with server (Certificate verify failed: unable to get local issuer certificate). Trying to establish TLS with client anyway. If you plan to redirect requests away from this server, consider setting `connection_strategy` to `lazy` to suppress early connections.
+[17:56:31.595][127.0.0.1:49516] server disconnect ipcdn.apple.com:443 (17.253.5.144:443)
+[17:56:31.602][127.0.0.1:49516] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for ipcdn.apple.com, this may indicate that the client does not trust the proxy's certificate.
+[17:56:31.603][127.0.0.1:49516] client disconnect
+[17:56:31.605][127.0.0.1:49518] client connect
+[17:56:31.674][127.0.0.1:49518] server connect ipcdn.apple.com:443 (17.253.5.144:443)
+[17:56:31.741][127.0.0.1:49518] Server TLS handshake failed. Certificate verify failed: unable to get local issuer certificate
+[17:56:31.742][127.0.0.1:49518] Unable to establish TLS connection with server (Certificate verify failed: unable to get local issuer certificate). Trying to establish TLS with client anyway. If you plan to redirect requests away from this server, consider setting `connection_strategy` to `lazy` to suppress early connections.
+[17:56:31.744][127.0.0.1:49518] server disconnect ipcdn.apple.com:443 (17.253.5.144:443)
+[17:56:31.751][127.0.0.1:49518] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for ipcdn.apple.com, this may indicate that the client does not trust the proxy's certificate.
+[17:56:31.752][127.0.0.1:49518] client disconnect
+127.0.0.1:49422: GET https://cds.apple.com/content/services/book?product=wat…
+              << 200 OK 167k
+[17:56:32.130][127.0.0.1:49520] client connect
+[17:56:32.202][127.0.0.1:49520] server connect ipcdn.apple.com:443 (17.253.5.144:443)
+[17:56:32.273][127.0.0.1:49520] Server TLS handshake failed. Certificate verify failed: unable to get local issuer certificate
+[17:56:32.273][127.0.0.1:49520] Unable to establish TLS connection with server (Certificate verify failed: unable to get local issuer certificate). Trying to establish TLS with client anyway. If you plan to redirect requests away from this server, consider setting `connection_strategy` to `lazy` to suppress early connections.
+[17:56:32.279][127.0.0.1:49520] server disconnect ipcdn.apple.com:443 (17.253.5.144:443)
+[17:56:32.285][127.0.0.1:49520] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for ipcdn.apple.com, this may indicate that the client does not trust the proxy's certificate.
+[17:56:32.287][127.0.0.1:49522] client connect
+[17:56:32.288][127.0.0.1:49520] client disconnect
+[17:56:32.362][127.0.0.1:49522] server connect ipcdn.apple.com:443 (17.253.5.144:443)
+[17:56:32.439][127.0.0.1:49522] Server TLS handshake failed. Certificate verify failed: unable to get local issuer certificate
+[17:56:32.439][127.0.0.1:49522] Unable to establish TLS connection with server (Certificate verify failed: unable to get local issuer certificate). Trying to establish TLS with client anyway. If you plan to redirect requests away from this server, consider setting `connection_strategy` to `lazy` to suppress early connections.
+[17:56:32.441][127.0.0.1:49522] server disconnect ipcdn.apple.com:443 (17.253.5.144:443)
+[17:56:32.445][127.0.0.1:49522] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for ipcdn.apple.com, this may indicate that the client does not trust the proxy's certificate.
+[17:56:32.446][127.0.0.1:49522] client disconnect
+127.0.0.1:49422: GET https://cds.apple.com/content/services/book?product=num…
+              << 200 OK 123k
+127.0.0.1:49424: GET https://help.apple.com/assets/6A89013A160B7DBA1605068C/…
+              << 304 Not Modified 0b
+127.0.0.1:49422: GET https://cds.apple.com/content/services/book?product=pag…
+              << 200 OK 134k
+127.0.0.1:49424: GET https://help.apple.com/assets/6A890147148BB30A22075536/…
+              << 304 Not Modified 0b
+127.0.0.1:49422: GET https://cds.apple.com/content/services/book?product=pro…
+              << 200 OK 16.8k
+127.0.0.1:49424: GET https://help.apple.com/assets/68AF4A4B86D71687240E66F4/…
+              << 304 Not Modified 0b
+127.0.0.1:49422: GET https://cds.apple.com/content/services/book?product=mac…
+              << 200 OK 28.1k
+[17:56:34.114][127.0.0.1:49524] client connect
+[17:56:34.189][127.0.0.1:49524] server connect ipcdn.apple.com:443 (17.253.5.144:443)
+[17:56:34.265][127.0.0.1:49524] Server TLS handshake failed. Certificate verify failed: unable to get local issuer certificate
+[17:56:34.266][127.0.0.1:49524] Unable to establish TLS connection with server (Certificate verify failed: unable to get local issuer certificate). Trying to establish TLS with client anyway. If you plan to redirect requests away from this server, consider setting `connection_strategy` to `lazy` to suppress early connections.
+[17:56:34.271][127.0.0.1:49524] server disconnect ipcdn.apple.com:443 (17.253.5.144:443)
+[17:56:34.284][127.0.0.1:49524] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for ipcdn.apple.com, this may indicate that the client does not trust the proxy's certificate.
+[17:56:34.286][127.0.0.1:49526] client connect
+[17:56:34.287][127.0.0.1:49524] client disconnect
+[17:56:34.378][127.0.0.1:49526] server connect ipcdn.apple.com:443 (17.253.5.144:443)
+[17:56:34.447][127.0.0.1:49526] Server TLS handshake failed. Certificate verify failed: unable to get local issuer certificate
+[17:56:34.447][127.0.0.1:49526] Unable to establish TLS connection with server (Certificate verify failed: unable to get local issuer certificate). Trying to establish TLS with client anyway. If you plan to redirect requests away from this server, consider setting `connection_strategy` to `lazy` to suppress early connections.
+[17:56:34.452][127.0.0.1:49526] server disconnect ipcdn.apple.com:443 (17.253.5.144:443)
+[17:56:34.459][127.0.0.1:49526] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for ipcdn.apple.com, this may indicate that the client does not trust the proxy's certificate.
+[17:56:34.460][127.0.0.1:49526] client disconnect
+127.0.0.1:49422: GET https://cds.apple.com/content/services/book?product=ima…
+              << 200 OK 27.5k
+[17:56:34.858][127.0.0.1:49528] client connect
+[17:56:34.933][127.0.0.1:49528] server connect ipcdn.apple.com:443 (17.253.5.144:443)
+[17:56:34.942][127.0.0.1:49530] client connect
+[17:56:35.010][127.0.0.1:49528] Server TLS handshake failed. Certificate verify failed: unable to get local issuer certificate
+[17:56:35.011][127.0.0.1:49528] Unable to establish TLS connection with server (Certificate verify failed: unable to get local issuer certificate). Trying to establish TLS with client anyway. If you plan to redirect requests away from this server, consider setting `connection_strategy` to `lazy` to suppress early connections.
+[17:56:35.013][127.0.0.1:49528] server disconnect ipcdn.apple.com:443 (17.253.5.144:443)
+[17:56:35.028][127.0.0.1:49530] server connect api.apple-cloudkit.com:443 (17.248.192.44:443)
+[17:56:35.032][127.0.0.1:49528] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for ipcdn.apple.com, this may indicate that the client does not trust the proxy's certificate.
+[17:56:35.045][127.0.0.1:49532] client connect
+[17:56:35.046][127.0.0.1:49528] client disconnect
+[17:56:35.118][127.0.0.1:49532] server connect ipcdn.apple.com:443 (17.253.5.144:443)
+[17:56:35.127][127.0.0.1:49530] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for api.apple-cloudkit.com, this may indicate that the client does not trust the proxy's certificate.
+[17:56:35.135][127.0.0.1:49530] client disconnect
+[17:56:35.135][127.0.0.1:49530] server disconnect api.apple-cloudkit.com:443 (17.248.192.44:443)
+[17:56:35.188][127.0.0.1:49532] Server TLS handshake failed. Certificate verify failed: unable to get local issuer certificate
+[17:56:35.189][127.0.0.1:49532] Unable to establish TLS connection with server (Certificate verify failed: unable to get local issuer certificate). Trying to establish TLS with client anyway. If you plan to redirect requests away from this server, consider setting `connection_strategy` to `lazy` to suppress early connections.
+[17:56:35.194][127.0.0.1:49532] server disconnect ipcdn.apple.com:443 (17.253.5.144:443)
+[17:56:35.202][127.0.0.1:49532] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for ipcdn.apple.com, this may indicate that the client does not trust the proxy's certificate.
+[17:56:35.203][127.0.0.1:49532] client disconnect
+127.0.0.1:49422: GET https://cds.apple.com/content/services/book?product=log…
+              << 200 OK 1.3m
+127.0.0.1:49424: GET https://help.apple.com/assets/6A23B4CC7E8012D802066991/…
+              << 200 OK 2.4m
+[17:56:35.784][127.0.0.1:49534] client connect
+[17:56:35.865][127.0.0.1:49534] server connect gateway.icloud.com:443 (17.248.192.28:443)
+[17:56:35.948][127.0.0.1:49534] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for gateway.icloud.com, this may indicate that the client does not trust the proxy's certificate.
+[17:56:35.949][127.0.0.1:49534] client disconnect
+[17:56:35.949][127.0.0.1:49534] server disconnect gateway.icloud.com:443 (17.248.192.28:443)
+[17:56:35.950][127.0.0.1:49536] client connect
+127.0.0.1:49422: GET https://cds.apple.com/content/services/book?product=air…
+              << 200 OK 43.3k
+[17:56:36.027][127.0.0.1:49536] server connect gateway.icloud.com:443 (17.248.192.28:443)
+[17:56:36.090][127.0.0.1:49538] client connect
+[17:56:36.119][127.0.0.1:49536] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for gateway.icloud.com, this may indicate that the client does not trust the proxy's certificate.
+[17:56:36.120][127.0.0.1:49536] client disconnect
+[17:56:36.121][127.0.0.1:49536] server disconnect gateway.icloud.com:443 (17.248.192.28:443)
+[17:56:36.159][127.0.0.1:49538] server connect ipcdn.apple.com:443 (17.253.5.144:443)
+[17:56:36.229][127.0.0.1:49538] Server TLS handshake failed. Certificate verify failed: unable to get local issuer certificate
+[17:56:36.230][127.0.0.1:49538] Unable to establish TLS connection with server (Certificate verify failed: unable to get local issuer certificate). Trying to establish TLS with client anyway. If you plan to redirect requests away from this server, consider setting `connection_strategy` to `lazy` to suppress early connections.
+[17:56:36.235][127.0.0.1:49538] server disconnect ipcdn.apple.com:443 (17.253.5.144:443)
+[17:56:36.243][127.0.0.1:49538] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for ipcdn.apple.com, this may indicate that the client does not trust the proxy's certificate.
+[17:56:36.244][127.0.0.1:49540] client connect
+[17:56:36.245][127.0.0.1:49538] client disconnect
+[17:56:36.314][127.0.0.1:49540] server connect ipcdn.apple.com:443 (17.253.5.144:443)
+[17:56:36.385][127.0.0.1:49540] Server TLS handshake failed. Certificate verify failed: unable to get local issuer certificate
+[17:56:36.386][127.0.0.1:49540] Unable to establish TLS connection with server (Certificate verify failed: unable to get local issuer certificate). Trying to establish TLS with client anyway. If you plan to redirect requests away from this server, consider setting `connection_strategy` to `lazy` to suppress early connections.
+[17:56:36.391][127.0.0.1:49540] server disconnect ipcdn.apple.com:443 (17.253.5.144:443)
+[17:56:36.396][127.0.0.1:49540] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for ipcdn.apple.com, this may indicate that the client does not trust the proxy's certificate.
+[17:56:36.397][127.0.0.1:49540] client disconnect
+127.0.0.1:49422: GET https://cds.apple.com/content/services/book?product=mac…
+              << 200 OK 28.1k
+[17:56:36.656][127.0.0.1:49542] client connect
+[17:56:36.724][127.0.0.1:49542] server connect ipcdn.apple.com:443 (17.253.5.144:443)
+[17:56:36.792][127.0.0.1:49542] Server TLS handshake failed. Certificate verify failed: unable to get local issuer certificate
+[17:56:36.793][127.0.0.1:49542] Unable to establish TLS connection with server (Certificate verify failed: unable to get local issuer certificate). Trying to establish TLS with client anyway. If you plan to redirect requests away from this server, consider setting `connection_strategy` to `lazy` to suppress early connections.
+[17:56:36.796][127.0.0.1:49542] server disconnect ipcdn.apple.com:443 (17.253.5.144:443)
+[17:56:36.801][127.0.0.1:49542] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for ipcdn.apple.com, this may indicate that the client does not trust the proxy's certificate.
+[17:56:36.802][127.0.0.1:49542] client disconnect
+[17:56:36.804][127.0.0.1:49544] client connect
+[17:56:36.881][127.0.0.1:49544] server connect ipcdn.apple.com:443 (17.253.5.144:443)
+[17:56:36.955][127.0.0.1:49544] Server TLS handshake failed. Certificate verify failed: unable to get local issuer certificate
+[17:56:36.956][127.0.0.1:49544] Unable to establish TLS connection with server (Certificate verify failed: unable to get local issuer certificate). Trying to establish TLS with client anyway. If you plan to redirect requests away from this server, consider setting `connection_strategy` to `lazy` to suppress early connections.
+[17:56:36.960][127.0.0.1:49544] server disconnect ipcdn.apple.com:443 (17.253.5.144:443)
+[17:56:36.965][127.0.0.1:49544] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for ipcdn.apple.com, this may indicate that the client does not trust the proxy's certificate.
+[17:56:36.966][127.0.0.1:49544] client disconnect
+127.0.0.1:49422: GET https://cds.apple.com/content/services/book?product=jap…
+              << 200 OK 26.0k
+[17:56:37.247][127.0.0.1:49546] client connect
+[17:56:37.326][127.0.0.1:49546] server connect ipcdn.apple.com:443 (17.253.5.144:443)
+[17:56:37.404][127.0.0.1:49546] Server TLS handshake failed. Certificate verify failed: unable to get local issuer certificate
+[17:56:37.405][127.0.0.1:49546] Unable to establish TLS connection with server (Certificate verify failed: unable to get local issuer certificate). Trying to establish TLS with client anyway. If you plan to redirect requests away from this server, consider setting `connection_strategy` to `lazy` to suppress early connections.
+[17:56:37.411][127.0.0.1:49546] server disconnect ipcdn.apple.com:443 (17.253.5.144:443)
+[17:56:37.417][127.0.0.1:49546] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for ipcdn.apple.com, this may indicate that the client does not trust the proxy's certificate.
+[17:56:37.418][127.0.0.1:49546] client disconnect
+[17:56:37.419][127.0.0.1:49548] client connect
+[17:56:37.493][127.0.0.1:49548] server connect ipcdn.apple.com:443 (17.253.5.144:443)
+[17:56:37.569][127.0.0.1:49548] Server TLS handshake failed. Certificate verify failed: unable to get local issuer certificate
+[17:56:37.570][127.0.0.1:49548] Unable to establish TLS connection with server (Certificate verify failed: unable to get local issuer certificate). Trying to establish TLS with client anyway. If you plan to redirect requests away from this server, consider setting `connection_strategy` to `lazy` to suppress early connections.
+[17:56:37.575][127.0.0.1:49548] server disconnect ipcdn.apple.com:443 (17.253.5.144:443)
+[17:56:37.584][127.0.0.1:49548] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for ipcdn.apple.com, this may indicate that the client does not trust the proxy's certificate.
+[17:56:37.585][127.0.0.1:49548] client disconnect
+127.0.0.1:49422: GET https://cds.apple.com/content/services/book?product=com…
+              << 200 OK 68.9k
+127.0.0.1:49424: GET https://help.apple.com/assets/6A88E37B3DB39EC37A0F7759/…
+              << 304 Not Modified 0b
+[17:56:39.780][127.0.0.1:49334] client disconnect
+[17:56:39.781][127.0.0.1:49334] server disconnect swift.org:443 (17.253.144.12:443)
+[17:56:39.782][127.0.0.1:49336] client disconnect
+[17:56:39.783][127.0.0.1:49336] server disconnect www.swift.org:443 (17.253.5.154:443)
+[17:56:39.783][127.0.0.1:49390] client disconnect
+[17:56:39.783][127.0.0.1:49390] server disconnect www.scdn.co:443 (199.232.210.248:443)
+[17:56:39.783][127.0.0.1:49332] client disconnect
+[17:56:39.784][127.0.0.1:49332] server disconnect developer.apple.com:443 (17.253.5.146:443)
+[17:56:39.787][127.0.0.1:49314] client disconnect
+[17:56:39.788][127.0.0.1:49395] client disconnect
+[17:56:39.791][127.0.0.1:49398] client disconnect
+[17:56:39.791][127.0.0.1:49314] server disconnect www.awwwards.com:443 (5.57.227.251:443)
+[17:56:39.792][127.0.0.1:49395] server disconnect assets.nflxext.com:443 (45.57.90.1:443)
+[17:56:39.794][127.0.0.1:49398] server disconnect amazon.fr:443 (3.254.237.67:443)
+[17:56:42.223][127.0.0.1:49550] client connect
+[17:56:42.239][127.0.0.1:49552] client connect
+[17:56:42.294][127.0.0.1:49550] server connect gdmf.apple.com:443 (17.23.18.34:443)
+[17:56:42.305][127.0.0.1:49552] server connect gdmf.apple.com:443 (17.23.18.34:443)
+[17:56:42.348][127.0.0.1:49554] client connect
+[17:56:42.370][127.0.0.1:49550] Server TLS handshake failed. Certificate verify failed: self-signed certificate in certificate chain
+[17:56:42.374][127.0.0.1:49550] Unable to establish TLS connection with server (Certificate verify failed: self-signed certificate in certificate chain). Trying to establish TLS with client anyway. If you plan to redirect requests away from this server, consider setting `connection_strategy` to `lazy` to suppress early connections.
+[17:56:42.379][127.0.0.1:49550] server disconnect gdmf.apple.com:443 (17.23.18.34:443)
+[17:56:42.381][127.0.0.1:49552] Server TLS handshake failed. Certificate verify failed: self-signed certificate in certificate chain
+[17:56:42.382][127.0.0.1:49552] Unable to establish TLS connection with server (Certificate verify failed: self-signed certificate in certificate chain). Trying to establish TLS with client anyway. If you plan to redirect requests away from this server, consider setting `connection_strategy` to `lazy` to suppress early connections.
+[17:56:42.384][127.0.0.1:49552] server disconnect gdmf.apple.com:443 (17.23.18.34:443)
+[17:56:42.387][127.0.0.1:49550] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for gdmf.apple.com, this may indicate that the client does not trust the proxy's certificate.
+[17:56:42.395][127.0.0.1:49550] client disconnect
+[17:56:42.400][127.0.0.1:49552] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for gdmf.apple.com, this may indicate that the client does not trust the proxy's certificate.
+[17:56:42.408][127.0.0.1:49552] client disconnect
+[17:56:42.459][127.0.0.1:49554] server connect mesu.apple.com:443 (17.253.253.4:443)
+[17:56:42.581][127.0.0.1:49556] client connect
+[17:56:42.585][127.0.0.1:49554] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for mesu.apple.com, this may indicate that the client does not trust the proxy's certificate.
+[17:56:42.604][127.0.0.1:49554] client disconnect
+[17:56:42.604][127.0.0.1:49554] server disconnect mesu.apple.com:443 (17.253.253.4:443)
+[17:56:42.671][127.0.0.1:49556] server connect xp.apple.com:443 (17.253.5.137:443)
+[17:56:42.752][127.0.0.1:49556] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for xp.apple.com, this may indicate that the client does not trust the proxy's certificate.
+[17:56:42.763][127.0.0.1:49556] client disconnect
+[17:56:42.764][127.0.0.1:49556] server disconnect xp.apple.com:443 (17.253.5.137:443)
+[17:56:43.142][127.0.0.1:49558] client connect
+[17:56:43.231][127.0.0.1:49558] server connect gateway.icloud.com:443 (17.248.192.28:443)
+[17:56:43.329][127.0.0.1:49558] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for gateway.icloud.com, this may indicate that the client does not trust the proxy's certificate.
+[17:56:43.331][127.0.0.1:49558] client disconnect
+[17:56:43.331][127.0.0.1:49558] server disconnect gateway.icloud.com:443 (17.248.192.28:443)
+[17:56:43.334][127.0.0.1:49560] client connect
+[17:56:43.420][127.0.0.1:49560] server connect gateway.icloud.com:443 (17.248.192.28:443)
+[17:56:43.512][127.0.0.1:49560] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for gateway.icloud.com, this may indicate that the client does not trust the proxy's certificate.
+[17:56:43.512][127.0.0.1:49560] client disconnect
+[17:56:43.513][127.0.0.1:49560] server disconnect gateway.icloud.com:443 (17.248.192.28:443)
+[17:56:55.258][127.0.0.1:49342] server disconnect stripe.com:443 (198.137.150.161:443)
+[17:56:56.434][127.0.0.1:49193] client disconnect
+[17:56:56.435][127.0.0.1:49193] server disconnect bag.itunes.apple.com:443 (17.253.5.142:443)
+[17:56:58.434][127.0.0.1:49563] client connect
+[17:56:58.530][127.0.0.1:49563] server connect gdmf.apple.com:443 (17.23.18.34:443)
+[17:56:58.603][127.0.0.1:49563] Server TLS handshake failed. Certificate verify failed: self-signed certificate in certificate chain
+[17:56:58.603][127.0.0.1:49563] Unable to establish TLS connection with server (Certificate verify failed: self-signed certificate in certificate chain). Trying to establish TLS with client anyway. If you plan to redirect requests away from this server, consider setting `connection_strategy` to `lazy` to suppress early connections.
+[17:56:58.610][127.0.0.1:49563] server disconnect gdmf.apple.com:443 (17.23.18.34:443)
+[17:56:58.651][127.0.0.1:49563] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for gdmf.apple.com, this may indicate that the client does not trust the proxy's certificate.
+[17:56:58.676][127.0.0.1:49563] client disconnect
+[17:56:58.885][127.0.0.1:49565] client connect
+[17:56:58.969][127.0.0.1:49565] server connect gateway.icloud.com:443 (17.248.192.28:443)
+[17:56:59.067][127.0.0.1:49565] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for gateway.icloud.com, this may indicate that the client does not trust the proxy's certificate.
+[17:56:59.068][127.0.0.1:49565] client disconnect
+[17:56:59.069][127.0.0.1:49565] server disconnect gateway.icloud.com:443 (17.248.192.28:443)
+[17:56:59.070][127.0.0.1:49567] client connect
+[17:56:59.146][127.0.0.1:49567] server connect gateway.icloud.com:443 (17.248.192.28:443)
+[17:56:59.229][127.0.0.1:49567] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for gateway.icloud.com, this may indicate that the client does not trust the proxy's certificate.
+[17:56:59.230][127.0.0.1:49567] client disconnect
+[17:56:59.231][127.0.0.1:49567] server disconnect gateway.icloud.com:443 (17.248.192.28:443)
+[17:56:59.625][127.0.0.1:49569] client connect
+[17:56:59.710][127.0.0.1:49569] server connect gateway.icloud.com:443 (17.248.192.28:443)
+[17:56:59.805][127.0.0.1:49569] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for gateway.icloud.com, this may indicate that the client does not trust the proxy's certificate.
+[17:56:59.806][127.0.0.1:49569] client disconnect
+[17:56:59.806][127.0.0.1:49569] server disconnect gateway.icloud.com:443 (17.248.192.28:443)
+[17:56:59.807][127.0.0.1:49571] client connect
+[17:56:59.883][127.0.0.1:49571] server connect gateway.icloud.com:443 (17.248.192.28:443)
+[17:56:59.972][127.0.0.1:49571] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for gateway.icloud.com, this may indicate that the client does not trust the proxy's certificate.
+[17:56:59.975][127.0.0.1:49571] client disconnect
+[17:56:59.976][127.0.0.1:49571] server disconnect gateway.icloud.com:443 (17.248.192.28:443)
+[17:57:14.449][127.0.0.1:49573] client connect
+[17:57:14.548][127.0.0.1:49573] server connect gateway.icloud.com:443 (17.248.192.28:443)
+[17:57:14.662][127.0.0.1:49573] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for gateway.icloud.com, this may indicate that the client does not trust the proxy's certificate.
+[17:57:14.664][127.0.0.1:49573] client disconnect
+[17:57:14.664][127.0.0.1:49573] server disconnect gateway.icloud.com:443 (17.248.192.28:443)
+[17:57:14.666][127.0.0.1:49575] client connect
+[17:57:14.718][127.0.0.1:49577] client connect
+[17:57:14.747][127.0.0.1:49575] server connect gateway.icloud.com:443 (17.248.192.28:443)
+[17:57:14.805][127.0.0.1:49577] server connect gateway.icloud.com:443 (17.248.192.28:443)
+[17:57:14.843][127.0.0.1:49575] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for gateway.icloud.com, this may indicate that the client does not trust the proxy's certificate.
+[17:57:14.844][127.0.0.1:49575] client disconnect
+[17:57:14.845][127.0.0.1:49575] server disconnect gateway.icloud.com:443 (17.248.192.28:443)
+[17:57:14.896][127.0.0.1:49577] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for gateway.icloud.com, this may indicate that the client does not trust the proxy's certificate.
+[17:57:14.898][127.0.0.1:49577] client disconnect
+[17:57:14.899][127.0.0.1:49577] server disconnect gateway.icloud.com:443 (17.248.192.28:443)
+[17:57:14.902][127.0.0.1:49579] client connect
+[17:57:14.984][127.0.0.1:49579] server connect gateway.icloud.com:443 (17.248.192.28:443)
+[17:57:15.074][127.0.0.1:49579] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for gateway.icloud.com, this may indicate that the client does not trust the proxy's certificate.
+[17:57:15.075][127.0.0.1:49579] client disconnect
+[17:57:15.075][127.0.0.1:49579] server disconnect gateway.icloud.com:443 (17.248.192.28:443)
+[17:57:15.277][127.0.0.1:49195] client disconnect
+[17:57:15.278][127.0.0.1:49195] server disconnect device-config.pcms.apple.com:443 (17.253.5.150:443)
+[17:57:17.391][127.0.0.1:49203] client disconnect
+[17:57:17.392][127.0.0.1:49203] server disconnect bag.itunes.apple.com:443 (17.253.5.136:443)
+[17:57:23.261][127.0.0.1:49582] client connect
+[17:57:23.367][127.0.0.1:49584] client connect
+[17:57:23.374][127.0.0.1:49582] server connect gateway.icloud.com:443 (17.248.192.52:443)
+[17:57:23.464][127.0.0.1:49584] server connect gateway.icloud.com:443 (17.248.192.52:443)
+[17:57:23.478][127.0.0.1:49582] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for gateway.icloud.com, this may indicate that the client does not trust the proxy's certificate.
+[17:57:23.480][127.0.0.1:49582] client disconnect
+[17:57:23.481][127.0.0.1:49582] server disconnect gateway.icloud.com:443 (17.248.192.52:443)
+[17:57:23.481][127.0.0.1:49586] client connect
+[17:57:23.560][127.0.0.1:49586] server connect gateway.icloud.com:443 (17.248.192.52:443)
+[17:57:23.565][127.0.0.1:49584] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for gateway.icloud.com, this may indicate that the client does not trust the proxy's certificate.
+[17:57:23.579][127.0.0.1:49588] client connect
+[17:57:23.579][127.0.0.1:49584] client disconnect
+[17:57:23.580][127.0.0.1:49584] server disconnect gateway.icloud.com:443 (17.248.192.52:443)
+[17:57:23.642][127.0.0.1:49586] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for gateway.icloud.com, this may indicate that the client does not trust the proxy's certificate.
+[17:57:23.643][127.0.0.1:49586] client disconnect
+[17:57:23.643][127.0.0.1:49586] server disconnect gateway.icloud.com:443 (17.248.192.52:443)
+[17:57:23.664][127.0.0.1:49588] server connect gateway.icloud.com:443 (17.248.192.52:443)
+[17:57:23.711][127.0.0.1:49590] client connect
+[17:57:23.754][127.0.0.1:49588] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for gateway.icloud.com, this may indicate that the client does not trust the proxy's certificate.
+[17:57:23.755][127.0.0.1:49588] client disconnect
+[17:57:23.755][127.0.0.1:49588] server disconnect gateway.icloud.com:443 (17.248.192.52:443)
+[17:57:23.795][127.0.0.1:49590] server connect gateway.icloud.com:443 (17.248.192.52:443)
+[17:57:23.883][127.0.0.1:49590] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for gateway.icloud.com, this may indicate that the client does not trust the proxy's certificate.
+[17:57:23.884][127.0.0.1:49590] client disconnect
+[17:57:23.884][127.0.0.1:49592] client connect
+[17:57:23.884][127.0.0.1:49590] server disconnect gateway.icloud.com:443 (17.248.192.52:443)
+[17:57:23.969][127.0.0.1:49592] server connect gateway.icloud.com:443 (17.248.192.52:443)
+[17:57:24.060][127.0.0.1:49592] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for gateway.icloud.com, this may indicate that the client does not trust the proxy's certificate.
+[17:57:24.063][127.0.0.1:49592] client disconnect
+[17:57:24.064][127.0.0.1:49592] server disconnect gateway.icloud.com:443 (17.248.192.52:443)
+[17:57:25.073][127.0.0.1:49594] client connect
+[17:57:25.086][127.0.0.1:49596] client connect
+[17:57:25.140][127.0.0.1:49594] server connect gdmf.apple.com:443 (17.23.18.34:443)
+[17:57:25.151][127.0.0.1:49598] client connect
+[17:57:25.153][127.0.0.1:49596] server connect gdmf.apple.com:443 (17.23.18.34:443)
+[17:57:25.209][127.0.0.1:49594] Server TLS handshake failed. Certificate verify failed: self-signed certificate in certificate chain
+[17:57:25.210][127.0.0.1:49594] Unable to establish TLS connection with server (Certificate verify failed: self-signed certificate in certificate chain). Trying to establish TLS with client anyway. If you plan to redirect requests away from this server, consider setting `connection_strategy` to `lazy` to suppress early connections.
+[17:57:25.214][127.0.0.1:49594] server disconnect gdmf.apple.com:443 (17.23.18.34:443)
+[17:57:25.217][127.0.0.1:49598] server connect gdmf.apple.com:443 (17.23.18.34:443)
+[17:57:25.225][127.0.0.1:49594] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for gdmf.apple.com, this may indicate that the client does not trust the proxy's certificate.
+[17:57:25.227][127.0.0.1:49594] client disconnect
+[17:57:25.231][127.0.0.1:49600] client connect
+[17:57:25.248][127.0.0.1:49596] Server TLS handshake failed. Certificate verify failed: self-signed certificate in certificate chain
+[17:57:25.248][127.0.0.1:49596] Unable to establish TLS connection with server (Certificate verify failed: self-signed certificate in certificate chain). Trying to establish TLS with client anyway. If you plan to redirect requests away from this server, consider setting `connection_strategy` to `lazy` to suppress early connections.
+[17:57:25.250][127.0.0.1:49596] server disconnect gdmf.apple.com:443 (17.23.18.34:443)
+[17:57:25.255][127.0.0.1:49596] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for gdmf.apple.com, this may indicate that the client does not trust the proxy's certificate.
+[17:57:25.257][127.0.0.1:49596] client disconnect
+[17:57:25.287][127.0.0.1:49598] Server TLS handshake failed. Certificate verify failed: self-signed certificate in certificate chain
+[17:57:25.288][127.0.0.1:49598] Unable to establish TLS connection with server (Certificate verify failed: self-signed certificate in certificate chain). Trying to establish TLS with client anyway. If you plan to redirect requests away from this server, consider setting `connection_strategy` to `lazy` to suppress early connections.
+[17:57:25.290][127.0.0.1:49598] server disconnect gdmf.apple.com:443 (17.23.18.34:443)
+[17:57:25.295][127.0.0.1:49598] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for gdmf.apple.com, this may indicate that the client does not trust the proxy's certificate.
+[17:57:25.296][127.0.0.1:49598] client disconnect
+[17:57:25.317][127.0.0.1:49600] server connect apps.mzstatic.com:443 (17.253.253.6:443)
+[17:57:25.319][127.0.0.1:49602] client connect
+[17:57:25.408][127.0.0.1:49602] server connect xp.apple.com:443 (17.253.5.146:443)
+[17:57:25.444][127.0.0.1:49600] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for apps.mzstatic.com, this may indicate that the client does not trust the proxy's certificate.
+[17:57:25.445][127.0.0.1:49600] client disconnect
+[17:57:25.446][127.0.0.1:49600] server disconnect apps.mzstatic.com:443 (17.253.253.6:443)
+[17:57:25.499][127.0.0.1:49602] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for xp.apple.com, this may indicate that the client does not trust the proxy's certificate.
+[17:57:25.500][127.0.0.1:49602] client disconnect
+[17:57:25.500][127.0.0.1:49602] server disconnect xp.apple.com:443 (17.253.5.146:443)
+[17:57:26.386][127.0.0.1:49422] client disconnect
+[17:57:26.387][127.0.0.1:49422] server disconnect cds.apple.com:443 (17.253.5.136:443)
+[17:57:26.980][127.0.0.1:49424] client disconnect
+[17:57:26.980][127.0.0.1:49424] server disconnect help.apple.com:443 (17.253.5.135:443)
+[17:57:27.766][127.0.0.1:49212] client disconnect
+[17:57:27.769][127.0.0.1:49212] server disconnect ocsp2.apple.com:443 (17.253.5.144:443)
+[17:57:36.398][127.0.0.1:49243] client disconnect
+[17:57:36.401][127.0.0.1:49243] server disconnect yetanotherbrowser.com:443 (216.150.1.65:443)
+[17:57:37.678][127.0.0.1:49268] server disconnect assets.vercel.com:443 (23.51.200.207:443)
+[17:57:39.969][127.0.0.1:49326] server disconnect s.pinimg.com:443 (23.46.216.82:443)
+[17:57:41.099][127.0.0.1:49378] server disconnect wikipedia.org:443 (198.35.26.224:443)
+[17:57:41.523][127.0.0.1:49388] server disconnect www.wikipedia.org:443 (198.35.26.224:443)
+[17:58:05.402][127.0.0.1:49604] client connect
+[17:58:05.507][127.0.0.1:49604] server connect mesu.apple.com:443 (17.253.5.153:443)
+[17:58:05.609][127.0.0.1:49604] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for mesu.apple.com, this may indicate that the client does not trust the proxy's certificate.
+[17:58:05.611][127.0.0.1:49604] client disconnect
+[17:58:05.612][127.0.0.1:49604] server disconnect mesu.apple.com:443 (17.253.5.153:443)
+[17:58:08.920][127.0.0.1:49606] client connect
+[17:58:09.004][127.0.0.1:49606] server connect gateway.icloud.com:443 (17.248.192.52:443)
+[17:58:09.103][127.0.0.1:49606] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for gateway.icloud.com, this may indicate that the client does not trust the proxy's certificate.
+[17:58:09.110][127.0.0.1:49608] client connect
+[17:58:09.110][127.0.0.1:49606] client disconnect
+[17:58:09.111][127.0.0.1:49606] server disconnect gateway.icloud.com:443 (17.248.192.52:443)
+[17:58:09.192][127.0.0.1:49608] server connect gateway.icloud.com:443 (17.248.192.52:443)
+[17:58:09.290][127.0.0.1:49608] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for gateway.icloud.com, this may indicate that the client does not trust the proxy's certificate.
+[17:58:09.291][127.0.0.1:49608] client disconnect
+[17:58:09.292][127.0.0.1:49608] server disconnect gateway.icloud.com:443 (17.248.192.52:443)
+[17:58:25.382][127.0.0.1:49611] client connect
+[17:58:25.507][127.0.0.1:49611] server connect mesu.apple.com:443 (17.253.5.153:443)
+[17:58:25.720][127.0.0.1:49611] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for mesu.apple.com, this may indicate that the client does not trust the proxy's certificate.
+[17:58:25.721][127.0.0.1:49611] client disconnect
+[17:58:25.722][127.0.0.1:49611] server disconnect mesu.apple.com:443 (17.253.5.153:443)
+[17:58:36.669][127.0.0.1:49613] client connect
+[17:58:36.753][127.0.0.1:49613] server connect gdmf.apple.com:443 (17.23.18.34:443)
+[17:58:36.829][127.0.0.1:49613] Server TLS handshake failed. Certificate verify failed: self-signed certificate in certificate chain
+[17:58:36.829][127.0.0.1:49613] Unable to establish TLS connection with server (Certificate verify failed: self-signed certificate in certificate chain). Trying to establish TLS with client anyway. If you plan to redirect requests away from this server, consider setting `connection_strategy` to `lazy` to suppress early connections.
+[17:58:36.843][127.0.0.1:49613] server disconnect gdmf.apple.com:443 (17.23.18.34:443)
+[17:58:36.851][127.0.0.1:49613] Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for gdmf.apple.com, this may indicate that the client does not trust the proxy's certificate.
+[17:58:36.852][127.0.0.1:49613] client disconnect
+[17:58:38.116][127.0.0.1:49278] server disconnect slack.com:443 (44.234.235.93:443)
+[17:58:40.430][127.0.0.1:49410] client disconnect
+[17:58:40.435][127.0.0.1:49408] client disconnect
+[17:58:40.435][127.0.0.1:49406] client disconnect
+[17:58:40.435][127.0.0.1:49403] client disconnect
+[17:58:40.435][127.0.0.1:49399] client disconnect
+[17:58:40.435][127.0.0.1:49400] client disconnect
+[17:58:40.435][127.0.0.1:49394] client disconnect
+[17:58:40.439][127.0.0.1:49392] client disconnect
+[17:58:40.441][127.0.0.1:49388] client disconnect
+[17:58:40.442][127.0.0.1:49386] client disconnect
+[17:58:40.443][127.0.0.1:49384] client disconnect
+[17:58:40.443][127.0.0.1:49382] client disconnect
+[17:58:40.443][127.0.0.1:49380] client disconnect
+[17:58:40.443][127.0.0.1:49374] client disconnect
+[17:58:40.443][127.0.0.1:49367] client disconnect
+[17:58:40.444][127.0.0.1:49364] client disconnect
+[17:58:40.444][127.0.0.1:49369] client disconnect
+[17:58:40.444][127.0.0.1:49378] client disconnect
+[17:58:40.444][127.0.0.1:49359] client disconnect
+[17:58:40.444][127.0.0.1:49358] client disconnect
+[17:58:40.444][127.0.0.1:49355] client disconnect
+[17:58:40.445][127.0.0.1:49353] client disconnect
+[17:58:40.445][127.0.0.1:49347] client disconnect
+[17:58:40.445][127.0.0.1:49346] client disconnect
+[17:58:40.445][127.0.0.1:49344] client disconnect
+[17:58:40.445][127.0.0.1:49342] client disconnect
+[17:58:40.445][127.0.0.1:49337] client disconnect
+[17:58:40.445][127.0.0.1:49327] client disconnect
+[17:58:40.450][127.0.0.1:49330] client disconnect
+[17:58:40.453][127.0.0.1:49326] client disconnect
+[17:58:40.453][127.0.0.1:49324] client disconnect
+[17:58:40.454][127.0.0.1:49320] client disconnect
+[17:58:40.454][127.0.0.1:49322] client disconnect
+[17:58:40.455][127.0.0.1:49317] client disconnect
+[17:58:40.455][127.0.0.1:49315] client disconnect
+[17:58:40.455][127.0.0.1:49310] client disconnect
+[17:58:40.456][127.0.0.1:49311] client disconnect
+[17:58:40.456][127.0.0.1:49308] client disconnect
+[17:58:40.456][127.0.0.1:49306] client disconnect
+[17:58:40.456][127.0.0.1:49302] client disconnect
+[17:58:40.457][127.0.0.1:49297] client disconnect
+[17:58:40.457][127.0.0.1:49298] client disconnect
+[17:58:40.457][127.0.0.1:49296] client disconnect
+[17:58:40.457][127.0.0.1:49291] client disconnect
+[17:58:40.457][127.0.0.1:49294] client disconnect
+[17:58:40.457][127.0.0.1:49289] client disconnect
+[17:58:40.457][127.0.0.1:49288] client disconnect
+[17:58:40.457][127.0.0.1:49286] client disconnect
+[17:58:40.458][127.0.0.1:49282] client disconnect
+[17:58:40.458][127.0.0.1:49279] client disconnect
+[17:58:40.458][127.0.0.1:49283] client disconnect
+[17:58:40.459][127.0.0.1:49278] client disconnect
+[17:58:40.459][127.0.0.1:49276] client disconnect
+[17:58:40.459][127.0.0.1:49272] client disconnect
+[17:58:40.459][127.0.0.1:49273] client disconnect
+[17:58:40.459][127.0.0.1:49270] client disconnect
+[17:58:40.459][127.0.0.1:49265] client disconnect
+[17:58:40.459][127.0.0.1:49268] client disconnect
+[17:58:40.460][127.0.0.1:49264] client disconnect
+[17:58:40.460][127.0.0.1:49262] client disconnect
+[17:58:40.460][127.0.0.1:49260] client disconnect
+[17:58:40.461][127.0.0.1:49258] client disconnect
+[17:58:40.461][127.0.0.1:49237] client disconnect
+[17:58:40.462][127.0.0.1:49256] client disconnect
+[17:58:40.463][127.0.0.1:49233] client disconnect
+[17:58:40.464][127.0.0.1:49231] client disconnect
+[17:58:40.464][127.0.0.1:49227] client disconnect
+[17:58:40.464][127.0.0.1:49226] client disconnect
+[17:58:40.465][127.0.0.1:49230] client disconnect
+[17:58:40.465][127.0.0.1:49252] client disconnect
+[17:58:40.465][127.0.0.1:49224] client disconnect
+[17:58:40.466][127.0.0.1:49254] client disconnect
+[17:58:40.466][127.0.0.1:49250] client disconnect
+[17:58:40.466][127.0.0.1:49219] client disconnect
+[17:58:40.466][127.0.0.1:49218] client disconnect
+[17:58:40.466][127.0.0.1:49217] client disconnect
+[17:58:40.467][127.0.0.1:49216] client disconnect
+[17:58:40.467][127.0.0.1:49247] client disconnect
+[17:58:40.467][127.0.0.1:49239] client disconnect
+[17:58:40.467][127.0.0.1:49246] client disconnect
+[17:58:40.467][127.0.0.1:49410] server disconnect www.leboncoin.fr:443 (108.156.224.26:443)
+[17:58:40.468][127.0.0.1:49408] server disconnect www.lemonde.fr:443 (151.101.194.114:443)
+[17:58:40.468][127.0.0.1:49406] server disconnect www.amazon.fr:443 (13.33.12.198:443)
+[17:58:40.468][127.0.0.1:49403] server disconnect cdn.loom.com:443 (108.156.211.45:443)
+[17:58:40.468][127.0.0.1:49399] server disconnect leboncoin.fr:443 (108.156.224.116:443)
+[17:58:40.469][127.0.0.1:49400] server disconnect lemonde.fr:443 (151.101.122.137:443)
+[17:58:40.469][127.0.0.1:49394] server disconnect www.loom.com:443 (18.245.113.42:443)
+[17:58:40.470][127.0.0.1:49392] server disconnect loom.com:443 (18.245.113.20:443)
+[17:58:40.472][127.0.0.1:49386] server disconnect www.deepl.com:443 (172.64.148.47:443)
+[17:58:40.473][127.0.0.1:49384] server disconnect www.netflix.com:443 (207.45.73.1:443)
+[17:58:40.473][127.0.0.1:49382] server disconnect deepl.com:443 (104.18.36.122:443)
+[17:58:40.473][127.0.0.1:49380] server disconnect open.spotify.com:443 (151.101.131.42:443)
+[17:58:40.474][127.0.0.1:49374] server disconnect www.spotify.com:443 (151.101.67.42:443)
+[17:58:40.474][127.0.0.1:49367] server disconnect netflix.com:443 (207.45.72.1:443)
+[17:58:40.475][127.0.0.1:49364] server disconnect spotify.com:443 (35.186.224.24:443)
+[17:58:40.475][127.0.0.1:49359] server disconnect shopify-assets.shopifycdn.com:443 (23.227.39.200:443)
+[17:58:40.475][127.0.0.1:49355] server disconnect www.cloudflare.com:443 (104.16.124.96:443)
+[17:58:40.475][127.0.0.1:49353] server disconnect www.shopify.com:443 (172.64.145.93:443)
+[17:58:40.476][127.0.0.1:49347] server disconnect images.stripeassets.com:443 (52.84.199.27:443)
+[17:58:40.476][127.0.0.1:49346] server disconnect cloudflare.com:443 (104.16.133.229:443)
+[17:58:40.476][127.0.0.1:49344] server disconnect shopify.com:443 (23.227.38.33:443)
+[17:58:40.477][127.0.0.1:49337] server disconnect supabase.com:443 (216.150.1.193:443)
+[17:58:40.478][127.0.0.1:49327] server disconnect webflow.com:443 (54.236.133.106:443)
+[17:58:40.478][127.0.0.1:49330] server disconnect framerusercontent.com:443 (52.84.199.36:443)
+[17:58:40.478][127.0.0.1:49324] server disconnect www.framer.com:443 (31.43.160.19:443)
+[17:58:40.478][127.0.0.1:49320] server disconnect framer.com:443 (13.32.115.84:443)
+[17:58:40.479][127.0.0.1:49322] server disconnect www.pinterest.com:443 (151.101.64.84:443)
+[17:58:40.479][127.0.0.1:49317] server disconnect pinterest.com:443 (151.101.64.84:443)
+[17:58:40.479][127.0.0.1:49315] server disconnect www.are.na:443 (104.20.21.237:443)
+[17:58:40.479][127.0.0.1:49310] server disconnect siteinspire.com:443 (216.150.1.1:443)
+[17:58:40.479][127.0.0.1:49311] server disconnect are.na:443 (172.66.164.199:443)
+[17:58:40.480][127.0.0.1:49308] server disconnect mobbin.com:443 (66.33.60.35:443)
+[17:58:40.480][127.0.0.1:49306] server disconnect www.behance.net:443 (151.101.65.197:443)
+[17:58:40.481][127.0.0.1:49302] server disconnect behance.net:443 (151.101.1.197:443)
+[17:58:40.482][127.0.0.1:49297] server disconnect chatgpt.com:443 (172.64.155.209:443)
+[17:58:40.483][127.0.0.1:49298] server disconnect dribbble.com:443 (54.192.100.8:443)
+[17:58:40.485][127.0.0.1:49296] server disconnect static.cdninstagram.com:443 (57.144.74.192:443)
+[17:58:40.486][127.0.0.1:49291] server disconnect claude.ai:443 (160.79.104.10:443)
+[17:58:40.489][127.0.0.1:49294] server disconnect a.slack-edge.com:443 (3.170.115.39:443)
+[17:58:40.490][127.0.0.1:49289] server disconnect www.linkedin.com:443 (172.64.146.215:443)
+[17:58:40.491][127.0.0.1:49288] server disconnect www.instagram.com:443 (57.144.74.34:443)
+[17:58:40.492][127.0.0.1:49286] server disconnect cdn.prod.website-files.com:443 (104.18.161.117:443)
+[17:58:40.493][127.0.0.1:49282] server disconnect linkedin.com:443 (130.211.32.14:443)
+[17:58:40.494][127.0.0.1:49279] server disconnect discord.com:443 (162.159.137.232:443)
+[17:58:40.494][127.0.0.1:49283] server disconnect instagram.com:443 (57.144.74.34:443)
+[17:58:40.498][127.0.0.1:49276] server disconnect static.figma.com:443 (18.238.152.57:443)
+[17:58:40.499][127.0.0.1:49272] server disconnect linear.app:443 (172.64.147.211:443)
+[17:58:40.499][127.0.0.1:49273] server disconnect www.notion.com:443 (208.103.161.16:443)
+[17:58:40.500][127.0.0.1:49270] server disconnect www.notion.so:443 (208.103.161.17:443)
+[17:58:40.500][127.0.0.1:49265] server disconnect notion.so:443 (208.103.161.17:443)
+[17:58:40.500][127.0.0.1:49264] server disconnect www.figma.com:443 (3.167.246.26:443)
+[17:58:40.501][127.0.0.1:49262] server disconnect vercel.com:443 (64.239.109.129:443)
+[17:58:40.501][127.0.0.1:49260] server disconnect www.google.com:443 (142.251.157.119:443)
+[17:58:40.502][127.0.0.1:49258] server disconnect figma.com:443 (3.167.246.26:443)
+[17:58:40.502][127.0.0.1:49237] server disconnect apps.google.com:443 (142.251.218.110:443)
+[17:58:40.503][127.0.0.1:49256] server disconnect google.com:443 (142.251.218.174:443)
+[17:58:40.504][127.0.0.1:49233] server disconnect docs.google.com:443 (142.251.214.46:443)
+[17:58:40.506][127.0.0.1:49231] server disconnect yetanotherbrowser.com:443 (216.150.1.65:443)
+[17:58:40.508][127.0.0.1:49227] server disconnect yetanotherbrowser.com:443 (216.150.1.65:443)
+[17:58:40.508][127.0.0.1:49226] server disconnect yetanotherbrowser.com:443 (216.150.1.65:443)
+[17:58:40.508][127.0.0.1:49230] server disconnect yetanotherbrowser.com:443 (216.150.1.65:443)
+[17:58:40.508][127.0.0.1:49252] server disconnect maps.google.com:443 (142.251.218.142:443)
+[17:58:40.509][127.0.0.1:49224] server disconnect mail.google.com:443 (142.251.121.18:443)
+[17:58:40.509][127.0.0.1:49254] server disconnect www.gstatic.com:443 (142.251.156.120:443)
+[17:58:40.509][127.0.0.1:49250] server disconnect calendar.google.com:443 (142.251.218.142:443)
+[17:58:40.509][127.0.0.1:49219] server disconnect ssl.gstatic.com:443 (142.251.156.120:443)
+[17:58:40.510][127.0.0.1:49218] server disconnect meet.google.com:443 (142.251.156.5:443)
+[17:58:40.511][127.0.0.1:49217] server disconnect meet.new:443 (216.239.32.29:443)
+[17:58:40.512][127.0.0.1:49216] server disconnect docs.new:443 (216.239.32.29:443)
+[17:58:40.513][127.0.0.1:49247] server disconnect workspace.google.com:443 (142.251.214.46:443)
+[17:58:40.513][127.0.0.1:49239] server disconnect accounts.google.com:443 (142.250.31.84:443)
+[17:58:40.514][127.0.0.1:49246] server disconnect drive.google.com:443 (142.251.219.14:443)
+[17:58:43.939][127.0.0.1:49616] client connect
+[17:58:43.952][127.0.0.1:49617] client connect
+[17:58:43.952][127.0.0.1:49617] client disconnect
+[17:58:44.032][127.0.0.1:49616] server connect valid.apple.com:443 (17.253.5.141:443)
+127.0.0.1:49616: GET https://valid.apple.com/g7/v68
+              << 200 OK 5.1m
+[17:58:45.118][127.0.0.1:49619] client connect
+[17:58:45.208][127.0.0.1:49619] server connect ocsp2.apple.com:443 (17.253.5.132:443)
+127.0.0.1:49619: GET https://ocsp2.apple.com/ocsp03-apseccca101/ME8wTTBLMEkw… HTTP/2.0
+     << HTTP/2.0 200 OK 1.8k
+127.0.0.1:49619: GET https://ocsp2.apple.com/ocsp03-applerootcag3/MFMwUTBPME… HTTP/2.0
+     << HTTP/2.0 200 OK 904b

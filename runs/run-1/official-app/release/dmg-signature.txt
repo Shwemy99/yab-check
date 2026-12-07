@@ -1,0 +1,29 @@
+Executable=/Users/runner/work/_temp/yab.dmg
+Identifier=yab
+Format=disk image
+CodeDirectory v=20200 size=291 flags=0x0(none) hashes=1+6 location=embedded
+Hash type=sha256 size=32
+CandidateCDHash sha256=f1ce7daba8ce7c026a52301f9d53804ca300c613
+CandidateCDHashFull sha256=f1ce7daba8ce7c026a52301f9d53804ca300c61377133d50374bb688f21a3979
+Hash choices=sha256
+CMSDigest=f1ce7daba8ce7c026a52301f9d53804ca300c61377133d50374bb688f21a3979
+CMSDigestType=2
+Page size=none
+CDHash=f1ce7daba8ce7c026a52301f9d53804ca300c613
+Signature size=9048
+Authority=Developer ID Application: 21st Labs Inc. (25UG4QYN9F)
+Authority=Developer ID Certification Authority
+Authority=Apple Root CA
+Timestamp=Nov 20, 2026 at 5:21:01 PM
+Notarization Ticket=stapled
+Info.plist=not bound
+TeamIdentifier=25UG4QYN9F
+Sealed Resources=none
+Internal requirements count=1 size=164
+/Users/runner/work/_temp/yab.dmg: valid on disk
+/Users/runner/work/_temp/yab.dmg: satisfies its Designated Requirement
+/Users/runner/work/_temp/yab.dmg: accepted
+source=Notarized Developer ID
+origin=Developer ID Application: 21st Labs Inc. (25UG4QYN9F)
+Processing: /Users/runner/work/_temp/yab.dmg
+The validate action worked!

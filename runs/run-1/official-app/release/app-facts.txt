@@ -1,0 +1,10 @@
+version: 0.51.0
+build: 202611200740
+bundle id: dev.serafim.fast
+update feed: https://yetanotherbrowser.com/appcast.json
+bundled Chromium strings:
+153.0.8010.0
+156.0.0+g4fa4ab5+chromium-156.0.8078.48
+156.0.8078.48
+launch agent in bundle:
+YabUpdater.plist

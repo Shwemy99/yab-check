@@ -1,0 +1,2 @@
+mitm CA trusted
+proxy on: Ethernet
